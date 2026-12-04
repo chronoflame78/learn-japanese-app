@@ -1,0 +1,46 @@
+.choice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: 72px;
+  padding: var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: border-color var(--transition), background var(--transition);
+}
+
+.choice:hover:not(:disabled) {
+  border-color: var(--color-accent);
+}
+
+.choice:disabled {
+  cursor: default;
+}
+
+.key {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  font-family: var(--font-ui);
+}
+
+.correct {
+  border-color: var(--color-success);
+  background: var(--color-success-soft);
+}
+
+.wrong {
+  border-color: var(--color-danger);
+  background: var(--color-danger-soft);
+}
+
+.mark {
+  font-size: 1rem;
+  font-family: var(--font-ui);
+}

@@ -1,0 +1,22 @@
+/* Shared layout for kana pages. */
+.lead {
+  margin-top: 0;
+  color: var(--color-text-muted);
+}
+
+.topLinks {
+  margin-bottom: var(--space-4);
+}
+
+.notice {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius);
+  background: var(--color-accent-soft);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}

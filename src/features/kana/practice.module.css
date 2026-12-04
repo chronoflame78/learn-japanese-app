@@ -1,0 +1,71 @@
+/* Shared by flashcards and quiz. */
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.stage {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.prompt {
+  margin: 0 0 var(--space-2);
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.bigKana {
+  display: block;
+  font-size: clamp(4rem, 22vw, 6.5rem);
+  line-height: 1.1;
+  text-align: center;
+}
+
+.bigRomaji {
+  display: block;
+  font-size: clamp(2.5rem, 14vw, 4rem);
+  line-height: 1.2;
+  text-align: center;
+  font-weight: 600;
+}
+
+.feedback {
+  min-height: 1.6em;
+  margin: var(--space-4) 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.right {
+  color: var(--color-success);
+}
+
+.wrongText {
+  color: var(--color-danger);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.hint {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,133 @@
+.section {
+  margin-top: var(--space-8);
+}
+
+.sectionHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.sectionHeader h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--tap-size);
+  cursor: pointer;
+}
+
+.check input,
+.rowCheck input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--color-accent);
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 4px;
+  table-layout: fixed;
+}
+
+.table thead th {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.rowHead {
+  width: 2.25rem;
+}
+
+.rowCheck {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap-size);
+  cursor: pointer;
+}
+
+.cell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 60px;
+  padding: var(--space-1);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+  transition: border-color var(--transition), opacity var(--transition);
+}
+
+.cell:hover {
+  border-color: var(--color-accent);
+}
+
+.unselected {
+  opacity: 0.5;
+}
+
+.kana {
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+
+.long .kana {
+  font-size: 1.25rem;
+}
+
+.romaji {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.dot {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-success);
+}
+
+.learning {
+  background: linear-gradient(90deg, var(--color-success) 50%, transparent 50%);
+}
+
+.known {
+  background: var(--color-success);
+}
+
+@media (min-width: 768px) {
+  .table {
+    max-width: 600px;
+  }
+
+  .cell {
+    min-height: 72px;
+  }
+
+  .kana {
+    font-size: 2rem;
+  }
+
+  .long .kana {
+    font-size: 1.6rem;
+  }
+}

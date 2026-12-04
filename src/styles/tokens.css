@@ -1,0 +1,69 @@
+:root {
+  color-scheme: light dark;
+
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-ja: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI",
+    "Yu Gothic", Meiryo, sans-serif;
+
+  --color-bg: #faf8f5;
+  --color-surface: #ffffff;
+  --color-text: #1f1b16;
+  --color-text-muted: #5f5850;
+  --color-border: #e4ded6;
+  --color-accent: #b3261e;
+  --color-accent-contrast: #ffffff;
+  --color-accent-soft: #fbe9e7;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  --radius: 12px;
+  --tap-size: 44px;
+  --content-width: 960px;
+  --header-height: 56px;
+  --tabbar-height: 64px;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 2px 8px rgb(0 0 0 / 0.05);
+  --transition: 150ms ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #161412;
+    --color-surface: #211e1b;
+    --color-text: #f0ebe5;
+    --color-text-muted: #b2aaa1;
+    --color-border: #38332e;
+    --color-accent: #f2766b;
+    --color-accent-contrast: #1a0a08;
+    --color-accent-soft: #3a1d1a;
+    --shadow: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition: 0ms;
+  }
+}
+
+:root {
+  --color-success: #2e7d32;
+  --color-success-soft: #e8f5e9;
+  --color-danger: #c62828;
+  --color-danger-soft: #ffebee;
+  --color-ghost: #e6e0d8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-success: #81c784;
+    --color-success-soft: #1b2e1c;
+    --color-danger: #ef9a9a;
+    --color-danger-soft: #3a1c1c;
+    --color-ghost: #3a3530;
+  }
+}

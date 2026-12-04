@@ -1,0 +1,120 @@
+.shell {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  padding: 0 var(--space-4);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 700;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.brandMark {
+  font-size: 1.4rem;
+  color: var(--color-accent);
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4) calc(var(--tabbar-height) + var(--space-6));
+}
+
+/* Mobile: bottom tab bar. */
+.nav {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 10;
+  height: var(--tabbar-height);
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+}
+
+.navList {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navLink {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  height: 100%;
+  min-height: var(--tap-size);
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+.navIcon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.navLink[aria-current="page"] {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* Desktop: navigation moves into the header. */
+@media (min-width: 768px) {
+  .main {
+    padding-bottom: var(--space-8);
+  }
+
+  .nav {
+    position: static;
+    height: auto;
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+
+  .navList {
+    display: flex;
+    gap: var(--space-1);
+  }
+
+  .navLink {
+    flex-direction: row;
+    gap: var(--space-2);
+    padding: 0 var(--space-3);
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+  }
+
+  .navLink:hover {
+    color: var(--color-text);
+  }
+
+  .navLink[aria-current="page"] {
+    background: var(--color-accent-soft);
+  }
+}

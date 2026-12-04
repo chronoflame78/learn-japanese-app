@@ -1,0 +1,94 @@
+.choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 768px) {
+  .stageWide {
+    max-width: 720px;
+  }
+
+  .choices {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.form {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-6);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  min-height: 56px;
+  padding: 0 var(--space-4);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 1.4rem;
+}
+
+.input:focus {
+  border-color: var(--color-accent);
+  outline: none;
+}
+
+.inputRight {
+  border-color: var(--color-success);
+}
+
+.inputWrong {
+  border-color: var(--color-danger);
+}
+
+.next {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-2);
+}
+
+.next > * {
+  min-width: 10rem;
+  min-height: 52px;
+}
+
+.missedList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: var(--space-2);
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.missedItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space-3) var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.missedKana {
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+.missedRomaji {
+  color: var(--color-text-muted);
+}
+
+.score {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
