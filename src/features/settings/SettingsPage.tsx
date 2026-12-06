@@ -34,6 +34,13 @@ export function SettingsPage() {
           </a>
           {t("settings.strokeCredit", { source: "KanjiVG" }).split("KanjiVG")[1]}
         </p>
+        <p>
+          {t("settings.dictCredit", { source: "KANJIDIC2" }).split("KANJIDIC2")[0]}
+          <a href="https://www.edrdg.org/wiki/index.php/KANJIDIC_Project" target="_blank" rel="noreferrer">
+            KANJIDIC2
+          </a>
+          {t("settings.dictCredit", { source: "KANJIDIC2" }).split("KANJIDIC2")[1]}
+        </p>
         <p>{t("settings.syllabusCredit")}</p>
       </section>
     </>

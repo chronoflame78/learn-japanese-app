@@ -1,0 +1,17 @@
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.okurigana {
+  color: var(--color-text-muted);
+}
+
+.hanViet {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}

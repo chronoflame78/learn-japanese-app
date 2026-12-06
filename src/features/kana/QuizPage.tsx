@@ -7,14 +7,21 @@ import { ProgressBar } from "../../components/ProgressBar";
 import { SpeakButton } from "../../components/SpeakButton";
 import { useT } from "../../i18n/useT";
 import { KANA, isKanaScript, itemsForSelection } from "../../lib/kana";
-import { buildQuestions, checkTypedAnswer, parseQuizMode, type QuizMode, type QuizQuestion } from "../../lib/quiz";
+import {
+  KANA_CHOICES,
+  buildQuestions,
+  checkTypedAnswer,
+  parseQuizMode,
+  type QuizMode,
+  type QuizQuestion,
+} from "../../lib/quiz";
 import { createRng } from "../../lib/shuffle";
 import { getState } from "../../lib/storage";
 import type { Kana, KanaScript } from "../../types/kana";
-import shared from "./kana.module.css";
-import practice from "./practice.module.css";
-import { QuizResult } from "./QuizResult";
-import styles from "./QuizPage.module.css";
+import shared from "../../styles/page.module.css";
+import practice from "../../styles/practice.module.css";
+import { QuizResult } from "../../components/QuizResult";
+import styles from "../../styles/quiz.module.css";
 import { useKanaActions } from "./useKanaActions";
 
 export function QuizPage() {
@@ -26,7 +33,7 @@ export function QuizPage() {
 }
 
 interface Session {
-  questions: QuizQuestion[];
+  questions: QuizQuestion<Kana>[];
   index: number;
   /** Per answered question: was it right? */
   results: boolean[];
@@ -37,7 +44,13 @@ function newSession(script: KanaScript, mode: QuizMode, pool?: Kana[]): Session 
   const state = getState();
   const selected = pool ? { items: pool, usedFallback: false } : itemsForSelection(script, state.kana.selection[script]);
   return {
-    questions: buildQuestions(selected.items, KANA[script], mode, state.progress, createRng(Date.now())),
+    questions: buildQuestions(
+      selected.items,
+      KANA[script],
+      state.progress,
+      createRng(Date.now()),
+      mode === "typing" ? null : KANA_CHOICES,
+    ),
     index: 0,
     results: [],
     usedFallback: selected.usedFallback,
@@ -142,10 +155,11 @@ function Quiz({ script, mode }: { script: KanaScript; mode: QuizMode }) {
       <div ref={stageRef} className={`${practice.stage} ${styles.stageWide}`}>
         {finished || !question ? (
           <QuizResult
-            script={script}
             score={score}
             total={total}
-            missed={missed}
+            missed={missed.map((k) => ({ id: k.id, primary: k.kana, secondary: k.romaji }))}
+            backTo={`/kana/${script}`}
+            backLabel={t("kana.backToChart")}
             onRetryMissed={() => setSession(newSession(script, mode, missed))}
             onNewQuiz={() => setSession(newSession(script, mode))}
           />
@@ -153,9 +167,9 @@ function Quiz({ script, mode }: { script: KanaScript; mode: QuizMode }) {
           <>
             <div className={practice.header}>
               <div className={practice.headerRow}>
-                <span>{t("kana.question", { n: session.index + 1, total })}</span>
+                <span>{t("practice.question", { n: session.index + 1, total })}</span>
               </div>
-              <ProgressBar value={session.results.length} max={total} label={t("kana.quiz")} />
+              <ProgressBar value={session.results.length} max={total} label={t("practice.quiz")} />
             </div>
 
             {mode === "choice-kana" ? (
@@ -193,7 +207,7 @@ function Quiz({ script, mode }: { script: KanaScript; mode: QuizMode }) {
                   enterKeyHint={answered ? "next" : "done"}
                 />
                 <Button type="submit" variant="primary">
-                  {answered ? t("kana.next") : t("kana.check")}
+                  {answered ? t("practice.next") : t("kana.check")}
                 </Button>
               </form>
             ) : (
@@ -220,7 +234,7 @@ function Quiz({ script, mode }: { script: KanaScript; mode: QuizMode }) {
             >
               {answered &&
                 (lastCorrect
-                  ? `✓ ${t("kana.correct")}`
+                  ? `✓ ${t("practice.correct")}`
                   : `✗ ${t("kana.incorrect", { kana: question.item.kana, romaji: question.item.romaji })}`)}
             </p>
 
@@ -230,7 +244,7 @@ function Quiz({ script, mode }: { script: KanaScript; mode: QuizMode }) {
                 {mode !== "typing" && (
                   <div className={styles.next}>
                     <Button variant="primary" onClick={next} autoFocus>
-                      {session.index + 1 >= total ? t("kana.seeResults") : t("kana.next")}
+                      {session.index + 1 >= total ? t("practice.seeResults") : t("practice.next")}
                     </Button>
                   </div>
                 )}

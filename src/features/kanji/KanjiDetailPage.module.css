@@ -1,0 +1,85 @@
+.layout {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .layout {
+    grid-template-columns: auto 1fr;
+    align-items: start;
+  }
+}
+
+.big {
+  display: block;
+  font-size: 5rem;
+  line-height: 1;
+  text-align: center;
+  margin-bottom: var(--space-3);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+}
+
+.facts dt {
+  color: var(--color-text-muted);
+}
+
+.facts dd {
+  margin: 0;
+}
+
+.meaning {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+}
+
+.examples {
+  display: grid;
+  gap: var(--space-2);
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.example {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.word {
+  font-size: 1.5rem;
+  line-height: 2;
+}
+
+.word rt {
+  font-size: 0.55em;
+  color: var(--color-text-muted);
+}
+
+.exampleMeaning {
+  flex: 1;
+  color: var(--color-text-muted);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: var(--space-8);
+}

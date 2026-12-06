@@ -9,10 +9,10 @@ import { isKanaScript, itemsForSelection } from "../../lib/kana";
 import { createRng, shuffle } from "../../lib/shuffle";
 import { getState } from "../../lib/storage";
 import type { Kana, KanaScript } from "../../types/kana";
-import styles from "./FlashcardsPage.module.css";
-import shared from "./kana.module.css";
+import styles from "../../styles/flashcards.module.css";
+import shared from "../../styles/page.module.css";
 import { KanaDetailDialog } from "./KanaDetailDialog";
-import practice from "./practice.module.css";
+import practice from "../../styles/practice.module.css";
 import { useKanaActions } from "./useKanaActions";
 
 /** A card marked "Again" comes back after this many other cards. */
@@ -87,7 +87,7 @@ function Flashcards({ script }: { script: KanaScript }) {
         <Link to={`/kana/${script}`}>← {t(`kana.${script}`)}</Link>
       </p>
       <h1>
-        {t(`kana.${script}`)} · {t("kana.flashcards")}
+        {t(`kana.${script}`)} · {t("practice.flashcards")}
       </h1>
       {deck.usedFallback && <p className={shared.notice}>{t("kana.selectionFallback")}</p>}
 
@@ -95,9 +95,9 @@ function Flashcards({ script }: { script: KanaScript }) {
         <div className={practice.stage}>
           <div className={practice.header}>
             <div className={practice.headerRow}>
-              <span>{t("kana.remaining", { count: deck.queue.length })}</span>
+              <span>{t("practice.remaining", { count: deck.queue.length })}</span>
             </div>
-            <ProgressBar value={done} max={deck.total} label={t("kana.flashcards")} />
+            <ProgressBar value={done} max={deck.total} label={t("practice.flashcards")} />
           </div>
 
           <button
@@ -106,7 +106,7 @@ function Flashcards({ script }: { script: KanaScript }) {
             className={styles.card}
             onClick={() => setFlipped(true)}
             disabled={flipped}
-            aria-label={flipped ? undefined : `${current.kana} — ${t("kana.flip")}`}
+            aria-label={flipped ? undefined : `${current.kana} — ${t("practice.flip")}`}
           >
             <span className={practice.bigKana} lang="ja">
               {current.kana}
@@ -114,7 +114,7 @@ function Flashcards({ script }: { script: KanaScript }) {
             {flipped ? (
               <span className={styles.answer}>{current.romaji}</span>
             ) : (
-              <span className={practice.hint}>{t("kana.flipHint")}</span>
+              <span className={practice.hint}>{t("practice.flipHint")}</span>
             )}
           </button>
 
@@ -122,12 +122,12 @@ function Flashcards({ script }: { script: KanaScript }) {
             <>
               <div className={`${practice.row} ${styles.tools}`}>
                 <SpeakButton text={current.kana} />
-                <Button onClick={() => setDetail(current)}>{t("kana.strokeOrder")}</Button>
+                <Button onClick={() => setDetail(current)}>{t("practice.strokeOrder")}</Button>
               </div>
               <div className={styles.buttons}>
-                <Button onClick={() => answer(false)}>1 · {t("kana.again")}</Button>
+                <Button onClick={() => answer(false)}>1 · {t("practice.again")}</Button>
                 <Button variant="primary" onClick={() => answer(true)} autoFocus>
-                  2 · {t("kana.gotIt")}
+                  2 · {t("practice.gotIt")}
                 </Button>
               </div>
             </>
@@ -135,11 +135,11 @@ function Flashcards({ script }: { script: KanaScript }) {
         </div>
       ) : (
         <div className={practice.stage}>
-          <h2>{t("kana.flashcardsDone")}</h2>
-          <p>{t("kana.flashcardsSummary", { total: deck.total, again: deck.again })}</p>
+          <h2>{t("practice.flashcardsDone")}</h2>
+          <p>{t("practice.flashcardsSummary", { total: deck.total, again: deck.again })}</p>
           <div className={shared.actions}>
             <Button variant="primary" onClick={() => setDeck(newDeck(script))}>
-              {t("kana.practiseAgain")}
+              {t("practice.practiseAgain")}
             </Button>
             <ButtonLink to={`/kana/${script}`}>{t("kana.backToChart")}</ButtonLink>
           </div>

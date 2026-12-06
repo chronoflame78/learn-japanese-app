@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { SpeakButton } from "../../components/SpeakButton";
 import { StrokeOrder } from "../../components/StrokeOrder";
 import { useT } from "../../i18n/useT";
+import { loadKanaStrokes } from "../../lib/strokes";
 import type { Kana } from "../../types/kana";
 import styles from "./KanaDetailDialog.module.css";
 
@@ -42,8 +43,8 @@ export function KanaDetailDialog({ item, onClose }: { item: Kana | null; onClose
             <span className={styles.romaji}>{item.romaji}</span>
             <SpeakButton text={item.kana} />
           </div>
-          <h2 className={styles.heading}>{t("kana.strokeOrder")}</h2>
-          <StrokeOrder key={item.id} text={item.kana} />
+          <h2 className={styles.heading}>{t("practice.strokeOrder")}</h2>
+          <StrokeOrder key={item.id} text={item.kana} load={loadKanaStrokes} />
         </div>
       )}
     </dialog>

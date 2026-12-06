@@ -1,37 +1,45 @@
-import { Button, ButtonLink } from "../../components/Button";
-import { useT } from "../../i18n/useT";
-import type { Kana, KanaScript } from "../../types/kana";
-import shared from "./kana.module.css";
-import styles from "./QuizPage.module.css";
+import { Button, ButtonLink } from "./Button";
+import { useT } from "../i18n/useT";
+import shared from "../styles/page.module.css";
+import styles from "../styles/quiz.module.css";
+
+export interface MissedItem {
+  id: string;
+  /** The character(s) shown large: "し", "日". */
+  primary: string;
+  /** The answer shown under it: "shi", "day; sun". */
+  secondary: string;
+}
 
 interface QuizResultProps {
-  script: KanaScript;
   score: number;
   total: number;
-  missed: Kana[];
+  missed: MissedItem[];
+  backTo: string;
+  backLabel: string;
   onRetryMissed: () => void;
   onNewQuiz: () => void;
 }
 
-export function QuizResult({ script, score, total, missed, onRetryMissed, onNewQuiz }: QuizResultProps) {
+export function QuizResult({ score, total, missed, backTo, backLabel, onRetryMissed, onNewQuiz }: QuizResultProps) {
   const { t } = useT();
   return (
     <section aria-labelledby="quiz-result">
       <h2 id="quiz-result" className={styles.score} tabIndex={-1}>
-        {t("kana.score", { score, total })}
+        {t("practice.score", { score, total })}
       </h2>
       {missed.length === 0 ? (
-        <p>{t("kana.perfect")}</p>
+        <p>{t("practice.perfect")}</p>
       ) : (
         <>
-          <h3>{t("kana.missed")}</h3>
+          <h3>{t("practice.missed")}</h3>
           <ul className={styles.missedList}>
             {missed.map((item) => (
               <li key={item.id} className={styles.missedItem}>
                 <span className={styles.missedKana} lang="ja">
-                  {item.kana}
+                  {item.primary}
                 </span>
-                <span className={styles.missedRomaji}>{item.romaji}</span>
+                <span className={styles.missedRomaji}>{item.secondary}</span>
               </li>
             ))}
           </ul>
@@ -40,13 +48,13 @@ export function QuizResult({ script, score, total, missed, onRetryMissed, onNewQ
       <div className={shared.actions}>
         {missed.length > 0 && (
           <Button variant="primary" onClick={onRetryMissed}>
-            {t("kana.retryMissed")}
+            {t("practice.retryMissed")}
           </Button>
         )}
         <Button variant={missed.length > 0 ? "default" : "primary"} onClick={onNewQuiz}>
-          {t("kana.newQuiz")}
+          {t("practice.newQuiz")}
         </Button>
-        <ButtonLink to={`/kana/${script}`}>{t("kana.backToChart")}</ButtonLink>
+        <ButtonLink to={backTo}>{backLabel}</ButtonLink>
       </div>
     </section>
   );

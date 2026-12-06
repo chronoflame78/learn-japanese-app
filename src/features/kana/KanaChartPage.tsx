@@ -7,9 +7,10 @@ import { chartSections, isKanaScript } from "../../lib/kana";
 import { QUIZ_MODES, type QuizMode } from "../../lib/quiz";
 import { useAppState } from "../../lib/storage";
 import type { Kana, KanaRowKey, KanaScript } from "../../types/kana";
-import shared from "./kana.module.css";
+import shared from "../../styles/page.module.css";
 import { KanaChart } from "./KanaChart";
 import styles from "./KanaChartPage.module.css";
+import practice from "../../styles/practice.module.css";
 import { KanaDetailDialog } from "./KanaDetailDialog";
 import { useKanaActions } from "./useKanaActions";
 
@@ -87,19 +88,19 @@ function Chart({ script }: { script: KanaScript }) {
         </ul>
       </aside>
 
-      <div className={styles.startBar}>
-        <span className={styles.count} aria-live="polite">
-          {nothingSelected ? t("kana.selectAtLeastOne") : t("kana.selectedCount", { count: selectedCount })}
+      <div className={practice.startBar}>
+        <span className={practice.count} aria-live="polite">
+          {nothingSelected ? t("kana.selectAtLeastOne") : t("practice.selectedCount", { count: selectedCount })}
         </span>
         <ButtonLink to={`/kana/${script}/flashcards`} disabled={nothingSelected}>
-          {t("kana.flashcards")}
+          {t("practice.flashcards")}
         </ButtonLink>
         <label className="visually-hidden" htmlFor="quiz-mode">
-          {t("kana.quizMode")}
+          {t("practice.quizMode")}
         </label>
         <select
           id="quiz-mode"
-          className={styles.select}
+          className={practice.select}
           value={mode}
           onChange={(e) => setMode(e.target.value as QuizMode)}
         >
@@ -110,7 +111,7 @@ function Chart({ script }: { script: KanaScript }) {
           ))}
         </select>
         <ButtonLink to={`/kana/${script}/quiz?mode=${mode}`} variant="primary" disabled={nothingSelected}>
-          {t("kana.startQuiz")}
+          {t("practice.startQuiz")}
         </ButtonLink>
       </div>
 

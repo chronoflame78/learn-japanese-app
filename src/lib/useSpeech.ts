@@ -1,38 +1,64 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useSyncExternalStore } from "react";
 
-function findJapaneseVoice(): SpeechSynthesisVoice | null {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return null;
-  return window.speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith("ja")) ?? null;
+// One shared view of the device's Japanese voice. Browsers load voices
+// asynchronously and fire `voiceschanged` once they are ready; a component that
+// mounts after that event (or reads before it and subscribes after) would otherwise
+// never see the voice. So the voice is tracked once, for the whole app.
+
+let voice: SpeechSynthesisVoice | null = null;
+let started = false;
+const listeners = new Set<() => void>();
+
+function supported(): boolean {
+  return typeof window !== "undefined" && "speechSynthesis" in window;
 }
+
+function refresh() {
+  const found = window.speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith("ja")) ?? null;
+  if (found !== voice) {
+    voice = found;
+    listeners.forEach((listener) => listener());
+  }
+}
+
+function start() {
+  if (started || !supported()) return;
+  started = true;
+  window.speechSynthesis.addEventListener("voiceschanged", refresh);
+  refresh();
+  // Some browsers never fire `voiceschanged`; check again a few times after load.
+  for (const ms of [250, 1000, 3000]) window.setTimeout(refresh, ms);
+}
+
+function subscribe(listener: () => void): () => void {
+  start();
+  listeners.add(listener);
+  return () => listeners.delete(listener);
+}
+
+const getVoice = () => voice;
+const getServerVoice = () => null;
 
 /**
  * Japanese text-to-speech via the browser. Returns `null` when the device has no
  * Japanese voice, so callers can hide the play button.
  */
 export function useSpeech(): ((text: string) => void) | null {
-  const [voice, setVoice] = useState<SpeechSynthesisVoice | null>(findJapaneseVoice);
-
-  useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    const synth = window.speechSynthesis;
-    const update = () => setVoice(findJapaneseVoice());
-    synth.addEventListener("voiceschanged", update);
-    return () => synth.removeEventListener("voiceschanged", update);
-  }, []);
+  const current = useSyncExternalStore(subscribe, getVoice, getServerVoice);
 
   const speak = useCallback(
     (text: string) => {
-      if (!voice) return;
+      if (!current) return;
       const synth = window.speechSynthesis;
       synth.cancel();
       const utterance = new SpeechSynthesisUtterance(text);
-      utterance.voice = voice;
-      utterance.lang = voice.lang;
+      utterance.voice = current;
+      utterance.lang = current.lang;
       utterance.rate = 0.8;
       synth.speak(utterance);
     },
-    [voice],
+    [current],
   );
 
-  return voice ? speak : null;
+  return current ? speak : null;
 }

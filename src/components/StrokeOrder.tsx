@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useT } from "../i18n/useT";
-import { useKanaStrokes } from "../lib/strokes";
+import { useStrokes, type StrokeLoader } from "../lib/strokes";
 import type { StrokeData } from "../types/strokes";
 import { Button } from "./Button";
 import styles from "./StrokeOrder.module.css";
@@ -9,13 +9,16 @@ function prefersReducedMotion(): boolean {
   return typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
-/** Animated stroke order for one or more characters (e.g. "きゃ" draws き then ゃ). */
-export function StrokeOrder({ text }: { text: string }) {
+/**
+ * Animated stroke order for one or more characters (e.g. "きゃ" draws き then ゃ).
+ * `load` supplies the stroke data (kana: bundled file; kanji: one file per character).
+ */
+export function StrokeOrder({ text, load }: { text: string; load: StrokeLoader }) {
   const { t } = useT();
-  const state = useKanaStrokes();
+  const state = useStrokes(load, text);
 
-  if (state.status === "loading") return <p>{t("kana.strokeLoading")}</p>;
-  if (state.status === "error") return <p>{t("kana.strokeError")}</p>;
+  if (state.status === "loading") return <p>{t("practice.strokeLoading")}</p>;
+  if (state.status === "error") return <p>{t("practice.strokeError")}</p>;
   return <StrokeAnimation text={text} data={state.data} />;
 }
 
@@ -40,7 +43,7 @@ function StrokeAnimation({ text, data }: { text: string; data: StrokeData }) {
   const [animating, setAnimating] = useState(!reduced);
   const [run, setRun] = useState(0);
 
-  if (total === 0) return <p>{t("kana.strokeError")}</p>;
+  if (total === 0) return <p>{t("practice.strokeError")}</p>;
 
   const play = () => {
     setDrawn(0);
@@ -97,11 +100,11 @@ function StrokeAnimation({ text, data }: { text: string; data: StrokeData }) {
         ))}
       </div>
       <div className={styles.controls}>
-        <Button onClick={play}>{drawn === 0 && !animating ? t("kana.strokePlay") : t("kana.strokeReplay")}</Button>
+        <Button onClick={play}>{drawn === 0 && !animating ? t("practice.strokePlay") : t("practice.strokeReplay")}</Button>
         <span className={styles.status} aria-live="polite">
-          {t("kana.strokeCount", { n: shown, total })}
+          {t("practice.strokeCount", { n: shown, total })}
         </span>
-        <Button onClick={step}>{t("kana.strokeStep")}</Button>
+        <Button onClick={step}>{t("practice.strokeStep")}</Button>
       </div>
     </div>
   );

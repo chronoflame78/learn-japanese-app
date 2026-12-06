@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from "react";
 import { isLocale, type Locale } from "../types/i18n";
 import { KANA_SCRIPTS, type KanaRowKey, type KanaScript } from "../types/kana";
+import { KANJI_SOURCES, LESSON_COUNT, type KanjiSelection, type KanjiSourceFilter } from "../types/kanji";
 import type { ItemProgress, ProgressMap } from "../types/progress";
 import { defaultSelection } from "./kana";
 
@@ -10,7 +11,7 @@ import { defaultSelection } from "./kana";
  * `migrate` so existing learners keep their data.
  */
 export interface AppState {
-  version: 2;
+  version: 3;
   settings: {
     /** null = not chosen yet; follow the browser language. */
     locale: Locale | null;
@@ -21,10 +22,14 @@ export interface AppState {
     /** Rows chosen for practice, per script: "basic:k", "yoon:ky"… */
     selection: Record<KanaScript, KanaRowKey[]>;
   };
+  kanji: {
+    /** Lessons and source chosen for kanji practice. */
+    selection: KanjiSelection;
+  };
 }
 
 export const STORAGE_KEY = "lja:state";
-export const CURRENT_VERSION = 2;
+export const CURRENT_VERSION = 3;
 
 export function defaultState(): AppState {
   return {
@@ -32,7 +37,12 @@ export function defaultState(): AppState {
     settings: { locale: null },
     progress: {},
     kana: { selection: { hiragana: defaultSelection("hiragana"), katakana: defaultSelection("katakana") } },
+    kanji: { selection: defaultKanjiSelection() },
   };
+}
+
+export function defaultKanjiSelection(): KanjiSelection {
+  return { lessons: [1], source: "both" };
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -77,6 +87,20 @@ function readSelection(raw: unknown): Record<KanaScript, KanaRowKey[]> {
   return selection;
 }
 
+function readKanjiSelection(raw: unknown): KanjiSelection {
+  const fallback = defaultKanjiSelection();
+  if (!isRecord(raw)) return fallback;
+  const lessons = Array.isArray(raw.lessons)
+    ? [...new Set(raw.lessons.filter((n): n is number => Number.isInteger(n) && n >= 1 && n <= LESSON_COUNT))].sort(
+        (a, b) => a - b,
+      )
+    : fallback.lessons;
+  const source = (KANJI_SOURCES as readonly unknown[]).includes(raw.source)
+    ? (raw.source as KanjiSourceFilter)
+    : fallback.source;
+  return { lessons, source };
+}
+
 /** Turns whatever was stored (any version, possibly corrupt) into a valid current state. */
 export function migrate(raw: unknown): AppState {
   if (!isRecord(raw)) return defaultState();
@@ -87,13 +111,15 @@ export function migrate(raw: unknown): AppState {
     // v1 → v2: only settings existed; add empty progress and default selections.
     return { ...defaultState(), settings: { locale } };
   }
-  if (raw.version !== CURRENT_VERSION) return defaultState();
+  // v2 → v3 added `kanji`; reading it below falls back to the default when absent.
+  if (raw.version !== 2 && raw.version !== CURRENT_VERSION) return defaultState();
 
   return {
     version: CURRENT_VERSION,
     settings: { locale },
     progress: readProgress(raw.progress),
     kana: { selection: readSelection(isRecord(raw.kana) ? raw.kana.selection : undefined) },
+    kanji: { selection: readKanjiSelection(isRecord(raw.kanji) ? raw.kanji.selection : undefined) },
   };
 }
 

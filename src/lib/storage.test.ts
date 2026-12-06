@@ -24,12 +24,12 @@ describe("storage", () => {
   });
 
   it("drops an invalid locale", () => {
-    expect(migrate({ version: 2, settings: { locale: "fr" } }).settings.locale).toBeNull();
+    expect(migrate({ version: 3, settings: { locale: "fr" } }).settings.locale).toBeNull();
   });
 
-  it("migrates v1 to v2, keeping the locale", () => {
+  it("migrates v1 to the current version, keeping the locale", () => {
     const migrated = migrate({ version: 1, settings: { locale: "vi" } });
-    expect(migrated.version).toBe(2);
+    expect(migrated.version).toBe(3);
     expect(migrated.settings.locale).toBe("vi");
     expect(migrated.progress).toEqual({});
     expect(migrated.kana.selection).toEqual(defaultState().kana.selection);
@@ -37,7 +37,7 @@ describe("storage", () => {
 
   it("drops malformed progress entries individually", () => {
     const migrated = migrate({
-      version: 2,
+      version: 3,
       progress: {
         "hira-a": { correct: 1, wrong: 0, streak: 1, lastSeen: 10 },
         "hira-i": { correct: -1, wrong: 0, streak: 0, lastSeen: 10 },
@@ -45,6 +45,26 @@ describe("storage", () => {
       },
     });
     expect(Object.keys(migrated.progress)).toEqual(["hira-a"]);
+  });
+
+  it("migrates v2 to v3, keeping kana progress and selection", () => {
+    const v2 = {
+      version: 2,
+      settings: { locale: "vi" },
+      progress: { "hira-ka": { correct: 3, wrong: 1, streak: 2, lastSeen: 9 } },
+      kana: { selection: { hiragana: ["basic:k"], katakana: ["basic:a"] } },
+    };
+    const migrated = migrate(v2);
+    expect(migrated.version).toBe(3);
+    expect(migrated.settings.locale).toBe("vi");
+    expect(migrated.progress).toEqual(v2.progress);
+    expect(migrated.kana.selection).toEqual(v2.kana.selection);
+    expect(migrated.kanji.selection).toEqual({ lessons: [1], source: "both" });
+  });
+
+  it("drops invalid kanji lessons and sources", () => {
+    const migrated = migrate({ version: 3, kanji: { selection: { lessons: [3, 0, 51, 2.5, 3, 1], source: "x" } } });
+    expect(migrated.kanji.selection).toEqual({ lessons: [1, 3], source: "both" });
   });
 
   it("updateState persists the change and updates getState", () => {

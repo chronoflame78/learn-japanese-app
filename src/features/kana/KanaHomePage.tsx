@@ -7,7 +7,7 @@ import { KANA } from "../../lib/kana";
 import { countKnown } from "../../lib/progress";
 import { useAppState } from "../../lib/storage";
 import { KANA_SCRIPTS, type KanaScript } from "../../types/kana";
-import shared from "./kana.module.css";
+import shared from "../../styles/page.module.css";
 import styles from "./KanaHomePage.module.css";
 import { useKanaActions } from "./useKanaActions";
 
@@ -54,7 +54,7 @@ export function KanaHomePage() {
               setResetDone(true);
             }}
           >
-            {t("kana.resetYes")}
+            {t("practice.resetYes")}
           </Button>
           <Button onClick={() => setConfirming(null)}>{t("common.cancel")}</Button>
         </div>
@@ -72,7 +72,7 @@ export function KanaHomePage() {
               {t("kana.reset", { script: t(`kana.${script}`) })}
             </Button>
           ))}
-          <span aria-live="polite">{resetDone ? t("kana.resetDone") : ""}</span>
+          <span aria-live="polite">{resetDone ? t("practice.resetDone") : ""}</span>
         </div>
       )}
     </>

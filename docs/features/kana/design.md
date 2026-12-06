@@ -343,6 +343,17 @@ Automated (Vitest + React Testing Library — harness already exists):
 - Vietnamese labels fit in buttons and the mode picker.
 - Dark mode colours for correct/incorrect feedback.
 
+## Changes made for the kanji feature
+
+Made by the kanji feature (`docs/features/kanji/design.md`, approved 2026-12-04); kana behaviour is
+unchanged:
+
+- `src/lib/quiz.ts` becomes generic over item type (kana passes `romaji`/`group`).
+- `StrokeOrder` receives its stroke data from the caller instead of loading kana data
+  itself.
+- Flashcard/quiz strings shared with kanji (`kana.again`, `kana.next`, …) move to a
+  `practice.*` key prefix.
+
 ## Not in scope
 
 Handwriting input, spaced-repetition scheduling, export/import of

@@ -96,7 +96,7 @@ export function KanaChart({ section, selection, progress, showRomaji, onToggleRo
                         {status !== "unseen" && (
                           <span className={`${styles.dot} ${styles[status]}`} aria-hidden="true" />
                         )}
-                        <span className="visually-hidden">, {t(`kana.status.${status}`)}</span>
+                        <span className="visually-hidden">, {t(`practice.status.${status}`)}</span>
                       </button>
                     </td>
                   );

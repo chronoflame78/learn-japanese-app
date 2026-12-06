@@ -6,7 +6,11 @@ import { KanaHomePage } from "../features/kana/KanaHomePage";
 import { KanaChartPage } from "../features/kana/KanaChartPage";
 import { FlashcardsPage } from "../features/kana/FlashcardsPage";
 import { QuizPage } from "../features/kana/QuizPage";
-import { KanjiPage } from "../features/kanji/KanjiPage";
+import { KanjiHomePage } from "../features/kanji/KanjiHomePage";
+import { KanjiLessonPage } from "../features/kanji/KanjiLessonPage";
+import { KanjiDetailPage } from "../features/kanji/KanjiDetailPage";
+import { KanjiFlashcardsPage } from "../features/kanji/KanjiFlashcardsPage";
+import { KanjiQuizPage } from "../features/kanji/KanjiQuizPage";
 import { GrammarPage } from "../features/grammar/GrammarPage";
 import { SettingsPage } from "../features/settings/SettingsPage";
 
@@ -20,7 +24,11 @@ export const routes: RouteObject[] = [
       { path: "kana/:script", element: <KanaChartPage /> },
       { path: "kana/:script/flashcards", element: <FlashcardsPage /> },
       { path: "kana/:script/quiz", element: <QuizPage /> },
-      { path: "kanji", element: <KanjiPage /> },
+      { path: "kanji", element: <KanjiHomePage /> },
+      { path: "kanji/lesson/:n", element: <KanjiLessonPage /> },
+      { path: "kanji/k/:kanji", element: <KanjiDetailPage /> },
+      { path: "kanji/flashcards", element: <KanjiFlashcardsPage /> },
+      { path: "kanji/quiz", element: <KanjiQuizPage /> },
       { path: "grammar", element: <GrammarPage /> },
       { path: "settings", element: <SettingsPage /> },
       { path: "*", element: <NotFoundPage /> },

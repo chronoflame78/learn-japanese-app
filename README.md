@@ -7,8 +7,8 @@ Runs entirely in the browser: no server, no database, no account. Content ships 
 JSON files; your progress is saved in your browser. Works on mobile and desktop, in
 **English** or **Vietnamese** (Tiếng Việt).
 
-> Status: early development. Kana is built; kanji and grammar are planned — see
-> `docs/features/` for each feature's design.
+> Status: early development. Kana is built; kanji has lessons 1–5 (draft content,
+> being checked); grammar is planned. See `docs/features/` for each feature's design.
 
 ## Features
 
@@ -104,6 +104,12 @@ any code is written.
   [KanjiVG](https://kanjivg.tagaini.net/) © Ulrich Apel, licensed
   [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The generated files
   keep that licence. To regenerate them, download the KanjiVG SVGs for the characters
-  you need and run `node scripts/build-kana-strokes.mjs <svg-folder>`.
+  you need and run `node scripts/build-strokes.mjs <kana|kanji> <svg-folder>`.
+- Kanji readings, stroke counts and some English meanings are based on
+  [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) © the Electronic
+  Dictionary Research and Development Group, licensed
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). To fill empty fields in
+  new kanji entries, run `node scripts/fill-kanji.mjs <kanjidic2.xml>`.
+- Kanji stroke files are in `public/strokes/`, generated from KanjiVG as above.
 - Lesson order follows Minna no Nihongo (3A Corporation). Personal project, not
   affiliated with 3A Corporation.

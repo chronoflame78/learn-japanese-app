@@ -69,7 +69,8 @@ src/
   components/       # Shared presentational components (Card, Ruby, Button, ...)
   data/
     kana/           # hiragana.json, katakana.json
-    kanji/          # lesson-01.json ... lesson-50.json
+    kanji/          # lesson-01.json ... lesson-50.json, index.ts (lazy loader)
+    strokes/        # kana.json (KanjiVG); kanji stroke files live in public/strokes/
     grammar/        # lesson-01.json ... lesson-50.json
   i18n/             # en.json, vi.json, I18nProvider, useT
   lib/              # storage.ts, quiz/shuffle helpers, progress logic (pure functions)
@@ -101,10 +102,16 @@ The JSON files are the app's "database". Treat their shape as a contract.
 - **Lessons** are integers `1–50`, matching Minna no Nihongo lesson numbers.
 - **Kanji sources — both are used**: kanji from the companion kanji book
   (*Minna no Nihongo Shokyu Kanji*) **and** kanji appearing in each main lesson's
-  vocabulary. Each kanji records which source(s) it comes from; the exact data shape
-  is defined in the kanji feature's design doc.
-- **Hán Việt readings** (`hanViet`) are stored on kanji and shown **only in the
-  Vietnamese interface**.
+  vocabulary. Each kanji has `sources: { book?, vocab? }` (lesson numbers) and lives
+  in the file of its **first** lesson, `min(book, vocab)`. One entry per kanji, ID
+  `kanji-<character>`. Full shape: `src/types/kanji.ts` and
+  `docs/features/kanji/design.md`.
+- **Hán Việt readings** (`hanViet`, upper case) are stored on kanji and shown **only in
+  the Vietnamese interface**. They are written by hand, not generated.
+- **Adding kanji**: write entries with empty `onyomi`/`kunyomi`/`strokeCount`, run
+  `node scripts/fill-kanji.mjs <kanjidic2.xml>` to fill them, review the readings, then
+  generate stroke files with `node scripts/build-strokes.mjs kanji <kanjivg-svg-folder>`.
+  Unreviewed lessons are tracked in `docs/features/kanji/content-review.md`.
 - **Data validation tests** (`src/data/*.test.ts`) check every file against its
   type's rules: required fields, both locales present, unique IDs, lesson range,
   no duplicate kanji across lessons. Adding a data file means it is covered by these
