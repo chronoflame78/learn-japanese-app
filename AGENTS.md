@@ -173,5 +173,6 @@ examples and explanations.
 
 - **Never commit or push without explicit permission from the user.** Approval of a
   design is not permission to commit.
+- Commit and push directly to `main`; don't create feature branches.
 - Never commit `node_modules/`, `dist/`, or secrets.
 - Commit messages: imperative mood, short summary line (e.g. `Add katakana quiz`).
