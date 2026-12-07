@@ -11,7 +11,7 @@ import { defaultSelection } from "./kana";
  * `migrate` so existing learners keep their data.
  */
 export interface AppState {
-  version: 3;
+  version: 4;
   settings: {
     /** null = not chosen yet; follow the browser language. */
     locale: Locale | null;
@@ -26,10 +26,18 @@ export interface AppState {
     /** Lessons and source chosen for kanji practice. */
     selection: KanjiSelection;
   };
+  reading: ReadingState;
+}
+
+export interface ReadingState {
+  /** Passage ID → epoch ms when the learner marked it as read. */
+  read: Record<string, number>;
+  /** Show spaces between words in passages. */
+  spacing: boolean;
 }
 
 export const STORAGE_KEY = "lja:state";
-export const CURRENT_VERSION = 3;
+export const CURRENT_VERSION = 4;
 
 export function defaultState(): AppState {
   return {
@@ -38,6 +46,7 @@ export function defaultState(): AppState {
     progress: {},
     kana: { selection: { hiragana: defaultSelection("hiragana"), katakana: defaultSelection("katakana") } },
     kanji: { selection: defaultKanjiSelection() },
+    reading: { read: {}, spacing: true },
   };
 }
 
@@ -101,6 +110,17 @@ function readKanjiSelection(raw: unknown): KanjiSelection {
   return { lessons, source };
 }
 
+function readReading(raw: unknown): ReadingState {
+  if (!isRecord(raw)) return defaultState().reading;
+  const read: Record<string, number> = {};
+  if (isRecord(raw.read)) {
+    for (const [id, at] of Object.entries(raw.read)) {
+      if (typeof at === "number" && Number.isFinite(at)) read[id] = at;
+    }
+  }
+  return { read, spacing: typeof raw.spacing === "boolean" ? raw.spacing : true };
+}
+
 /** Turns whatever was stored (any version, possibly corrupt) into a valid current state. */
 export function migrate(raw: unknown): AppState {
   if (!isRecord(raw)) return defaultState();
@@ -111,8 +131,9 @@ export function migrate(raw: unknown): AppState {
     // v1 → v2: only settings existed; add empty progress and default selections.
     return { ...defaultState(), settings: { locale } };
   }
-  // v2 → v3 added `kanji`; reading it below falls back to the default when absent.
-  if (raw.version !== 2 && raw.version !== CURRENT_VERSION) return defaultState();
+  // v2 → v3 added `kanji` and v3 → v4 added `reading`; reading them below falls back
+  // to the defaults when absent.
+  if (raw.version !== 2 && raw.version !== 3 && raw.version !== CURRENT_VERSION) return defaultState();
 
   return {
     version: CURRENT_VERSION,
@@ -120,6 +141,7 @@ export function migrate(raw: unknown): AppState {
     progress: readProgress(raw.progress),
     kana: { selection: readSelection(isRecord(raw.kana) ? raw.kana.selection : undefined) },
     kanji: { selection: readKanjiSelection(isRecord(raw.kanji) ? raw.kanji.selection : undefined) },
+    reading: readReading(raw.reading),
   };
 }
 

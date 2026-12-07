@@ -1,0 +1,98 @@
+.sentence {
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.kana {
+  margin: 0;
+  font-family: var(--font-ja);
+  font-size: 1.5rem;
+  line-height: 2.4;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 640px) {
+  .kana {
+    font-size: 1.75rem;
+  }
+}
+
+/* A word reads as plain text; the tap area stays ≥ 44 px tall. */
+.word {
+  min-height: var(--tap-size);
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  line-height: 1.2;
+  vertical-align: baseline;
+  cursor: pointer;
+  transition: background-color var(--transition);
+}
+
+.unit {
+  white-space: nowrap;
+}
+
+/* With spaces on, short words (は, を) still get a 44 px wide tap area. */
+.spaced .word {
+  min-width: var(--tap-size);
+  padding: 0 0.15em;
+}
+
+.word:hover {
+  background: var(--color-accent-soft);
+}
+
+.word[aria-pressed="true"] {
+  background: var(--color-accent-soft);
+}
+
+.word rt {
+  font-family: var(--font-ui);
+  font-size: 0.5em;
+  color: var(--color-accent);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+  margin-top: var(--space-2);
+}
+
+.toggle {
+  min-height: var(--tap-size);
+  padding: 0 var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.toggle[aria-pressed="true"] {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+
+.toggle:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
+.romaji {
+  margin: var(--space-3) 0 0;
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+}
+
+.meaning {
+  margin: var(--space-2) 0 0;
+}

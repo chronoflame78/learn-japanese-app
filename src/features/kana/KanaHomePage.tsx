@@ -9,6 +9,7 @@ import { useAppState } from "../../lib/storage";
 import { KANA_SCRIPTS, type KanaScript } from "../../types/kana";
 import shared from "../../styles/page.module.css";
 import styles from "./KanaHomePage.module.css";
+import { ReadingCard } from "./ReadingCard";
 import { useKanaActions } from "./useKanaActions";
 
 const GLYPH: Record<KanaScript, string> = { hiragana: "あ", katakana: "ア" };
@@ -41,6 +42,9 @@ export function KanaHomePage() {
             </li>
           );
         })}
+        <li>
+          <ReadingCard />
+        </li>
       </ul>
 
       {confirming ? (

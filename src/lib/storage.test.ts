@@ -29,7 +29,7 @@ describe("storage", () => {
 
   it("migrates v1 to the current version, keeping the locale", () => {
     const migrated = migrate({ version: 1, settings: { locale: "vi" } });
-    expect(migrated.version).toBe(3);
+    expect(migrated.version).toBe(4);
     expect(migrated.settings.locale).toBe("vi");
     expect(migrated.progress).toEqual({});
     expect(migrated.kana.selection).toEqual(defaultState().kana.selection);
@@ -47,7 +47,7 @@ describe("storage", () => {
     expect(Object.keys(migrated.progress)).toEqual(["hira-a"]);
   });
 
-  it("migrates v2 to v3, keeping kana progress and selection", () => {
+  it("migrates v2 to the current version, keeping kana progress and selection", () => {
     const v2 = {
       version: 2,
       settings: { locale: "vi" },
@@ -55,11 +55,36 @@ describe("storage", () => {
       kana: { selection: { hiragana: ["basic:k"], katakana: ["basic:a"] } },
     };
     const migrated = migrate(v2);
-    expect(migrated.version).toBe(3);
+    expect(migrated.version).toBe(4);
     expect(migrated.settings.locale).toBe("vi");
     expect(migrated.progress).toEqual(v2.progress);
     expect(migrated.kana.selection).toEqual(v2.kana.selection);
     expect(migrated.kanji.selection).toEqual({ lessons: [1], source: "both" });
+  });
+
+  it("migrates v3 to v4, keeping everything and adding default reading state", () => {
+    const v3 = {
+      version: 3,
+      settings: { locale: "en" },
+      progress: { "kanji-日": { correct: 1, wrong: 0, streak: 1, lastSeen: 7 } },
+      kana: { selection: { hiragana: ["basic:s"], katakana: ["basic:a"] } },
+      kanji: { selection: { lessons: [2, 4], source: "book" } },
+    };
+    const migrated = migrate(v3);
+    expect(migrated.version).toBe(4);
+    expect(migrated.progress).toEqual(v3.progress);
+    expect(migrated.kana.selection).toEqual(v3.kana.selection);
+    expect(migrated.kanji.selection).toEqual(v3.kanji.selection);
+    expect(migrated.reading).toEqual({ read: {}, spacing: true });
+  });
+
+  it("drops malformed reading fields individually", () => {
+    const migrated = migrate({
+      version: 4,
+      reading: { read: { a: 5, b: "x", c: Number.NaN }, spacing: "no" },
+    });
+    expect(migrated.reading).toEqual({ read: { a: 5 }, spacing: true });
+    expect(migrate({ version: 4, reading: { read: {}, spacing: false } }).reading.spacing).toBe(false);
   });
 
   it("drops invalid kanji lessons and sources", () => {

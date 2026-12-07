@@ -1,0 +1,1886 @@
+[
+  {
+    "id": "reading-hiragana-1-jikoshokai",
+    "level": "hiragana-1",
+    "title": {
+      "en": "Introducing myself",
+      "vi": "Giới thiệu bản thân"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "はじめまして",
+            "romaji": "hajimemashite"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Nice to meet you.",
+          "vi": "Rất vui được gặp bạn."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "なかむら",
+            "romaji": "Nakamura"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I am Nakamura.",
+          "vi": "Tôi là Nakamura."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "がくせい",
+            "romaji": "gakusei"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I am a student.",
+          "vi": "Tôi là sinh viên."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "にほんご",
+            "romaji": "nihongo"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "すき",
+            "romaji": "suki"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I like Japanese.",
+          "vi": "Tôi thích tiếng Nhật."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "どうぞ",
+            "romaji": "dōzo"
+          },
+          {
+            "kana": "よろしく",
+            "romaji": "yoroshiku"
+          },
+          {
+            "kana": "おねがいします",
+            "romaji": "onegaishimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I look forward to getting to know you.",
+          "vi": "Rất mong được bạn giúp đỡ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-1-heya",
+    "level": "hiragana-1",
+    "title": {
+      "en": "My room",
+      "vi": "Phòng của tôi"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "これ",
+            "romaji": "kore"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "へや",
+            "romaji": "heya"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "This is my room.",
+          "vi": "Đây là phòng của tôi."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "へや",
+            "romaji": "heya"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "つくえ",
+            "romaji": "tsukue"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "いす",
+            "romaji": "isu"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "There is a desk and a chair in the room.",
+          "vi": "Trong phòng có một cái bàn và một cái ghế."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "つくえ",
+            "romaji": "tsukue"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "うえ",
+            "romaji": "ue"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ほん",
+            "romaji": "hon"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "There is a book on the desk.",
+          "vi": "Trên bàn có một quyển sách."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ほん",
+            "romaji": "hon"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "あかい",
+            "romaji": "akai"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The book is red.",
+          "vi": "Quyển sách màu đỏ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "まど",
+            "romaji": "mado"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "そば",
+            "romaji": "soba"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ねこ",
+            "romaji": "neko"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "います",
+            "romaji": "imasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "There is a cat by the window.",
+          "vi": "Cạnh cửa sổ có một con mèo."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-1-kaimono",
+    "level": "hiragana-1",
+    "title": {
+      "en": "Shopping",
+      "vi": "Đi mua sắm"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "きのう",
+            "romaji": "kinō"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "かいもの",
+            "romaji": "kaimono"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "いきました",
+            "romaji": "ikimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Yesterday I went shopping.",
+          "vi": "Hôm qua tôi đã đi mua sắm."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "くつ",
+            "romaji": "kutsu"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "かいました",
+            "romaji": "kaimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I bought shoes.",
+          "vi": "Tôi đã mua giày."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "くつ",
+            "romaji": "kutsu"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "さんぜんえん",
+            "romaji": "sanzen'en"
+          },
+          {
+            "kana": "でした",
+            "romaji": "deshita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The shoes were 3,000 yen.",
+          "vi": "Đôi giày giá 3.000 yên."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "すこし",
+            "romaji": "sukoshi"
+          },
+          {
+            "kana": "たかい",
+            "romaji": "takai"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "とても",
+            "romaji": "totemo"
+          },
+          {
+            "kana": "いい",
+            "romaji": "ii"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "They were a little expensive, but very good.",
+          "vi": "Hơi đắt một chút nhưng rất tốt."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "あした",
+            "romaji": "ashita"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ともだち",
+            "romaji": "tomodachi"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "えいが",
+            "romaji": "eiga"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "みます",
+            "romaji": "mimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Tomorrow I will watch a film with a friend.",
+          "vi": "Ngày mai tôi sẽ xem phim với bạn."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-2-ichinichi",
+    "level": "hiragana-2",
+    "title": {
+      "en": "My day",
+      "vi": "Một ngày của tôi"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "まいあさ",
+            "romaji": "maiasa"
+          },
+          {
+            "kana": "ろくじ",
+            "romaji": "rokuji"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "おきます",
+            "romaji": "okimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I get up at six every morning.",
+          "vi": "Mỗi sáng tôi thức dậy lúc sáu giờ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ごはん",
+            "romaji": "gohan"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "みそしる",
+            "romaji": "misoshiru"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "たべます",
+            "romaji": "tabemasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I eat rice and miso soup.",
+          "vi": "Tôi ăn cơm và canh miso."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "しちじはん",
+            "romaji": "shichijihan"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "でんしゃ",
+            "romaji": "densha"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "がっこう",
+            "romaji": "gakkō"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "いきます",
+            "romaji": "ikimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "At half past seven I go to school by train.",
+          "vi": "Bảy giờ rưỡi tôi đi học bằng tàu điện."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ごご",
+            "romaji": "gogo"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "としょかん",
+            "romaji": "toshokan"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "べんきょう",
+            "romaji": "benkyō"
+          },
+          {
+            "kana": "します",
+            "romaji": "shimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "In the afternoon I study at the library.",
+          "vi": "Buổi chiều tôi học ở thư viện."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "よる",
+            "romaji": "yoru"
+          },
+          {
+            "kana": "じゅういちじ",
+            "romaji": "jūichiji"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ねます",
+            "romaji": "nemasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "At night I go to bed at eleven.",
+          "vi": "Buổi tối tôi đi ngủ lúc mười một giờ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-2-tomodachi",
+    "level": "hiragana-2",
+    "title": {
+      "en": "My friend",
+      "vi": "Bạn của tôi"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "ともだち",
+            "romaji": "tomodachi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "きょうと",
+            "romaji": "Kyōto"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "すんで",
+            "romaji": "sunde"
+          },
+          {
+            "kana": "います",
+            "romaji": "imasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "My friend lives in Kyoto.",
+          "vi": "Bạn tôi sống ở Kyoto."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "なまえ",
+            "romaji": "namae"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ゆうき",
+            "romaji": "Yūki"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "My friend's name is Yuki.",
+          "vi": "Tên bạn ấy là Yuki."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ゆうき",
+            "romaji": "Yūki"
+          },
+          {
+            "kana": "さん",
+            "romaji": "san"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "りょうり",
+            "romaji": "ryōri"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "じょうず",
+            "romaji": "jōzu"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Yuki is good at cooking.",
+          "vi": "Yuki nấu ăn giỏi."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "らいしゅう",
+            "romaji": "raishū"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "いっしょ",
+            "romaji": "issho"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "おちゃ",
+            "romaji": "ocha"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "のみます",
+            "romaji": "nomimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Next week we will have tea together.",
+          "vi": "Tuần sau chúng tôi sẽ cùng uống trà."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "たのしみ",
+            "romaji": "tanoshimi"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I'm looking forward to it.",
+          "vi": "Tôi rất mong chờ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-2-tenki",
+    "level": "hiragana-2",
+    "title": {
+      "en": "The weather",
+      "vi": "Thời tiết"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "きょう",
+            "romaji": "kyō"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "いい",
+            "romaji": "ii"
+          },
+          {
+            "kana": "てんき",
+            "romaji": "tenki"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "It's nice weather today, isn't it?",
+          "vi": "Hôm nay trời đẹp nhỉ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "そら",
+            "romaji": "sora"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あおくて",
+            "romaji": "aokute"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "かぜ",
+            "romaji": "kaze"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "きもち",
+            "romaji": "kimochi"
+          },
+          {
+            "kana": "いい",
+            "romaji": "ii"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The sky is blue and the wind feels nice.",
+          "vi": "Bầu trời xanh và gió thật dễ chịu."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "でも",
+            "romaji": "demo"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "あした",
+            "romaji": "ashita"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "あめ",
+            "romaji": "ame"
+          },
+          {
+            "kana": "でしょう",
+            "romaji": "deshō"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "But tomorrow it will probably rain.",
+          "vi": "Nhưng ngày mai có lẽ sẽ mưa."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "かさ",
+            "romaji": "kasa"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "もって",
+            "romaji": "motte"
+          },
+          {
+            "kana": "いきましょう",
+            "romaji": "ikimashō"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Let's take an umbrella.",
+          "vi": "Hãy mang theo ô nhé."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-katakana-menyu",
+    "level": "katakana",
+    "title": {
+      "en": "Café menu",
+      "vi": "Thực đơn quán cà phê"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "メニュー",
+            "romaji": "menyū"
+          }
+        ],
+        "meaning": {
+          "en": "Menu",
+          "vi": "Thực đơn"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "コーヒー",
+            "romaji": "kōhī"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "コーラ",
+            "romaji": "kōra"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ジュース",
+            "romaji": "jūsu"
+          }
+        ],
+        "meaning": {
+          "en": "Coffee, cola, juice",
+          "vi": "Cà phê, cola, nước ép"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ケーキ",
+            "romaji": "kēki"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "アイスクリーム",
+            "romaji": "aisukurīmu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "サンドイッチ",
+            "romaji": "sandoitchi"
+          }
+        ],
+        "meaning": {
+          "en": "Cake, ice cream, sandwiches",
+          "vi": "Bánh ngọt, kem, bánh mì kẹp"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "カレーライス",
+            "romaji": "karēraisu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "スパゲッティ",
+            "romaji": "supagetti"
+          }
+        ],
+        "meaning": {
+          "en": "Curry rice, spaghetti",
+          "vi": "Cơm cà ri, mì Ý"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-katakana-kuni",
+    "level": "katakana",
+    "title": {
+      "en": "Countries and cities",
+      "vi": "Đất nước và thành phố"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "アメリカ",
+            "romaji": "Amerika"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "イギリス",
+            "romaji": "Igirisu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "フランス",
+            "romaji": "Furansu"
+          }
+        ],
+        "meaning": {
+          "en": "America, the UK, France",
+          "vi": "Mỹ, Anh, Pháp"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ベトナム",
+            "romaji": "Betonamu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "タイ",
+            "romaji": "Tai"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "インドネシア",
+            "romaji": "Indoneshia"
+          }
+        ],
+        "meaning": {
+          "en": "Vietnam, Thailand, Indonesia",
+          "vi": "Việt Nam, Thái Lan, Indonesia"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ニューヨーク",
+            "romaji": "Nyūyōku"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ロンドン",
+            "romaji": "Rondon"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "パリ",
+            "romaji": "Pari"
+          }
+        ],
+        "meaning": {
+          "en": "New York, London, Paris",
+          "vi": "New York, Luân Đôn, Paris"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ハノイ",
+            "romaji": "Hanoi"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ホーチミン",
+            "romaji": "Hōchimin"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "バンコク",
+            "romaji": "Bankoku"
+          }
+        ],
+        "meaning": {
+          "en": "Hanoi, Ho Chi Minh City, Bangkok",
+          "vi": "Hà Nội, Thành phố Hồ Chí Minh, Băng Cốc"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-katakana-eki",
+    "level": "katakana",
+    "title": {
+      "en": "Signs at the station",
+      "vi": "Biển báo ở nhà ga"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "エレベーター",
+            "romaji": "erebētā"
+          }
+        ],
+        "meaning": {
+          "en": "Lift / elevator",
+          "vi": "Thang máy"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "エスカレーター",
+            "romaji": "esukarētā"
+          }
+        ],
+        "meaning": {
+          "en": "Escalator",
+          "vi": "Thang cuốn"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "トイレ",
+            "romaji": "toire"
+          }
+        ],
+        "meaning": {
+          "en": "Toilets",
+          "vi": "Nhà vệ sinh"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "コインロッカー",
+            "romaji": "koinrokkā"
+          }
+        ],
+        "meaning": {
+          "en": "Coin lockers",
+          "vi": "Tủ khóa gửi đồ"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "タクシー",
+            "romaji": "takushī"
+          }
+        ],
+        "meaning": {
+          "en": "Taxi",
+          "vi": "Taxi"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "インフォメーション",
+            "romaji": "infomēshon"
+          }
+        ],
+        "meaning": {
+          "en": "Information",
+          "vi": "Quầy thông tin"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-mixed-kafe",
+    "level": "mixed",
+    "title": {
+      "en": "At the café",
+      "vi": "Ở quán cà phê"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "きのう",
+            "romaji": "kinō"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ともだち",
+            "romaji": "tomodachi"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "カフェ",
+            "romaji": "kafe"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "いきました",
+            "romaji": "ikimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Yesterday I went to a café with a friend.",
+          "vi": "Hôm qua tôi đã đến quán cà phê với bạn."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "コーヒー",
+            "romaji": "kōhī"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "のみました",
+            "romaji": "nomimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I drank coffee.",
+          "vi": "Tôi đã uống cà phê."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ともだち",
+            "romaji": "tomodachi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ケーキ",
+            "romaji": "kēki"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "こうちゃ",
+            "romaji": "kōcha"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "たのみました",
+            "romaji": "tanomimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "My friend ordered cake and black tea.",
+          "vi": "Bạn tôi đã gọi bánh ngọt và hồng trà."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "その",
+            "romaji": "sono"
+          },
+          {
+            "kana": "カフェ",
+            "romaji": "kafe"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "とても",
+            "romaji": "totemo"
+          },
+          {
+            "kana": "しずか",
+            "romaji": "shizuka"
+          },
+          {
+            "kana": "でした",
+            "romaji": "deshita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "That café was very quiet.",
+          "vi": "Quán cà phê đó rất yên tĩnh."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "また",
+            "romaji": "mata"
+          },
+          {
+            "kana": "いきたい",
+            "romaji": "ikitai"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I want to go again.",
+          "vi": "Tôi muốn đến lần nữa."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-mixed-shumi",
+    "level": "mixed",
+    "title": {
+      "en": "Hobbies",
+      "vi": "Sở thích"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "しゅみ",
+            "romaji": "shumi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "サッカー",
+            "romaji": "sakkā"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "My hobby is football.",
+          "vi": "Sở thích của tôi là bóng đá."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "にちようび",
+            "romaji": "nichiyōbi"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "こうえん",
+            "romaji": "kōen"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "サッカー",
+            "romaji": "sakkā"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "します",
+            "romaji": "shimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "On Sundays I play football in the park.",
+          "vi": "Chủ nhật tôi chơi bóng đá ở công viên."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "よる",
+            "romaji": "yoru"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ギター",
+            "romaji": "gitā"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "ひきます",
+            "romaji": "hikimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "In the evening I play the guitar.",
+          "vi": "Buổi tối tôi chơi đàn ghi-ta."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ときどき",
+            "romaji": "tokidoki"
+          },
+          {
+            "kana": "ゲーム",
+            "romaji": "gēmu"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "します",
+            "romaji": "shimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Sometimes I also play games.",
+          "vi": "Thỉnh thoảng tôi cũng chơi game."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "あなた",
+            "romaji": "anata"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "しゅみ",
+            "romaji": "shumi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "なん",
+            "romaji": "nan"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "か",
+            "romaji": "ka"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "What is your hobby?",
+          "vi": "Sở thích của bạn là gì?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-mixed-ryoko",
+    "level": "mixed",
+    "title": {
+      "en": "A trip to Vietnam",
+      "vi": "Chuyến đi Việt Nam"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "らいげつ",
+            "romaji": "raigetsu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ベトナム",
+            "romaji": "Betonamu"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "りょこう",
+            "romaji": "ryokō"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "いきます",
+            "romaji": "ikimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Next month I am going on a trip to Vietnam.",
+          "vi": "Tháng sau tôi sẽ đi du lịch Việt Nam."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ハノイ",
+            "romaji": "Hanoi"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "フォー",
+            "romaji": "fō"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "たべたい",
+            "romaji": "tabetai"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I want to eat pho in Hanoi.",
+          "vi": "Tôi muốn ăn phở ở Hà Nội."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ホテル",
+            "romaji": "hoteru"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "えき",
+            "romaji": "eki"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "ちかく",
+            "romaji": "chikaku"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The hotel is near the station.",
+          "vi": "Khách sạn ở gần nhà ga."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "カメラ",
+            "romaji": "kamera"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "もって",
+            "romaji": "motte"
+          },
+          {
+            "kana": "いきます",
+            "romaji": "ikimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I will take a camera.",
+          "vi": "Tôi sẽ mang theo máy ảnh."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "とても",
+            "romaji": "totemo"
+          },
+          {
+            "kana": "たのしみ",
+            "romaji": "tanoshimi"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I'm really looking forward to it.",
+          "vi": "Tôi rất mong chờ."
+        }
+      }
+    ]
+  }
+]

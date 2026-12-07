@@ -6,6 +6,8 @@ import { KanaHomePage } from "../features/kana/KanaHomePage";
 import { KanaChartPage } from "../features/kana/KanaChartPage";
 import { FlashcardsPage } from "../features/kana/FlashcardsPage";
 import { QuizPage } from "../features/kana/QuizPage";
+import { ReadingListPage } from "../features/kana/ReadingListPage";
+import { ReadingPage } from "../features/kana/ReadingPage";
 import { KanjiHomePage } from "../features/kanji/KanjiHomePage";
 import { KanjiLessonPage } from "../features/kanji/KanjiLessonPage";
 import { KanjiDetailPage } from "../features/kanji/KanjiDetailPage";
@@ -21,6 +23,8 @@ export const routes: RouteObject[] = [
     children: [
       { index: true, element: <HomePage /> },
       { path: "kana", element: <KanaHomePage /> },
+      { path: "kana/reading", element: <ReadingListPage /> },
+      { path: "kana/reading/:id", element: <ReadingPage /> },
       { path: "kana/:script", element: <KanaChartPage /> },
       { path: "kana/:script/flashcards", element: <FlashcardsPage /> },
       { path: "kana/:script/quiz", element: <QuizPage /> },
