@@ -9,7 +9,8 @@ import { useAppState } from "../../lib/storage";
 import shared from "../../styles/page.module.css";
 import type { ReadingPassage } from "../../types/reading";
 import styles from "./ReadingPage.module.css";
-import { ReadingSentence } from "./ReadingSentence";
+import { ReadingText } from "./ReadingText";
+import { SentencePanel } from "./SentencePanel";
 import { useReadingActions } from "./useReadingActions";
 import { WithPassages } from "./WithPassages";
 
@@ -26,14 +27,28 @@ export function ReadingPage() {
   );
 }
 
+function toggled<T>(set: ReadonlySet<T>, value: T): Set<T> {
+  const next = new Set(set);
+  if (!next.delete(value)) next.add(value);
+  return next;
+}
+
 function Passage({ passage, next }: { passage: ReadingPassage; next: ReadingPassage | null }) {
   const { t, locale } = useT();
   const { reading } = useAppState();
   const { setRead, setSpacing } = useReadingActions();
   const [allRomaji, setAllRomaji] = useState(false);
   const [allMeanings, setAllMeanings] = useState(false);
+  const [words, setWords] = useState<ReadonlySet<string>>(new Set());
+  const [selected, setSelected] = useState<number | null>(null);
+  const [romajiShown, setRomajiShown] = useState<ReadonlySet<number>>(new Set());
+  const [meaningShown, setMeaningShown] = useState<ReadonlySet<number>>(new Set());
   const isRead = passage.id in reading.read;
   const { spacing } = reading;
+  const last = passage.sentences.length - 1;
+
+  const move = (delta: -1 | 1) =>
+    setSelected((s) => (s === null ? 0 : Math.min(last, Math.max(0, s + delta))));
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -44,10 +59,14 @@ function Passage({ passage, next }: { passage: ReadingPassage; next: ReadingPass
       if (key === "r") setAllRomaji((v) => !v);
       else if (key === "m") setAllMeanings((v) => !v);
       else if (key === "s") setSpacing(!spacing);
+      else if (key === "arrowleft" || key === "arrowright") {
+        const delta = key === "arrowleft" ? -1 : 1;
+        setSelected((s) => (s === null ? 0 : Math.min(last, Math.max(0, s + delta))));
+      }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [setSpacing, spacing]);
+  }, [setSpacing, spacing, last]);
 
   return (
     <>
@@ -71,18 +90,31 @@ function Passage({ passage, next }: { passage: ReadingPassage; next: ReadingPass
       </div>
       <p className={styles.shortcuts}>{t("reading.shortcuts")}</p>
 
-      <ol className={styles.sentences}>
-        {passage.sentences.map((sentence, i) => (
-          <ReadingSentence
-            key={i}
-            sentence={sentence}
-            n={i + 1}
-            spacing={spacing}
-            allRomaji={allRomaji}
-            allMeanings={allMeanings}
-          />
-        ))}
-      </ol>
+      <ReadingText
+        sentences={passage.sentences}
+        spacing={spacing}
+        allRomaji={allRomaji}
+        revealed={words}
+        selected={selected}
+        onWord={(s, i) => setWords((w) => toggled(w, `${s}:${i}`))}
+        onSelect={setSelected}
+      />
+
+      {allMeanings && (
+        <p className={styles.meanings} lang={locale}>
+          {passage.sentences.map((s) => pickLocale(s.meaning, locale)).join(" ")}
+        </p>
+      )}
+
+      <SentencePanel
+        sentences={passage.sentences}
+        selected={selected}
+        showRomaji={selected !== null && romajiShown.has(selected)}
+        showMeaning={selected !== null && meaningShown.has(selected)}
+        onToggleRomaji={() => selected !== null && setRomajiShown((r) => toggled(r, selected))}
+        onToggleMeaning={() => selected !== null && setMeaningShown((m) => toggled(m, selected))}
+        onMove={move}
+      />
 
       <div className={shared.actions}>
         <Button variant={isRead ? "default" : "primary"} onClick={() => setRead(passage.id, !isRead)}>

@@ -13,36 +13,65 @@ describe("reading practice", () => {
     expect(screen.getByRole("link", { name: /Introducing myself/ })).toBeInTheDocument();
   });
 
-  it("shows a word's romaji when the word is tapped", async () => {
+  it("renders the passage as one paragraph", async () => {
     renderApp(FIRST);
-    const sentence = await screen.findByRole("listitem", { name: "Sentence 2" });
-    const word = within(sentence).getByRole("button", { name: "わたし" });
+    const word = await screen.findByRole("button", { name: "はじめまして" });
+    const paragraph = word.closest("p");
+    expect(paragraph).toHaveAttribute("lang", "ja");
+    expect(paragraph).toHaveTextContent(/はじめまして。.*わたし.*どうぞ/);
+  });
+
+  it("shows a word's romaji and selects its sentence when the word is tapped", async () => {
+    renderApp(FIRST);
+    const word = (await screen.findAllByRole("button", { name: "わたし" }))[0] as HTMLElement;
     await userEvent.click(word);
     expect(word).toHaveAttribute("aria-pressed", "true");
     expect(within(word).getByText("watashi")).toBeInTheDocument();
+
+    const panel = screen.getByRole("region", { name: "Selected sentence" });
+    expect(within(panel).getByText("Sentence 2 of 5")).toBeInTheDocument();
+    // The answer stays hidden until asked for.
+    expect(screen.queryByText("Watashi wa Nakamura desu.")).not.toBeInTheDocument();
   });
 
-  it("reveals one sentence's romaji and meaning, or all of them", async () => {
+  it("reveals the selected sentence's romaji and meaning in the panel", async () => {
     renderApp(FIRST);
-    const second = await screen.findByRole("listitem", { name: "Sentence 2" });
-    await userEvent.click(within(second).getByRole("button", { name: "Romaji" }));
-    expect(screen.getByText("Watashi wa Nakamura desu.")).toBeInTheDocument();
-    expect(screen.queryByText("Hajimemashite.")).not.toBeInTheDocument();
+    const panel = await screen.findByRole("region", { name: "Selected sentence" });
+    expect(within(panel).getByText(/Tap a word or a sentence/)).toBeInTheDocument();
 
-    await userEvent.click(within(second).getByRole("button", { name: "Meaning" }));
-    expect(screen.getByText("I am Nakamura.")).toBeInTheDocument();
+    await userEvent.click(screen.getAllByRole("button", { name: "わたし" })[0] as HTMLElement);
+    await userEvent.click(within(panel).getByRole("button", { name: "Romaji" }));
+    expect(within(panel).getByText("Watashi wa Nakamura desu.")).toBeInTheDocument();
+    await userEvent.click(within(panel).getByRole("button", { name: "Meaning" }));
+    expect(within(panel).getByText("I am Nakamura.")).toBeInTheDocument();
 
-    await userEvent.click(screen.getByRole("button", { name: "Show all romaji" }));
-    expect(screen.getByText("Hajimemashite.")).toBeInTheDocument();
+    await userEvent.click(within(panel).getByRole("button", { name: "Next sentence" }));
+    expect(within(panel).getByText("Sentence 3 of 5")).toBeInTheDocument();
+    expect(within(panel).queryByText("I am Nakamura.")).not.toBeInTheDocument();
   });
 
-  it("toggles all romaji with the R key", async () => {
+  it("shows romaji over every word and all meanings with the show-all buttons", async () => {
     renderApp(FIRST);
-    await screen.findByRole("listitem", { name: "Sentence 1" });
+    await userEvent.click(await screen.findByRole("button", { name: "Show all romaji" }));
+    expect(screen.getByText("hajimemashite")).toBeInTheDocument();
+    expect(screen.getAllByText("watashi")).toHaveLength(2);
+
+    await userEvent.click(screen.getByRole("button", { name: "Show all meanings" }));
+    expect(screen.getByText(/^Nice to meet you\. I am Nakamura\./)).toBeInTheDocument();
+  });
+
+  it("supports keys: R for all romaji, arrows to move between sentences", async () => {
+    renderApp(FIRST);
+    const panel = await screen.findByRole("region", { name: "Selected sentence" });
     await userEvent.keyboard("r");
-    expect(screen.getByText("Hajimemashite.")).toBeInTheDocument();
+    expect(screen.getByText("hajimemashite")).toBeInTheDocument();
     await userEvent.keyboard("r");
-    expect(screen.queryByText("Hajimemashite.")).not.toBeInTheDocument();
+    expect(screen.queryByText("hajimemashite")).not.toBeInTheDocument();
+
+    await userEvent.keyboard("{ArrowRight}");
+    expect(within(panel).getByText("Sentence 1 of 5")).toBeInTheDocument();
+    await userEvent.keyboard("{ArrowRight}{ArrowRight}{ArrowLeft}");
+    expect(within(panel).getByText("Sentence 2 of 5")).toBeInTheDocument();
   });
 
   it("remembers the spacing choice", async () => {
@@ -77,7 +106,7 @@ describe("reading practice", () => {
     renderApp(FIRST);
     expect(await screen.findByRole("heading", { level: 1 })).toHaveTextContent("Giới thiệu bản thân");
     await userEvent.click(screen.getByRole("button", { name: "Hiện toàn bộ nghĩa" }));
-    expect(screen.getByText("Tôi là Nakamura.")).toBeInTheDocument();
+    expect(screen.getByText(/Tôi là Nakamura\./)).toBeInTheDocument();
   });
 
   it("shows not-found for an unknown passage", async () => {

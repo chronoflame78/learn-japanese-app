@@ -45,8 +45,10 @@
   }
 }
 
-.sentences {
+.meanings {
   margin: var(--space-4) 0 0;
-  padding: 0;
-  list-style: none;
+  padding: var(--space-3) var(--space-4);
+  border-left: 3px solid var(--color-accent);
+  background: var(--color-surface);
+  border-radius: 0 var(--radius) var(--radius) 0;
 }

@@ -151,7 +151,6 @@
   "reading.romaji": "Romaji",
   "reading.meaning": "Meaning",
   "reading.wordRomaji": "Romaji for {word}",
-  "reading.sentenceN": "Sentence {n}",
   "reading.markRead": "Mark as read",
   "reading.markedRead": "Read ✓ — undo",
   "reading.next": "Next passage",
@@ -159,5 +158,10 @@
   "reading.reset": "Reset reading progress",
   "reading.resetConfirm": "Remove all read marks? This cannot be undone.",
   "reading.loadError": "Reading passages could not be loaded.",
-  "reading.shortcuts": "Keys: R = all romaji, M = all meanings, S = spaces."
+  "reading.shortcuts": "Keys: ← → = sentence, R = all romaji, M = all meanings, S = spaces.",
+  "reading.sentenceOf": "Sentence {n} of {total}",
+  "reading.sentencePanel": "Selected sentence",
+  "reading.selectHint": "Tap a word or a sentence to check it here.",
+  "reading.prevSentence": "Previous sentence",
+  "reading.nextSentence": "Next sentence"
 }

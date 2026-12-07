@@ -151,7 +151,6 @@
   "reading.romaji": "Romaji",
   "reading.meaning": "Nghĩa",
   "reading.wordRomaji": "Romaji của {word}",
-  "reading.sentenceN": "Câu {n}",
   "reading.markRead": "Đánh dấu đã đọc",
   "reading.markedRead": "Đã đọc ✓ — hoàn tác",
   "reading.next": "Bài tiếp theo",
@@ -159,5 +158,10 @@
   "reading.reset": "Xóa tiến độ đọc",
   "reading.resetConfirm": "Xóa tất cả dấu đã đọc? Không thể hoàn tác.",
   "reading.loadError": "Không tải được bài đọc.",
-  "reading.shortcuts": "Phím tắt: R = toàn bộ romaji, M = toàn bộ nghĩa, S = khoảng trắng."
+  "reading.shortcuts": "Phím tắt: ← → = chọn câu, R = toàn bộ romaji, M = toàn bộ nghĩa, S = khoảng trắng.",
+  "reading.sentenceOf": "Câu {n}/{total}",
+  "reading.sentencePanel": "Câu đang chọn",
+  "reading.selectHint": "Chạm vào một từ hoặc một câu để kiểm tra ở đây.",
+  "reading.prevSentence": "Câu trước",
+  "reading.nextSentence": "Câu sau"
 }
