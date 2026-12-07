@@ -109,6 +109,42 @@ describe("reading practice", () => {
     expect(screen.getByText(/Tôi là Nakamura\./)).toBeInTheDocument();
   });
 
+  it("switches to the kanji version and back", async () => {
+    renderApp(FIRST);
+    const toggle = await screen.findByRole("button", { name: "Show kanji" });
+    await userEvent.click(toggle);
+    expect(toggle).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getAllByRole("button", { name: "私" })).toHaveLength(2);
+    expect(screen.getByRole("button", { name: "学生" })).toBeInTheDocument();
+    // Particles and kana-only words stay in kana.
+    expect(screen.getAllByRole("button", { name: "は" }).length).toBeGreaterThan(0);
+
+    await userEvent.keyboard("k");
+    expect(screen.queryByRole("button", { name: "私" })).not.toBeInTheDocument();
+    expect(screen.getAllByRole("button", { name: "わたし" })).toHaveLength(2);
+  });
+
+  it("shows furigana, not romaji, above a tapped word in the kanji view", async () => {
+    renderApp(FIRST);
+    await userEvent.click(await screen.findByRole("button", { name: "Show kanji" }));
+    const word = screen.getByRole("button", { name: "学生" });
+    await userEvent.click(word);
+    expect(within(word).getByText("がくせい")).toBeInTheDocument();
+    expect(screen.queryByText("gakusei")).not.toBeInTheDocument();
+
+    await userEvent.click(screen.getByRole("button", { name: "Show all furigana" }));
+    expect(screen.getByText("にほんご")).toBeInTheDocument();
+    // The selected sentence survives switching views.
+    const panel = screen.getByRole("region", { name: "Selected sentence" });
+    expect(within(panel).getByText("Sentence 3 of 5")).toBeInTheDocument();
+  });
+
+  it("has no kanji toggle on a katakana-only passage", async () => {
+    renderApp("/kana/reading/reading-katakana-menyu");
+    await screen.findByRole("button", { name: "Show all romaji" });
+    expect(screen.queryByRole("button", { name: "Show kanji" })).not.toBeInTheDocument();
+  });
+
   it("shows not-found for an unknown passage", async () => {
     renderApp("/kana/reading/reading-mixed-nope");
     expect(await screen.findByRole("heading", { level: 1 })).toHaveTextContent("Page not found");

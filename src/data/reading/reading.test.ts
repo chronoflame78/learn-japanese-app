@@ -1,6 +1,13 @@
 import { LOCALES } from "../../types/i18n";
 import { READING_LEVELS } from "../../types/reading";
-import { PUNCTUATION_ROMAJI, allowedChars, isPunctuation } from "../../lib/reading";
+import {
+  KANJI_RE,
+  PUNCTUATION_ROMAJI,
+  allowedChars,
+  hasWritten,
+  isPunctuation,
+  okuriganaMatches,
+} from "../../lib/reading";
 import { PASSAGES } from "./index";
 
 describe("reading passages data", () => {
@@ -54,6 +61,27 @@ describe("reading passages data", () => {
         }
       }
     }
+  });
+
+  it("writes kanji spellings only on words, with kanji, matching the kana", () => {
+    const allowed = /^[\p{Script=Han}々\p{Script=Hiragana}\p{Script=Katakana}ー]+$/u;
+    for (const p of PASSAGES) {
+      for (const s of p.sentences) {
+        for (const t of s.tokens) {
+          if (t.written === undefined) continue;
+          const where = `${p.id}: ${t.kana} → ${t.written}`;
+          expect(isPunctuation(t), where).toBe(false);
+          expect(t.written, where).not.toBe(t.kana);
+          expect(t.written, where).toMatch(allowed);
+          expect(KANJI_RE.test(t.written), where).toBe(true);
+          expect(okuriganaMatches(t.written, t.kana), where).toBe(true);
+        }
+      }
+    }
+  });
+
+  it("gives every non-katakana passage a kanji version", () => {
+    for (const p of PASSAGES) expect(hasWritten(p), p.id).toBe(p.level !== "katakana");
   });
 
   it("level hiragana-1 excludes small kana", () => {

@@ -9,6 +9,8 @@ export interface ReadingToken {
   kana: string;
   /** Hand-written Hepburn romaji (macrons for long vowels): "watashi", "wa", "kōhī"; punctuation → ".", ",", "?", "!". */
   romaji: string;
+  /** Normal spelling with kanji, hand-written: "飲みました". Absent for particles, katakana and words usually written in kana. */
+  written?: string;
 }
 
 export interface ReadingSentence {

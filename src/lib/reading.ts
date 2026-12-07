@@ -51,6 +51,47 @@ export function sentenceKana(tokens: readonly ReadingToken[], spacing: boolean):
   return text;
 }
 
+/** One kanji (incl. the repeat mark 々). */
+export const KANJI_RE = /[\p{Script=Han}々]/u;
+
+/** True if any word of the passage has a kanji spelling. */
+export function hasWritten(passage: ReadingPassage): boolean {
+  return passage.sentences.some((s) => s.tokens.some((t) => t.written !== undefined));
+}
+
+/**
+ * Whether `written`'s kana parts agree with `kana`: each run of kanji may stand for
+ * one or more kana, everything else must match exactly ("飲みました" ~ "のみました").
+ */
+export function okuriganaMatches(written: string, kana: string): boolean {
+  const pattern = [...written]
+    .map((ch) => (KANJI_RE.test(ch) ? "K" : ch.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")))
+    .join("")
+    .replace(/K+/g, ".+");
+  return new RegExp(`^${pattern}$`, "u").test(kana);
+}
+
+export interface FuriganaPart {
+  text: string;
+  /** Kana reading for a run of kanji; absent for kana parts. */
+  reading?: string;
+}
+
+/**
+ * Splits a kanji spelling so furigana sits only over the kanji:
+ * ("行きました", "いきました") → [{ 行, い }, { きました }]. Falls back to one part
+ * over the whole word if the kana can't be aligned.
+ */
+export function furiganaParts(written: string, kana: string): FuriganaPart[] {
+  const runs = written.match(/[\p{Script=Han}々]+|[^\p{Script=Han}々]+/gu) ?? [];
+  const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const pattern = runs.map((r) => (KANJI_RE.test(r) ? "(.+?)" : escape(r))).join("");
+  const match = new RegExp(`^${pattern}$`, "u").exec(kana);
+  if (!match) return [{ text: written, reading: kana }];
+  let group = 1;
+  return runs.map((text) => (KANJI_RE.test(text) ? { text, reading: match[group++] ?? "" } : { text }));
+}
+
 /** Passages in display order: by level, then data order. */
 export function sortPassages(passages: readonly ReadingPassage[]): ReadingPassage[] {
   return READING_LEVELS.flatMap((level) => passages.filter((p) => p.level === level));

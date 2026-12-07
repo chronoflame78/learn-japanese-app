@@ -4,7 +4,7 @@ import { NotFoundPage } from "../../app/NotFoundPage";
 import { Button, ButtonLink } from "../../components/Button";
 import { pickLocale } from "../../i18n/pickLocale";
 import { useT } from "../../i18n/useT";
-import { nextPassage } from "../../lib/reading";
+import { hasWritten, nextPassage } from "../../lib/reading";
 import { useAppState } from "../../lib/storage";
 import shared from "../../styles/page.module.css";
 import type { ReadingPassage } from "../../types/reading";
@@ -43,6 +43,9 @@ function Passage({ passage, next }: { passage: ReadingPassage; next: ReadingPass
   const [selected, setSelected] = useState<number | null>(null);
   const [romajiShown, setRomajiShown] = useState<ReadonlySet<number>>(new Set());
   const [meaningShown, setMeaningShown] = useState<ReadonlySet<number>>(new Set());
+  const canKanji = hasWritten(passage);
+  const [kanjiView, setKanjiView] = useState(false);
+  const kanji = canKanji && kanjiView;
   const isRead = passage.id in reading.read;
   const { spacing } = reading;
   const last = passage.sentences.length - 1;
@@ -59,6 +62,7 @@ function Passage({ passage, next }: { passage: ReadingPassage; next: ReadingPass
       if (key === "r") setAllRomaji((v) => !v);
       else if (key === "m") setAllMeanings((v) => !v);
       else if (key === "s") setSpacing(!spacing);
+      else if (key === "k") setKanjiView((v) => !v);
       else if (key === "arrowleft" || key === "arrowright") {
         const delta = key === "arrowleft" ? -1 : 1;
         setSelected((s) => (s === null ? 0 : Math.min(last, Math.max(0, s + delta))));
@@ -81,8 +85,13 @@ function Passage({ passage, next }: { passage: ReadingPassage; next: ReadingPass
           <input type="checkbox" checked={spacing} onChange={(e) => setSpacing(e.target.checked)} />
           {t("reading.spacing")}
         </label>
+        {canKanji && (
+          <Button aria-pressed={kanji} onClick={() => setKanjiView((v) => !v)}>
+            {t("reading.kanjiView")}
+          </Button>
+        )}
         <Button aria-pressed={allRomaji} onClick={() => setAllRomaji((v) => !v)}>
-          {t("reading.showAllRomaji")}
+          {t(kanji ? "reading.showAllFurigana" : "reading.showAllRomaji")}
         </Button>
         <Button aria-pressed={allMeanings} onClick={() => setAllMeanings((v) => !v)}>
           {t("reading.showAllMeanings")}
@@ -94,6 +103,7 @@ function Passage({ passage, next }: { passage: ReadingPassage; next: ReadingPass
         sentences={passage.sentences}
         spacing={spacing}
         allRomaji={allRomaji}
+        kanji={kanji}
         revealed={words}
         selected={selected}
         onWord={(s, i) => setWords((w) => toggled(w, `${s}:${i}`))}

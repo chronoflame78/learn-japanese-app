@@ -158,10 +158,13 @@
   "reading.reset": "Reset reading progress",
   "reading.resetConfirm": "Remove all read marks? This cannot be undone.",
   "reading.loadError": "Reading passages could not be loaded.",
-  "reading.shortcuts": "Keys: ← → = sentence, R = all romaji, M = all meanings, S = spaces.",
+  "reading.shortcuts": "Keys: ← → = sentence, R = all romaji/furigana, M = all meanings, S = spaces, K = kanji.",
   "reading.sentenceOf": "Sentence {n} of {total}",
   "reading.sentencePanel": "Selected sentence",
   "reading.selectHint": "Tap a word or a sentence to check it here.",
   "reading.prevSentence": "Previous sentence",
-  "reading.nextSentence": "Next sentence"
+  "reading.nextSentence": "Next sentence",
+  "reading.kanjiView": "Show kanji",
+  "reading.showAllFurigana": "Show all furigana",
+  "reading.wordFurigana": "Furigana for {word}"
 }

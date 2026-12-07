@@ -158,10 +158,13 @@
   "reading.reset": "Xóa tiến độ đọc",
   "reading.resetConfirm": "Xóa tất cả dấu đã đọc? Không thể hoàn tác.",
   "reading.loadError": "Không tải được bài đọc.",
-  "reading.shortcuts": "Phím tắt: ← → = chọn câu, R = toàn bộ romaji, M = toàn bộ nghĩa, S = khoảng trắng.",
+  "reading.shortcuts": "Phím tắt: ← → = chọn câu, R = toàn bộ romaji/furigana, M = toàn bộ nghĩa, S = khoảng trắng, K = kanji.",
   "reading.sentenceOf": "Câu {n}/{total}",
   "reading.sentencePanel": "Câu đang chọn",
   "reading.selectHint": "Chạm vào một từ hoặc một câu để kiểm tra ở đây.",
   "reading.prevSentence": "Câu trước",
-  "reading.nextSentence": "Câu sau"
+  "reading.nextSentence": "Câu sau",
+  "reading.kanjiView": "Hiện kanji",
+  "reading.showAllFurigana": "Hiện toàn bộ furigana",
+  "reading.wordFurigana": "Furigana của {word}"
 }
