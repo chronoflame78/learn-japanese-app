@@ -1,11 +1,118 @@
 # Kana reading — passages in hiragana & katakana
 
-Status: **approved 2026-12-07, implemented**
+Status: **approved 2026-12-07, implemented** · amendment *Kanji view*: **approved
+2026-12-07, implemented**
 
 Short original passages written only in kana (no kanji). The learner reads them, then
 checks themselves by revealing the romaji of one word, one sentence or the whole
 passage. Meanings in English/Vietnamese can be revealed too. This moves kana practice
 from single characters to connected text.
+
+## Amendment: kanji view
+
+A **Kanji** toggle on the passage page switches the whole paragraph between the kana
+version and the same text as it is normally written in Japanese, with kanji
+(わたし は コーヒー を のみました。 ↔ 私はコーヒーを飲みました。). This lets the learner
+see how a passage they can read looks in real Japanese.
+
+### Decisions
+
+K1. **Each word token gets an optional hand-written `written` field**, the normal
+    spelling of that word: `{ "kana": "のみました", "romaji": "nomimashita", "written": "飲みました" }`.
+    Tokens without it (particles, katakana words, words usually written in kana such
+    as とても or ください) show their `kana` in both views. *Why:* this keeps the
+    token structure, so tap-a-word, sentence selection, spacing and romaji work in
+    the kanji view unchanged. A sentence-level kanji string would lose all of that,
+    and automatic kana→kanji conversion is unreliable (homophones: はし = 橋 / 箸).
+K2. **Kanji choice = ordinary modern usage** (newspaper/textbook style, jōyō kanji),
+    even when a kanji comes from a later Minna no Nihongo lesson. Words normally
+    written in kana stay in kana. *Why:* the point is to show normal Japanese, not
+    a lesson-limited version. The kanji area handles teaching individual kanji.
+K3. **The toggle doesn't change the token text.** Only the display changes, so
+    word selection, revealed words and the sentence panel stay as they are when
+    switching views.
+K4. **Spacing still follows the "Spaces between words" toggle** in the kanji view.
+    Turn spacing off to see the text exactly as Japanese is printed.
+K5. **The kanji toggle is hidden for passages with no `written` field at all** (the
+    katakana-only level: menus, signs, word lists). There it would change nothing.
+K6. **Keyboard shortcut `k`** toggles the kanji view, matching `r` / `m` / `s`.
+
+K7. **Tapping a word in the kanji view shows furigana**, not romaji (answered
+    2026-12-07; the recommended option was taken). "Show all romaji" becomes
+    "Show all furigana" while the kanji view is on. Romaji stays available for
+    each sentence in the panel. Furigana sits **only over the kanji**:
+    `furiganaParts()` in `src/lib/reading.ts` aligns the kana with the kanji runs
+    (行きました → い over 行, then きました; 使い方 → つか over 使, い, かた over 方).
+    If alignment fails, the reading goes over the whole word.
+K8. **The kanji view isn't remembered** (answered 2026-12-07). Each passage opens
+    in kana. No stored-state change, so the state stays at v4.
+
+### Open questions
+
+None.
+
+### Data changes and backfill
+
+- `src/types/reading.ts`: `ReadingToken` gets `written?: string`.
+- `src/data/reading/passages.json`: written forms are added by hand to all 16
+  non-katakana passages: **317 tokens, 211 distinct words** (katakana passages need
+  none). Names got common kanji spellings (中村, 優希). IDs and
+  existing fields don't change, so read marks are untouched. Until a token has
+  `written`, it shows its kana, so a half-filled passage still works.
+- Data validation (`reading.test.ts`), new rules:
+  - `written` is never on a punctuation token, and differs from `kana`;
+  - `written` contains at least one kanji, and only kanji, hiragana, katakana and ー;
+  - **okurigana consistency** (`okuriganaMatches()`): replacing each run of kanji in
+    `written` (々 counts as kanji) with "one or more characters" must match `kana`
+    (飲みました → `^.+みました$` matches のみました). This catches typos like
+    飲みます for のみました;
+  - every non-katakana passage has at least one `written` form, and katakana
+    passages have none.
+
+  The kanji readings themselves can't be checked automatically. Proofreading them
+  is a manual check.
+
+### Screens and interaction
+
+- Toolbar gets a **Kanji** toggle button (`aria-pressed`, label "Show kanji" /
+  "Hiện kanji"), placed after the spacing switch. The paragraph keeps `lang="ja"`.
+- Kanji view: word buttons show `written ?? kana`. Tapping a word with `written`
+  shows `<ruby>` furigana over its kanji (the `<rt>` inherits `lang="ja"`). Tapping a
+  kana-only word shows nothing extra but still selects its sentence. The *Show all*
+  button shows furigana on every kanji word. The word tooltip reads "Furigana for
+  {word}" (`reading.wordFurigana`).
+- The sentence panel is unchanged: romaji and meaning of the selected sentence, and
+  🔊 (speech uses the kana text, which reads the same).
+- The reading list stays in kana (titles and previews are unchanged).
+
+### i18n
+
+New keys: `reading.kanjiView` ("Show kanji" / "Hiện kanji"),
+`reading.showAllFurigana` ("Show all furigana" / "Hiện toàn bộ furigana"),
+`reading.wordFurigana`. `reading.shortcuts` gains "K = kanji" and reads
+"R = all romaji/furigana".
+
+### Size
+
+About +6–8 KB raw (+2 KB gzip) on the lazy passages chunk. The main bundle grows
+by < 1 KB. **Actual:** passages chunk 52.4 → 58.8 KB (gzip 10.9 → 12.4 KB). Main
+JS 412.7 → 414.1 KB (gzip 125.2 → 125.7 KB). With 28 passages, the passages
+chunk is 114.1 KB (22.8 KB gzip).
+
+### Verification
+
+- Data tests above.
+- `reading.flows.test.tsx`: the Kanji toggle shows 私 / 飲みました and hides it again;
+  `k` toggles it; tapping 学生 in the kanji view shows the furigana がくせい and no
+  romaji; *Show all furigana* works; the toggle is absent on a katakana-only
+  passage; selection and the panel survive switching views.
+- `src/lib/reading.test.ts`: `okuriganaMatches` and `furiganaParts` (okurigana,
+  kana between kanji, お-prefix, all-kanji words, the fallback).
+
+### Manual checks (added)
+
+- Proofread every `written` form: right kanji, natural choice of kanji vs kana.
+- Furigana over multi-kanji words on a 360 px phone (ruby wider than the word).
 
 ## Decisions & open questions
 
@@ -79,6 +186,15 @@ from single characters to connected text.
     longer ones are set at work (job, new company, office words, presentation,
     working from home), at the user's request. Within a level, passages are listed
     in data order, short ones first.
+    **28 passages since a later 2026-12-07 addition** (hiragana-1: 7, hiragana-2: 8,
+    katakana: 6, mixed: 7). It added folk tales and fables (うさぎとかめ,
+    きたかぜとおひさま, ももたろう, かさじぞう, きんのおの), a sports word list, and two
+    office passages (a phone call at work, a first day at work). The user suggested
+    free stories from the internet. Text found online is not copied: many "free"
+    readers are still copyrighted. The stories are **original retellings of
+    public-domain folk tales and Aesop's fables**, written to each level's character
+    limits. No quotation marks are used, so dialogue is reported speech
+    (…と いいました).
 13. **The Reading card on the Kana home page shows "N of M read"** and a progress
     bar once the passages have loaded, and a one-line hint before that.
 
@@ -147,6 +263,8 @@ export interface ReadingToken {
   kana: string;
   /** Hand-written Hepburn romaji: "watashi", "wa"; punctuation → ".", ",", "?", "!". */
   romaji: string;
+  /** Normal spelling with kanji: "私", "飲みました" (see *Amendment: kanji view*). */
+  written?: string;
 }
 
 export interface ReadingSentence {

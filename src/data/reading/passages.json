@@ -27,7 +27,8 @@
         "tokens": [
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "は",
@@ -35,7 +36,8 @@
           },
           {
             "kana": "なかむら",
-            "romaji": "Nakamura"
+            "romaji": "Nakamura",
+            "written": "中村"
           },
           {
             "kana": "です",
@@ -55,7 +57,8 @@
         "tokens": [
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "は",
@@ -63,7 +66,8 @@
           },
           {
             "kana": "がくせい",
-            "romaji": "gakusei"
+            "romaji": "gakusei",
+            "written": "学生"
           },
           {
             "kana": "です",
@@ -83,7 +87,8 @@
         "tokens": [
           {
             "kana": "にほんご",
-            "romaji": "nihongo"
+            "romaji": "nihongo",
+            "written": "日本語"
           },
           {
             "kana": "が",
@@ -91,7 +96,8 @@
           },
           {
             "kana": "すき",
-            "romaji": "suki"
+            "romaji": "suki",
+            "written": "好き"
           },
           {
             "kana": "です",
@@ -119,7 +125,8 @@
           },
           {
             "kana": "おねがいします",
-            "romaji": "onegaishimasu"
+            "romaji": "onegaishimasu",
+            "written": "お願いします"
           },
           {
             "kana": "。",
@@ -153,7 +160,8 @@
           },
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "の",
@@ -161,7 +169,8 @@
           },
           {
             "kana": "へや",
-            "romaji": "heya"
+            "romaji": "heya",
+            "written": "部屋"
           },
           {
             "kana": "です",
@@ -181,7 +190,8 @@
         "tokens": [
           {
             "kana": "へや",
-            "romaji": "heya"
+            "romaji": "heya",
+            "written": "部屋"
           },
           {
             "kana": "に",
@@ -189,7 +199,8 @@
           },
           {
             "kana": "つくえ",
-            "romaji": "tsukue"
+            "romaji": "tsukue",
+            "written": "机"
           },
           {
             "kana": "と",
@@ -197,7 +208,8 @@
           },
           {
             "kana": "いす",
-            "romaji": "isu"
+            "romaji": "isu",
+            "written": "椅子"
           },
           {
             "kana": "が",
@@ -221,7 +233,8 @@
         "tokens": [
           {
             "kana": "つくえ",
-            "romaji": "tsukue"
+            "romaji": "tsukue",
+            "written": "机"
           },
           {
             "kana": "の",
@@ -229,7 +242,8 @@
           },
           {
             "kana": "うえ",
-            "romaji": "ue"
+            "romaji": "ue",
+            "written": "上"
           },
           {
             "kana": "に",
@@ -237,7 +251,8 @@
           },
           {
             "kana": "ほん",
-            "romaji": "hon"
+            "romaji": "hon",
+            "written": "本"
           },
           {
             "kana": "が",
@@ -261,7 +276,8 @@
         "tokens": [
           {
             "kana": "ほん",
-            "romaji": "hon"
+            "romaji": "hon",
+            "written": "本"
           },
           {
             "kana": "は",
@@ -269,7 +285,8 @@
           },
           {
             "kana": "あかい",
-            "romaji": "akai"
+            "romaji": "akai",
+            "written": "赤い"
           },
           {
             "kana": "です",
@@ -289,7 +306,8 @@
         "tokens": [
           {
             "kana": "まど",
-            "romaji": "mado"
+            "romaji": "mado",
+            "written": "窓"
           },
           {
             "kana": "の",
@@ -305,7 +323,8 @@
           },
           {
             "kana": "ねこ",
-            "romaji": "neko"
+            "romaji": "neko",
+            "written": "猫"
           },
           {
             "kana": "が",
@@ -339,7 +358,8 @@
         "tokens": [
           {
             "kana": "きのう",
-            "romaji": "kinō"
+            "romaji": "kinō",
+            "written": "昨日"
           },
           {
             "kana": "、",
@@ -347,7 +367,8 @@
           },
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "は",
@@ -355,7 +376,8 @@
           },
           {
             "kana": "かいもの",
-            "romaji": "kaimono"
+            "romaji": "kaimono",
+            "written": "買い物"
           },
           {
             "kana": "に",
@@ -363,7 +385,8 @@
           },
           {
             "kana": "いきました",
-            "romaji": "ikimashita"
+            "romaji": "ikimashita",
+            "written": "行きました"
           },
           {
             "kana": "。",
@@ -379,7 +402,8 @@
         "tokens": [
           {
             "kana": "くつ",
-            "romaji": "kutsu"
+            "romaji": "kutsu",
+            "written": "靴"
           },
           {
             "kana": "を",
@@ -387,7 +411,8 @@
           },
           {
             "kana": "かいました",
-            "romaji": "kaimashita"
+            "romaji": "kaimashita",
+            "written": "買いました"
           },
           {
             "kana": "。",
@@ -403,7 +428,8 @@
         "tokens": [
           {
             "kana": "くつ",
-            "romaji": "kutsu"
+            "romaji": "kutsu",
+            "written": "靴"
           },
           {
             "kana": "は",
@@ -411,7 +437,8 @@
           },
           {
             "kana": "さんぜんえん",
-            "romaji": "sanzen'en"
+            "romaji": "sanzen'en",
+            "written": "三千円"
           },
           {
             "kana": "でした",
@@ -431,11 +458,13 @@
         "tokens": [
           {
             "kana": "すこし",
-            "romaji": "sukoshi"
+            "romaji": "sukoshi",
+            "written": "少し"
           },
           {
             "kana": "たかい",
-            "romaji": "takai"
+            "romaji": "takai",
+            "written": "高い"
           },
           {
             "kana": "です",
@@ -475,7 +504,8 @@
         "tokens": [
           {
             "kana": "あした",
-            "romaji": "ashita"
+            "romaji": "ashita",
+            "written": "明日"
           },
           {
             "kana": "は",
@@ -483,7 +513,8 @@
           },
           {
             "kana": "ともだち",
-            "romaji": "tomodachi"
+            "romaji": "tomodachi",
+            "written": "友達"
           },
           {
             "kana": "と",
@@ -491,7 +522,8 @@
           },
           {
             "kana": "えいが",
-            "romaji": "eiga"
+            "romaji": "eiga",
+            "written": "映画"
           },
           {
             "kana": "を",
@@ -499,7 +531,8 @@
           },
           {
             "kana": "みます",
-            "romaji": "mimasu"
+            "romaji": "mimasu",
+            "written": "見ます"
           },
           {
             "kana": "。",
@@ -525,7 +558,8 @@
         "tokens": [
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "は",
@@ -533,11 +567,13 @@
           },
           {
             "kana": "まいあさ",
-            "romaji": "maiasa"
+            "romaji": "maiasa",
+            "written": "毎朝"
           },
           {
             "kana": "ろくじ",
-            "romaji": "rokuji"
+            "romaji": "rokuji",
+            "written": "六時"
           },
           {
             "kana": "に",
@@ -545,7 +581,8 @@
           },
           {
             "kana": "おきます",
-            "romaji": "okimasu"
+            "romaji": "okimasu",
+            "written": "起きます"
           },
           {
             "kana": "。",
@@ -561,7 +598,8 @@
         "tokens": [
           {
             "kana": "ごはん",
-            "romaji": "gohan"
+            "romaji": "gohan",
+            "written": "ご飯"
           },
           {
             "kana": "と",
@@ -569,7 +607,8 @@
           },
           {
             "kana": "みそしる",
-            "romaji": "misoshiru"
+            "romaji": "misoshiru",
+            "written": "みそ汁"
           },
           {
             "kana": "を",
@@ -577,7 +616,8 @@
           },
           {
             "kana": "たべます",
-            "romaji": "tabemasu"
+            "romaji": "tabemasu",
+            "written": "食べます"
           },
           {
             "kana": "。",
@@ -593,7 +633,8 @@
         "tokens": [
           {
             "kana": "しちじはん",
-            "romaji": "shichijihan"
+            "romaji": "shichijihan",
+            "written": "七時半"
           },
           {
             "kana": "に",
@@ -601,7 +642,8 @@
           },
           {
             "kana": "でんしゃ",
-            "romaji": "densha"
+            "romaji": "densha",
+            "written": "電車"
           },
           {
             "kana": "で",
@@ -609,7 +651,8 @@
           },
           {
             "kana": "がっこう",
-            "romaji": "gakkō"
+            "romaji": "gakkō",
+            "written": "学校"
           },
           {
             "kana": "へ",
@@ -617,7 +660,8 @@
           },
           {
             "kana": "いきます",
-            "romaji": "ikimasu"
+            "romaji": "ikimasu",
+            "written": "行きます"
           },
           {
             "kana": "。",
@@ -633,7 +677,8 @@
         "tokens": [
           {
             "kana": "ごご",
-            "romaji": "gogo"
+            "romaji": "gogo",
+            "written": "午後"
           },
           {
             "kana": "は",
@@ -641,7 +686,8 @@
           },
           {
             "kana": "としょかん",
-            "romaji": "toshokan"
+            "romaji": "toshokan",
+            "written": "図書館"
           },
           {
             "kana": "で",
@@ -649,7 +695,8 @@
           },
           {
             "kana": "べんきょう",
-            "romaji": "benkyō"
+            "romaji": "benkyō",
+            "written": "勉強"
           },
           {
             "kana": "します",
@@ -669,11 +716,13 @@
         "tokens": [
           {
             "kana": "よる",
-            "romaji": "yoru"
+            "romaji": "yoru",
+            "written": "夜"
           },
           {
             "kana": "じゅういちじ",
-            "romaji": "jūichiji"
+            "romaji": "jūichiji",
+            "written": "十一時"
           },
           {
             "kana": "に",
@@ -681,7 +730,8 @@
           },
           {
             "kana": "ねます",
-            "romaji": "nemasu"
+            "romaji": "nemasu",
+            "written": "寝ます"
           },
           {
             "kana": "。",
@@ -707,7 +757,8 @@
         "tokens": [
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "の",
@@ -715,7 +766,8 @@
           },
           {
             "kana": "ともだち",
-            "romaji": "tomodachi"
+            "romaji": "tomodachi",
+            "written": "友達"
           },
           {
             "kana": "は",
@@ -723,7 +775,8 @@
           },
           {
             "kana": "きょうと",
-            "romaji": "Kyōto"
+            "romaji": "Kyōto",
+            "written": "京都"
           },
           {
             "kana": "に",
@@ -731,7 +784,8 @@
           },
           {
             "kana": "すんで",
-            "romaji": "sunde"
+            "romaji": "sunde",
+            "written": "住んで"
           },
           {
             "kana": "います",
@@ -751,7 +805,8 @@
         "tokens": [
           {
             "kana": "なまえ",
-            "romaji": "namae"
+            "romaji": "namae",
+            "written": "名前"
           },
           {
             "kana": "は",
@@ -759,7 +814,8 @@
           },
           {
             "kana": "ゆうき",
-            "romaji": "Yūki"
+            "romaji": "Yūki",
+            "written": "優希"
           },
           {
             "kana": "です",
@@ -779,7 +835,8 @@
         "tokens": [
           {
             "kana": "ゆうき",
-            "romaji": "Yūki"
+            "romaji": "Yūki",
+            "written": "優希"
           },
           {
             "kana": "さん",
@@ -791,7 +848,8 @@
           },
           {
             "kana": "りょうり",
-            "romaji": "ryōri"
+            "romaji": "ryōri",
+            "written": "料理"
           },
           {
             "kana": "が",
@@ -799,7 +857,8 @@
           },
           {
             "kana": "じょうず",
-            "romaji": "jōzu"
+            "romaji": "jōzu",
+            "written": "上手"
           },
           {
             "kana": "です",
@@ -819,7 +878,8 @@
         "tokens": [
           {
             "kana": "らいしゅう",
-            "romaji": "raishū"
+            "romaji": "raishū",
+            "written": "来週"
           },
           {
             "kana": "、",
@@ -827,7 +887,8 @@
           },
           {
             "kana": "いっしょ",
-            "romaji": "issho"
+            "romaji": "issho",
+            "written": "一緒"
           },
           {
             "kana": "に",
@@ -835,7 +896,8 @@
           },
           {
             "kana": "おちゃ",
-            "romaji": "ocha"
+            "romaji": "ocha",
+            "written": "お茶"
           },
           {
             "kana": "を",
@@ -843,7 +905,8 @@
           },
           {
             "kana": "のみます",
-            "romaji": "nomimasu"
+            "romaji": "nomimasu",
+            "written": "飲みます"
           },
           {
             "kana": "。",
@@ -859,7 +922,8 @@
         "tokens": [
           {
             "kana": "たのしみ",
-            "romaji": "tanoshimi"
+            "romaji": "tanoshimi",
+            "written": "楽しみ"
           },
           {
             "kana": "です",
@@ -893,7 +957,8 @@
         "tokens": [
           {
             "kana": "きょう",
-            "romaji": "kyō"
+            "romaji": "kyō",
+            "written": "今日"
           },
           {
             "kana": "は",
@@ -905,7 +970,8 @@
           },
           {
             "kana": "てんき",
-            "romaji": "tenki"
+            "romaji": "tenki",
+            "written": "天気"
           },
           {
             "kana": "です",
@@ -929,7 +995,8 @@
         "tokens": [
           {
             "kana": "そら",
-            "romaji": "sora"
+            "romaji": "sora",
+            "written": "空"
           },
           {
             "kana": "が",
@@ -937,7 +1004,8 @@
           },
           {
             "kana": "あおくて",
-            "romaji": "aokute"
+            "romaji": "aokute",
+            "written": "青くて"
           },
           {
             "kana": "、",
@@ -945,7 +1013,8 @@
           },
           {
             "kana": "かぜ",
-            "romaji": "kaze"
+            "romaji": "kaze",
+            "written": "風"
           },
           {
             "kana": "が",
@@ -953,7 +1022,8 @@
           },
           {
             "kana": "きもち",
-            "romaji": "kimochi"
+            "romaji": "kimochi",
+            "written": "気持ち"
           },
           {
             "kana": "いい",
@@ -985,7 +1055,8 @@
           },
           {
             "kana": "あした",
-            "romaji": "ashita"
+            "romaji": "ashita",
+            "written": "明日"
           },
           {
             "kana": "は",
@@ -993,7 +1064,8 @@
           },
           {
             "kana": "あめ",
-            "romaji": "ame"
+            "romaji": "ame",
+            "written": "雨"
           },
           {
             "kana": "でしょう",
@@ -1013,7 +1085,8 @@
         "tokens": [
           {
             "kana": "かさ",
-            "romaji": "kasa"
+            "romaji": "kasa",
+            "written": "傘"
           },
           {
             "kana": "を",
@@ -1021,11 +1094,13 @@
           },
           {
             "kana": "もって",
-            "romaji": "motte"
+            "romaji": "motte",
+            "written": "持って"
           },
           {
             "kana": "いきましょう",
-            "romaji": "ikimashō"
+            "romaji": "ikimashō",
+            "written": "行きましょう"
           },
           {
             "kana": "。",
@@ -1353,7 +1428,8 @@
         "tokens": [
           {
             "kana": "きのう",
-            "romaji": "kinō"
+            "romaji": "kinō",
+            "written": "昨日"
           },
           {
             "kana": "、",
@@ -1361,7 +1437,8 @@
           },
           {
             "kana": "ともだち",
-            "romaji": "tomodachi"
+            "romaji": "tomodachi",
+            "written": "友達"
           },
           {
             "kana": "と",
@@ -1377,7 +1454,8 @@
           },
           {
             "kana": "いきました",
-            "romaji": "ikimashita"
+            "romaji": "ikimashita",
+            "written": "行きました"
           },
           {
             "kana": "。",
@@ -1393,7 +1471,8 @@
         "tokens": [
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "は",
@@ -1409,7 +1488,8 @@
           },
           {
             "kana": "のみました",
-            "romaji": "nomimashita"
+            "romaji": "nomimashita",
+            "written": "飲みました"
           },
           {
             "kana": "。",
@@ -1425,7 +1505,8 @@
         "tokens": [
           {
             "kana": "ともだち",
-            "romaji": "tomodachi"
+            "romaji": "tomodachi",
+            "written": "友達"
           },
           {
             "kana": "は",
@@ -1441,7 +1522,8 @@
           },
           {
             "kana": "こうちゃ",
-            "romaji": "kōcha"
+            "romaji": "kōcha",
+            "written": "紅茶"
           },
           {
             "kana": "を",
@@ -1449,7 +1531,8 @@
           },
           {
             "kana": "たのみました",
-            "romaji": "tanomimashita"
+            "romaji": "tanomimashita",
+            "written": "頼みました"
           },
           {
             "kana": "。",
@@ -1481,7 +1564,8 @@
           },
           {
             "kana": "しずか",
-            "romaji": "shizuka"
+            "romaji": "shizuka",
+            "written": "静か"
           },
           {
             "kana": "でした",
@@ -1505,7 +1589,8 @@
           },
           {
             "kana": "いきたい",
-            "romaji": "ikitai"
+            "romaji": "ikitai",
+            "written": "行きたい"
           },
           {
             "kana": "です",
@@ -1535,7 +1620,8 @@
         "tokens": [
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "の",
@@ -1543,7 +1629,8 @@
           },
           {
             "kana": "しゅみ",
-            "romaji": "shumi"
+            "romaji": "shumi",
+            "written": "趣味"
           },
           {
             "kana": "は",
@@ -1571,7 +1658,8 @@
         "tokens": [
           {
             "kana": "にちようび",
-            "romaji": "nichiyōbi"
+            "romaji": "nichiyōbi",
+            "written": "日曜日"
           },
           {
             "kana": "に",
@@ -1579,7 +1667,8 @@
           },
           {
             "kana": "こうえん",
-            "romaji": "kōen"
+            "romaji": "kōen",
+            "written": "公園"
           },
           {
             "kana": "で",
@@ -1611,7 +1700,8 @@
         "tokens": [
           {
             "kana": "よる",
-            "romaji": "yoru"
+            "romaji": "yoru",
+            "written": "夜"
           },
           {
             "kana": "は",
@@ -1627,7 +1717,8 @@
           },
           {
             "kana": "ひきます",
-            "romaji": "hikimasu"
+            "romaji": "hikimasu",
+            "written": "弾きます"
           },
           {
             "kana": "。",
@@ -1643,7 +1734,8 @@
         "tokens": [
           {
             "kana": "ときどき",
-            "romaji": "tokidoki"
+            "romaji": "tokidoki",
+            "written": "時々"
           },
           {
             "kana": "ゲーム",
@@ -1679,7 +1771,8 @@
           },
           {
             "kana": "しゅみ",
-            "romaji": "shumi"
+            "romaji": "shumi",
+            "written": "趣味"
           },
           {
             "kana": "は",
@@ -1687,7 +1780,8 @@
           },
           {
             "kana": "なん",
-            "romaji": "nan"
+            "romaji": "nan",
+            "written": "何"
           },
           {
             "kana": "です",
@@ -1721,7 +1815,8 @@
         "tokens": [
           {
             "kana": "らいげつ",
-            "romaji": "raigetsu"
+            "romaji": "raigetsu",
+            "written": "来月"
           },
           {
             "kana": "、",
@@ -1737,7 +1832,8 @@
           },
           {
             "kana": "りょこう",
-            "romaji": "ryokō"
+            "romaji": "ryokō",
+            "written": "旅行"
           },
           {
             "kana": "に",
@@ -1745,7 +1841,8 @@
           },
           {
             "kana": "いきます",
-            "romaji": "ikimasu"
+            "romaji": "ikimasu",
+            "written": "行きます"
           },
           {
             "kana": "。",
@@ -1777,7 +1874,8 @@
           },
           {
             "kana": "たべたい",
-            "romaji": "tabetai"
+            "romaji": "tabetai",
+            "written": "食べたい"
           },
           {
             "kana": "です",
@@ -1805,7 +1903,8 @@
           },
           {
             "kana": "えき",
-            "romaji": "eki"
+            "romaji": "eki",
+            "written": "駅"
           },
           {
             "kana": "の",
@@ -1813,7 +1912,8 @@
           },
           {
             "kana": "ちかく",
-            "romaji": "chikaku"
+            "romaji": "chikaku",
+            "written": "近く"
           },
           {
             "kana": "です",
@@ -1841,11 +1941,13 @@
           },
           {
             "kana": "もって",
-            "romaji": "motte"
+            "romaji": "motte",
+            "written": "持って"
           },
           {
             "kana": "いきます",
-            "romaji": "ikimasu"
+            "romaji": "ikimasu",
+            "written": "行きます"
           },
           {
             "kana": "。",
@@ -1865,7 +1967,8 @@
           },
           {
             "kana": "たのしみ",
-            "romaji": "tanoshimi"
+            "romaji": "tanoshimi",
+            "written": "楽しみ"
           },
           {
             "kana": "です",
@@ -1895,7 +1998,8 @@
         "tokens": [
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "は",
@@ -1903,7 +2007,8 @@
           },
           {
             "kana": "ぎんこう",
-            "romaji": "ginkō"
+            "romaji": "ginkō",
+            "written": "銀行"
           },
           {
             "kana": "で",
@@ -1911,7 +2016,8 @@
           },
           {
             "kana": "はたらいて",
-            "romaji": "hataraite"
+            "romaji": "hataraite",
+            "written": "働いて"
           },
           {
             "kana": "います",
@@ -1931,7 +2037,8 @@
         "tokens": [
           {
             "kana": "まいにち",
-            "romaji": "mainichi"
+            "romaji": "mainichi",
+            "written": "毎日"
           },
           {
             "kana": "、",
@@ -1939,11 +2046,13 @@
           },
           {
             "kana": "あさ",
-            "romaji": "asa"
+            "romaji": "asa",
+            "written": "朝"
           },
           {
             "kana": "くじ",
-            "romaji": "kuji"
+            "romaji": "kuji",
+            "written": "九時"
           },
           {
             "kana": "に",
@@ -1951,7 +2060,8 @@
           },
           {
             "kana": "しごと",
-            "romaji": "shigoto"
+            "romaji": "shigoto",
+            "written": "仕事"
           },
           {
             "kana": "を",
@@ -1959,7 +2069,8 @@
           },
           {
             "kana": "はじめます",
-            "romaji": "hajimemasu"
+            "romaji": "hajimemasu",
+            "written": "始めます"
           },
           {
             "kana": "。",
@@ -1975,7 +2086,8 @@
         "tokens": [
           {
             "kana": "ごぜん",
-            "romaji": "gozen"
+            "romaji": "gozen",
+            "written": "午前"
           },
           {
             "kana": "は",
@@ -1987,7 +2099,8 @@
           },
           {
             "kana": "かいぎ",
-            "romaji": "kaigi"
+            "romaji": "kaigi",
+            "written": "会議"
           },
           {
             "kana": "が",
@@ -2011,7 +2124,8 @@
         "tokens": [
           {
             "kana": "かいぎ",
-            "romaji": "kaigi"
+            "romaji": "kaigi",
+            "written": "会議"
           },
           {
             "kana": "の",
@@ -2019,7 +2133,8 @@
           },
           {
             "kana": "あと",
-            "romaji": "ato"
+            "romaji": "ato",
+            "written": "後"
           },
           {
             "kana": "で",
@@ -2031,7 +2146,8 @@
           },
           {
             "kana": "でんわ",
-            "romaji": "denwa"
+            "romaji": "denwa",
+            "written": "電話"
           },
           {
             "kana": "を",
@@ -2055,7 +2171,8 @@
         "tokens": [
           {
             "kana": "ひる",
-            "romaji": "hiru"
+            "romaji": "hiru",
+            "written": "昼"
           },
           {
             "kana": "は",
@@ -2063,7 +2180,8 @@
           },
           {
             "kana": "なかま",
-            "romaji": "nakama"
+            "romaji": "nakama",
+            "written": "仲間"
           },
           {
             "kana": "と",
@@ -2071,7 +2189,8 @@
           },
           {
             "kana": "ごはん",
-            "romaji": "gohan"
+            "romaji": "gohan",
+            "written": "ご飯"
           },
           {
             "kana": "を",
@@ -2079,7 +2198,8 @@
           },
           {
             "kana": "たべます",
-            "romaji": "tabemasu"
+            "romaji": "tabemasu",
+            "written": "食べます"
           },
           {
             "kana": "。",
@@ -2095,7 +2215,8 @@
         "tokens": [
           {
             "kana": "ごご",
-            "romaji": "gogo"
+            "romaji": "gogo",
+            "written": "午後"
           },
           {
             "kana": "は",
@@ -2107,7 +2228,8 @@
           },
           {
             "kana": "いそがしい",
-            "romaji": "isogashii"
+            "romaji": "isogashii",
+            "written": "忙しい"
           },
           {
             "kana": "です",
@@ -2135,7 +2257,8 @@
           },
           {
             "kana": "てがみ",
-            "romaji": "tegami"
+            "romaji": "tegami",
+            "written": "手紙"
           },
           {
             "kana": "を",
@@ -2143,7 +2266,8 @@
           },
           {
             "kana": "かきます",
-            "romaji": "kakimasu"
+            "romaji": "kakimasu",
+            "written": "書きます"
           },
           {
             "kana": "。",
@@ -2159,7 +2283,8 @@
         "tokens": [
           {
             "kana": "ときどき",
-            "romaji": "tokidoki"
+            "romaji": "tokidoki",
+            "written": "時々"
           },
           {
             "kana": "、",
@@ -2167,7 +2292,8 @@
           },
           {
             "kana": "そと",
-            "romaji": "soto"
+            "romaji": "soto",
+            "written": "外"
           },
           {
             "kana": "へ",
@@ -2175,7 +2301,8 @@
           },
           {
             "kana": "でかけます",
-            "romaji": "dekakemasu"
+            "romaji": "dekakemasu",
+            "written": "出かけます"
           },
           {
             "kana": "。",
@@ -2191,7 +2318,8 @@
         "tokens": [
           {
             "kana": "しごと",
-            "romaji": "shigoto"
+            "romaji": "shigoto",
+            "written": "仕事"
           },
           {
             "kana": "は",
@@ -2199,7 +2327,8 @@
           },
           {
             "kana": "ろくじ",
-            "romaji": "rokuji"
+            "romaji": "rokuji",
+            "written": "六時"
           },
           {
             "kana": "に",
@@ -2207,7 +2336,8 @@
           },
           {
             "kana": "おわります",
-            "romaji": "owarimasu"
+            "romaji": "owarimasu",
+            "written": "終わります"
           },
           {
             "kana": "。",
@@ -2223,7 +2353,8 @@
         "tokens": [
           {
             "kana": "しごと",
-            "romaji": "shigoto"
+            "romaji": "shigoto",
+            "written": "仕事"
           },
           {
             "kana": "は",
@@ -2231,7 +2362,8 @@
           },
           {
             "kana": "たいへん",
-            "romaji": "taihen"
+            "romaji": "taihen",
+            "written": "大変"
           },
           {
             "kana": "です",
@@ -2247,7 +2379,8 @@
           },
           {
             "kana": "おもしろい",
-            "romaji": "omoshiroi"
+            "romaji": "omoshiroi",
+            "written": "面白い"
           },
           {
             "kana": "です",
@@ -2267,7 +2400,8 @@
         "tokens": [
           {
             "kana": "きんようび",
-            "romaji": "kin'yōbi"
+            "romaji": "kin'yōbi",
+            "written": "金曜日"
           },
           {
             "kana": "の",
@@ -2275,7 +2409,8 @@
           },
           {
             "kana": "よる",
-            "romaji": "yoru"
+            "romaji": "yoru",
+            "written": "夜"
           },
           {
             "kana": "は",
@@ -2283,7 +2418,8 @@
           },
           {
             "kana": "なかま",
-            "romaji": "nakama"
+            "romaji": "nakama",
+            "written": "仲間"
           },
           {
             "kana": "と",
@@ -2291,7 +2427,8 @@
           },
           {
             "kana": "のみ",
-            "romaji": "nomi"
+            "romaji": "nomi",
+            "written": "飲み"
           },
           {
             "kana": "に",
@@ -2299,7 +2436,8 @@
           },
           {
             "kana": "いきます",
-            "romaji": "ikimasu"
+            "romaji": "ikimasu",
+            "written": "行きます"
           },
           {
             "kana": "。",
@@ -2325,7 +2463,8 @@
         "tokens": [
           {
             "kana": "にちようび",
-            "romaji": "nichiyōbi"
+            "romaji": "nichiyōbi",
+            "written": "日曜日"
           },
           {
             "kana": "は",
@@ -2337,7 +2476,8 @@
           },
           {
             "kana": "てんき",
-            "romaji": "tenki"
+            "romaji": "tenki",
+            "written": "天気"
           },
           {
             "kana": "でした",
@@ -2357,7 +2497,8 @@
         "tokens": [
           {
             "kana": "あさ",
-            "romaji": "asa"
+            "romaji": "asa",
+            "written": "朝"
           },
           {
             "kana": "、",
@@ -2365,7 +2506,8 @@
           },
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "は",
@@ -2373,11 +2515,13 @@
           },
           {
             "kana": "おそく",
-            "romaji": "osoku"
+            "romaji": "osoku",
+            "written": "遅く"
           },
           {
             "kana": "おきました",
-            "romaji": "okimashita"
+            "romaji": "okimashita",
+            "written": "起きました"
           },
           {
             "kana": "。",
@@ -2393,7 +2537,8 @@
         "tokens": [
           {
             "kana": "ごはん",
-            "romaji": "gohan"
+            "romaji": "gohan",
+            "written": "ご飯"
           },
           {
             "kana": "を",
@@ -2401,7 +2546,8 @@
           },
           {
             "kana": "たべて",
-            "romaji": "tabete"
+            "romaji": "tabete",
+            "written": "食べて"
           },
           {
             "kana": "から",
@@ -2413,7 +2559,8 @@
           },
           {
             "kana": "そうじ",
-            "romaji": "sōji"
+            "romaji": "sōji",
+            "written": "掃除"
           },
           {
             "kana": "を",
@@ -2437,7 +2584,8 @@
         "tokens": [
           {
             "kana": "ごご",
-            "romaji": "gogo"
+            "romaji": "gogo",
+            "written": "午後"
           },
           {
             "kana": "は",
@@ -2445,7 +2593,8 @@
           },
           {
             "kana": "かぞく",
-            "romaji": "kazoku"
+            "romaji": "kazoku",
+            "written": "家族"
           },
           {
             "kana": "と",
@@ -2453,7 +2602,8 @@
           },
           {
             "kana": "こうえん",
-            "romaji": "kōen"
+            "romaji": "kōen",
+            "written": "公園"
           },
           {
             "kana": "へ",
@@ -2461,7 +2611,8 @@
           },
           {
             "kana": "いきました",
-            "romaji": "ikimashita"
+            "romaji": "ikimashita",
+            "written": "行きました"
           },
           {
             "kana": "。",
@@ -2477,7 +2628,8 @@
         "tokens": [
           {
             "kana": "こうえん",
-            "romaji": "kōen"
+            "romaji": "kōen",
+            "written": "公園"
           },
           {
             "kana": "に",
@@ -2489,7 +2641,8 @@
           },
           {
             "kana": "はな",
-            "romaji": "hana"
+            "romaji": "hana",
+            "written": "花"
           },
           {
             "kana": "が",
@@ -2501,7 +2654,8 @@
           },
           {
             "kana": "さいて",
-            "romaji": "saite"
+            "romaji": "saite",
+            "written": "咲いて"
           },
           {
             "kana": "いました",
@@ -2521,7 +2675,8 @@
         "tokens": [
           {
             "kana": "こどもたち",
-            "romaji": "kodomotachi"
+            "romaji": "kodomotachi",
+            "written": "子どもたち"
           },
           {
             "kana": "は",
@@ -2529,7 +2684,8 @@
           },
           {
             "kana": "いぬ",
-            "romaji": "inu"
+            "romaji": "inu",
+            "written": "犬"
           },
           {
             "kana": "と",
@@ -2537,7 +2693,8 @@
           },
           {
             "kana": "あそびました",
-            "romaji": "asobimashita"
+            "romaji": "asobimashita",
+            "written": "遊びました"
           },
           {
             "kana": "。",
@@ -2553,7 +2710,8 @@
         "tokens": [
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "は",
@@ -2561,7 +2719,8 @@
           },
           {
             "kana": "き",
-            "romaji": "ki"
+            "romaji": "ki",
+            "written": "木"
           },
           {
             "kana": "の",
@@ -2569,7 +2728,8 @@
           },
           {
             "kana": "した",
-            "romaji": "shita"
+            "romaji": "shita",
+            "written": "下"
           },
           {
             "kana": "で",
@@ -2577,7 +2737,8 @@
           },
           {
             "kana": "ほん",
-            "romaji": "hon"
+            "romaji": "hon",
+            "written": "本"
           },
           {
             "kana": "を",
@@ -2585,7 +2746,8 @@
           },
           {
             "kana": "よみました",
-            "romaji": "yomimashita"
+            "romaji": "yomimashita",
+            "written": "読みました"
           },
           {
             "kana": "。",
@@ -2601,7 +2763,8 @@
         "tokens": [
           {
             "kana": "ゆうがた",
-            "romaji": "yūgata"
+            "romaji": "yūgata",
+            "written": "夕方"
           },
           {
             "kana": "、",
@@ -2617,7 +2780,8 @@
           },
           {
             "kana": "ばんごはん",
-            "romaji": "bangohan"
+            "romaji": "bangohan",
+            "written": "晩ご飯"
           },
           {
             "kana": "を",
@@ -2625,7 +2789,8 @@
           },
           {
             "kana": "つくりました",
-            "romaji": "tsukurimashita"
+            "romaji": "tsukurimashita",
+            "written": "作りました"
           },
           {
             "kana": "。",
@@ -2641,7 +2806,8 @@
         "tokens": [
           {
             "kana": "よる",
-            "romaji": "yoru"
+            "romaji": "yoru",
+            "written": "夜"
           },
           {
             "kana": "は",
@@ -2649,11 +2815,13 @@
           },
           {
             "kana": "はやく",
-            "romaji": "hayaku"
+            "romaji": "hayaku",
+            "written": "早く"
           },
           {
             "kana": "ねました",
-            "romaji": "nemashita"
+            "romaji": "nemashita",
+            "written": "寝ました"
           },
           {
             "kana": "。",
@@ -2669,11 +2837,13 @@
         "tokens": [
           {
             "kana": "たのしい",
-            "romaji": "tanoshii"
+            "romaji": "tanoshii",
+            "written": "楽しい"
           },
           {
             "kana": "いちにち",
-            "romaji": "ichinichi"
+            "romaji": "ichinichi",
+            "written": "一日"
           },
           {
             "kana": "でした",
@@ -2703,7 +2873,8 @@
         "tokens": [
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "は",
@@ -2711,7 +2882,8 @@
           },
           {
             "kana": "せんげつ",
-            "romaji": "sengetsu"
+            "romaji": "sengetsu",
+            "written": "先月"
           },
           {
             "kana": "から",
@@ -2719,11 +2891,13 @@
           },
           {
             "kana": "あたらしい",
-            "romaji": "atarashii"
+            "romaji": "atarashii",
+            "written": "新しい"
           },
           {
             "kana": "かいしゃ",
-            "romaji": "kaisha"
+            "romaji": "kaisha",
+            "written": "会社"
           },
           {
             "kana": "で",
@@ -2731,7 +2905,8 @@
           },
           {
             "kana": "はたらいて",
-            "romaji": "hataraite"
+            "romaji": "hataraite",
+            "written": "働いて"
           },
           {
             "kana": "います",
@@ -2751,7 +2926,8 @@
         "tokens": [
           {
             "kana": "かいしゃ",
-            "romaji": "kaisha"
+            "romaji": "kaisha",
+            "written": "会社"
           },
           {
             "kana": "は",
@@ -2759,7 +2935,8 @@
           },
           {
             "kana": "えき",
-            "romaji": "eki"
+            "romaji": "eki",
+            "written": "駅"
           },
           {
             "kana": "から",
@@ -2767,11 +2944,13 @@
           },
           {
             "kana": "あるいて",
-            "romaji": "aruite"
+            "romaji": "aruite",
+            "written": "歩いて"
           },
           {
             "kana": "ごふん",
-            "romaji": "gofun"
+            "romaji": "gofun",
+            "written": "五分"
           },
           {
             "kana": "です",
@@ -2791,7 +2970,8 @@
         "tokens": [
           {
             "kana": "しごと",
-            "romaji": "shigoto"
+            "romaji": "shigoto",
+            "written": "仕事"
           },
           {
             "kana": "は",
@@ -2799,11 +2979,13 @@
           },
           {
             "kana": "ごぜん",
-            "romaji": "gozen"
+            "romaji": "gozen",
+            "written": "午前"
           },
           {
             "kana": "はちじはん",
-            "romaji": "hachijihan"
+            "romaji": "hachijihan",
+            "written": "八時半"
           },
           {
             "kana": "に",
@@ -2811,7 +2993,8 @@
           },
           {
             "kana": "はじまります",
-            "romaji": "hajimarimasu"
+            "romaji": "hajimarimasu",
+            "written": "始まります"
           },
           {
             "kana": "。",
@@ -2835,7 +3018,8 @@
           },
           {
             "kana": "きょう",
-            "romaji": "kyō"
+            "romaji": "kyō",
+            "written": "今日"
           },
           {
             "kana": "の",
@@ -2843,7 +3027,8 @@
           },
           {
             "kana": "よてい",
-            "romaji": "yotei"
+            "romaji": "yotei",
+            "written": "予定"
           },
           {
             "kana": "を",
@@ -2851,7 +3036,8 @@
           },
           {
             "kana": "かくにん",
-            "romaji": "kakunin"
+            "romaji": "kakunin",
+            "written": "確認"
           },
           {
             "kana": "します",
@@ -2871,7 +3057,8 @@
         "tokens": [
           {
             "kana": "じゅうじ",
-            "romaji": "jūji"
+            "romaji": "jūji",
+            "written": "十時"
           },
           {
             "kana": "から",
@@ -2879,7 +3066,8 @@
           },
           {
             "kana": "ぶちょう",
-            "romaji": "buchō"
+            "romaji": "buchō",
+            "written": "部長"
           },
           {
             "kana": "と",
@@ -2887,7 +3075,8 @@
           },
           {
             "kana": "かいぎ",
-            "romaji": "kaigi"
+            "romaji": "kaigi",
+            "written": "会議"
           },
           {
             "kana": "が",
@@ -2911,7 +3100,8 @@
         "tokens": [
           {
             "kana": "かいぎ",
-            "romaji": "kaigi"
+            "romaji": "kaigi",
+            "written": "会議"
           },
           {
             "kana": "で",
@@ -2927,7 +3117,8 @@
           },
           {
             "kana": "らいしゅう",
-            "romaji": "raishū"
+            "romaji": "raishū",
+            "written": "来週"
           },
           {
             "kana": "の",
@@ -2935,7 +3126,8 @@
           },
           {
             "kana": "しごと",
-            "romaji": "shigoto"
+            "romaji": "shigoto",
+            "written": "仕事"
           },
           {
             "kana": "に",
@@ -2947,7 +3139,8 @@
           },
           {
             "kana": "はなします",
-            "romaji": "hanashimasu"
+            "romaji": "hanashimasu",
+            "written": "話します"
           },
           {
             "kana": "。",
@@ -2963,7 +3156,8 @@
         "tokens": [
           {
             "kana": "ひるやすみ",
-            "romaji": "hiruyasumi"
+            "romaji": "hiruyasumi",
+            "written": "昼休み"
           },
           {
             "kana": "は",
@@ -2971,7 +3165,8 @@
           },
           {
             "kana": "じゅうにじ",
-            "romaji": "jūniji"
+            "romaji": "jūniji",
+            "written": "十二時"
           },
           {
             "kana": "から",
@@ -2979,7 +3174,8 @@
           },
           {
             "kana": "いちじ",
-            "romaji": "ichiji"
+            "romaji": "ichiji",
+            "written": "一時"
           },
           {
             "kana": "まで",
@@ -3003,7 +3199,8 @@
         "tokens": [
           {
             "kana": "どうりょう",
-            "romaji": "dōryō"
+            "romaji": "dōryō",
+            "written": "同僚"
           },
           {
             "kana": "と",
@@ -3011,7 +3208,8 @@
           },
           {
             "kana": "いっしょ",
-            "romaji": "issho"
+            "romaji": "issho",
+            "written": "一緒"
           },
           {
             "kana": "に",
@@ -3019,7 +3217,8 @@
           },
           {
             "kana": "しょくどう",
-            "romaji": "shokudō"
+            "romaji": "shokudō",
+            "written": "食堂"
           },
           {
             "kana": "で",
@@ -3027,7 +3226,8 @@
           },
           {
             "kana": "たべます",
-            "romaji": "tabemasu"
+            "romaji": "tabemasu",
+            "written": "食べます"
           },
           {
             "kana": "。",
@@ -3043,7 +3243,8 @@
         "tokens": [
           {
             "kana": "ごご",
-            "romaji": "gogo"
+            "romaji": "gogo",
+            "written": "午後"
           },
           {
             "kana": "は",
@@ -3051,7 +3252,8 @@
           },
           {
             "kana": "しりょう",
-            "romaji": "shiryō"
+            "romaji": "shiryō",
+            "written": "資料"
           },
           {
             "kana": "を",
@@ -3059,7 +3261,8 @@
           },
           {
             "kana": "つくったり",
-            "romaji": "tsukuttari"
+            "romaji": "tsukuttari",
+            "written": "作ったり"
           },
           {
             "kana": "、",
@@ -3067,7 +3270,8 @@
           },
           {
             "kana": "でんわ",
-            "romaji": "denwa"
+            "romaji": "denwa",
+            "written": "電話"
           },
           {
             "kana": "に",
@@ -3075,7 +3279,8 @@
           },
           {
             "kana": "でたり",
-            "romaji": "detari"
+            "romaji": "detari",
+            "written": "出たり"
           },
           {
             "kana": "します",
@@ -3095,7 +3300,8 @@
         "tokens": [
           {
             "kana": "わからない",
-            "romaji": "wakaranai"
+            "romaji": "wakaranai",
+            "written": "分からない"
           },
           {
             "kana": "こと",
@@ -3115,7 +3321,8 @@
           },
           {
             "kana": "せんぱい",
-            "romaji": "senpai"
+            "romaji": "senpai",
+            "written": "先輩"
           },
           {
             "kana": "に",
@@ -3123,7 +3330,8 @@
           },
           {
             "kana": "ききます",
-            "romaji": "kikimasu"
+            "romaji": "kikimasu",
+            "written": "聞きます"
           },
           {
             "kana": "。",
@@ -3139,7 +3347,8 @@
         "tokens": [
           {
             "kana": "せんぱい",
-            "romaji": "senpai"
+            "romaji": "senpai",
+            "written": "先輩"
           },
           {
             "kana": "は",
@@ -3151,7 +3360,8 @@
           },
           {
             "kana": "しんせつ",
-            "romaji": "shinsetsu"
+            "romaji": "shinsetsu",
+            "written": "親切"
           },
           {
             "kana": "です",
@@ -3171,7 +3381,8 @@
         "tokens": [
           {
             "kana": "しごと",
-            "romaji": "shigoto"
+            "romaji": "shigoto",
+            "written": "仕事"
           },
           {
             "kana": "は",
@@ -3183,7 +3394,8 @@
           },
           {
             "kana": "ろくじ",
-            "romaji": "rokuji"
+            "romaji": "rokuji",
+            "written": "六時"
           },
           {
             "kana": "に",
@@ -3191,7 +3403,8 @@
           },
           {
             "kana": "おわります",
-            "romaji": "owarimasu"
+            "romaji": "owarimasu",
+            "written": "終わります"
           },
           {
             "kana": "。",
@@ -3211,7 +3424,8 @@
           },
           {
             "kana": "なれません",
-            "romaji": "naremasen"
+            "romaji": "naremasen",
+            "written": "慣れません"
           },
           {
             "kana": "が",
@@ -3223,11 +3437,13 @@
           },
           {
             "kana": "まいにち",
-            "romaji": "mainichi"
+            "romaji": "mainichi",
+            "written": "毎日"
           },
           {
             "kana": "がんばって",
-            "romaji": "ganbatte"
+            "romaji": "ganbatte",
+            "written": "頑張って"
           },
           {
             "kana": "います",
@@ -3257,7 +3473,8 @@
         "tokens": [
           {
             "kana": "きょねん",
-            "romaji": "kyonen"
+            "romaji": "kyonen",
+            "written": "去年"
           },
           {
             "kana": "の",
@@ -3265,7 +3482,8 @@
           },
           {
             "kana": "はる",
-            "romaji": "haru"
+            "romaji": "haru",
+            "written": "春"
           },
           {
             "kana": "、",
@@ -3273,7 +3491,8 @@
           },
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "は",
@@ -3281,7 +3500,8 @@
           },
           {
             "kana": "ともだち",
-            "romaji": "tomodachi"
+            "romaji": "tomodachi",
+            "written": "友達"
           },
           {
             "kana": "と",
@@ -3289,7 +3509,8 @@
           },
           {
             "kana": "きょうと",
-            "romaji": "Kyōto"
+            "romaji": "Kyōto",
+            "written": "京都"
           },
           {
             "kana": "へ",
@@ -3297,7 +3518,8 @@
           },
           {
             "kana": "いきました",
-            "romaji": "ikimashita"
+            "romaji": "ikimashita",
+            "written": "行きました"
           },
           {
             "kana": "。",
@@ -3313,7 +3535,8 @@
         "tokens": [
           {
             "kana": "とうきょう",
-            "romaji": "Tōkyō"
+            "romaji": "Tōkyō",
+            "written": "東京"
           },
           {
             "kana": "から",
@@ -3321,7 +3544,8 @@
           },
           {
             "kana": "しんかんせん",
-            "romaji": "shinkansen"
+            "romaji": "shinkansen",
+            "written": "新幹線"
           },
           {
             "kana": "で",
@@ -3329,7 +3553,8 @@
           },
           {
             "kana": "にじかん",
-            "romaji": "nijikan"
+            "romaji": "nijikan",
+            "written": "二時間"
           },
           {
             "kana": "ぐらい",
@@ -3353,7 +3578,8 @@
         "tokens": [
           {
             "kana": "きょうと",
-            "romaji": "Kyōto"
+            "romaji": "Kyōto",
+            "written": "京都"
           },
           {
             "kana": "は",
@@ -3361,11 +3587,13 @@
           },
           {
             "kana": "ふるい",
-            "romaji": "furui"
+            "romaji": "furui",
+            "written": "古い"
           },
           {
             "kana": "おてら",
-            "romaji": "otera"
+            "romaji": "otera",
+            "written": "お寺"
           },
           {
             "kana": "や",
@@ -3373,7 +3601,8 @@
           },
           {
             "kana": "じんじゃ",
-            "romaji": "jinja"
+            "romaji": "jinja",
+            "written": "神社"
           },
           {
             "kana": "が",
@@ -3381,11 +3610,13 @@
           },
           {
             "kana": "おおい",
-            "romaji": "ōi"
+            "romaji": "ōi",
+            "written": "多い"
           },
           {
             "kana": "まち",
-            "romaji": "machi"
+            "romaji": "machi",
+            "written": "町"
           },
           {
             "kana": "です",
@@ -3405,7 +3636,8 @@
         "tokens": [
           {
             "kana": "いちにちめ",
-            "romaji": "ichinichime"
+            "romaji": "ichinichime",
+            "written": "一日目"
           },
           {
             "kana": "は",
@@ -3413,7 +3645,8 @@
           },
           {
             "kana": "きんかくじ",
-            "romaji": "Kinkakuji"
+            "romaji": "Kinkakuji",
+            "written": "金閣寺"
           },
           {
             "kana": "を",
@@ -3421,7 +3654,8 @@
           },
           {
             "kana": "みました",
-            "romaji": "mimashita"
+            "romaji": "mimashita",
+            "written": "見ました"
           },
           {
             "kana": "。",
@@ -3437,7 +3671,8 @@
         "tokens": [
           {
             "kana": "きんいろ",
-            "romaji": "kin'iro"
+            "romaji": "kin'iro",
+            "written": "金色"
           },
           {
             "kana": "の",
@@ -3445,7 +3680,8 @@
           },
           {
             "kana": "おてら",
-            "romaji": "otera"
+            "romaji": "otera",
+            "written": "お寺"
           },
           {
             "kana": "が",
@@ -3453,7 +3689,8 @@
           },
           {
             "kana": "いけ",
-            "romaji": "ike"
+            "romaji": "ike",
+            "written": "池"
           },
           {
             "kana": "に",
@@ -3461,7 +3698,8 @@
           },
           {
             "kana": "うつって",
-            "romaji": "utsutte"
+            "romaji": "utsutte",
+            "written": "映って"
           },
           {
             "kana": "、",
@@ -3493,7 +3731,8 @@
         "tokens": [
           {
             "kana": "ひる",
-            "romaji": "hiru"
+            "romaji": "hiru",
+            "written": "昼"
           },
           {
             "kana": "は",
@@ -3501,7 +3740,8 @@
           },
           {
             "kana": "ゆどうふ",
-            "romaji": "yudōfu"
+            "romaji": "yudōfu",
+            "written": "湯豆腐"
           },
           {
             "kana": "を",
@@ -3509,7 +3749,8 @@
           },
           {
             "kana": "たべました",
-            "romaji": "tabemashita"
+            "romaji": "tabemashita",
+            "written": "食べました"
           },
           {
             "kana": "。",
@@ -3525,7 +3766,8 @@
         "tokens": [
           {
             "kana": "ふつかめ",
-            "romaji": "futsukame"
+            "romaji": "futsukame",
+            "written": "二日目"
           },
           {
             "kana": "は",
@@ -3533,7 +3775,8 @@
           },
           {
             "kana": "きもの",
-            "romaji": "kimono"
+            "romaji": "kimono",
+            "written": "着物"
           },
           {
             "kana": "を",
@@ -3541,7 +3784,8 @@
           },
           {
             "kana": "きて",
-            "romaji": "kite"
+            "romaji": "kite",
+            "written": "着て"
           },
           {
             "kana": "、",
@@ -3549,7 +3793,8 @@
           },
           {
             "kana": "まち",
-            "romaji": "machi"
+            "romaji": "machi",
+            "written": "町"
           },
           {
             "kana": "を",
@@ -3557,7 +3802,8 @@
           },
           {
             "kana": "あるきました",
-            "romaji": "arukimashita"
+            "romaji": "arukimashita",
+            "written": "歩きました"
           },
           {
             "kana": "。",
@@ -3573,7 +3819,8 @@
         "tokens": [
           {
             "kana": "しゃしん",
-            "romaji": "shashin"
+            "romaji": "shashin",
+            "written": "写真"
           },
           {
             "kana": "を",
@@ -3585,7 +3832,8 @@
           },
           {
             "kana": "とりました",
-            "romaji": "torimashita"
+            "romaji": "torimashita",
+            "written": "撮りました"
           },
           {
             "kana": "。",
@@ -3601,7 +3849,8 @@
         "tokens": [
           {
             "kana": "よる",
-            "romaji": "yoru"
+            "romaji": "yoru",
+            "written": "夜"
           },
           {
             "kana": "は",
@@ -3609,7 +3858,8 @@
           },
           {
             "kana": "りょかん",
-            "romaji": "ryokan"
+            "romaji": "ryokan",
+            "written": "旅館"
           },
           {
             "kana": "に",
@@ -3617,7 +3867,8 @@
           },
           {
             "kana": "とまりました",
-            "romaji": "tomarimashita"
+            "romaji": "tomarimashita",
+            "written": "泊まりました"
           },
           {
             "kana": "。",
@@ -3633,7 +3884,8 @@
         "tokens": [
           {
             "kana": "おんせん",
-            "romaji": "onsen"
+            "romaji": "onsen",
+            "written": "温泉"
           },
           {
             "kana": "に",
@@ -3641,7 +3893,8 @@
           },
           {
             "kana": "はいって",
-            "romaji": "haitte"
+            "romaji": "haitte",
+            "written": "入って"
           },
           {
             "kana": "、",
@@ -3653,7 +3906,8 @@
           },
           {
             "kana": "やすみました",
-            "romaji": "yasumimashita"
+            "romaji": "yasumimashita",
+            "written": "休みました"
           },
           {
             "kana": "。",
@@ -3677,7 +3931,8 @@
           },
           {
             "kana": "きょうと",
-            "romaji": "Kyōto"
+            "romaji": "Kyōto",
+            "written": "京都"
           },
           {
             "kana": "へ",
@@ -3685,7 +3940,8 @@
           },
           {
             "kana": "いきたい",
-            "romaji": "ikitai"
+            "romaji": "ikitai",
+            "written": "行きたい"
           },
           {
             "kana": "です",
@@ -4091,7 +4347,8 @@
         "tokens": [
           {
             "kana": "あした",
-            "romaji": "ashita"
+            "romaji": "ashita",
+            "written": "明日"
           },
           {
             "kana": "は",
@@ -4099,7 +4356,8 @@
           },
           {
             "kana": "だいじ",
-            "romaji": "daiji"
+            "romaji": "daiji",
+            "written": "大事"
           },
           {
             "kana": "な",
@@ -4131,7 +4389,8 @@
         "tokens": [
           {
             "kana": "あたらしい",
-            "romaji": "atarashii"
+            "romaji": "atarashii",
+            "written": "新しい"
           },
           {
             "kana": "プロジェクト",
@@ -4151,7 +4410,8 @@
           },
           {
             "kana": "ぶちょう",
-            "romaji": "buchō"
+            "romaji": "buchō",
+            "written": "部長"
           },
           {
             "kana": "と",
@@ -4159,7 +4419,8 @@
           },
           {
             "kana": "おきゃくさん",
-            "romaji": "okyakusan"
+            "romaji": "okyakusan",
+            "written": "お客さん"
           },
           {
             "kana": "の",
@@ -4167,7 +4428,8 @@
           },
           {
             "kana": "まえ",
-            "romaji": "mae"
+            "romaji": "mae",
+            "written": "前"
           },
           {
             "kana": "で",
@@ -4175,7 +4437,8 @@
           },
           {
             "kana": "はなします",
-            "romaji": "hanashimasu"
+            "romaji": "hanashimasu",
+            "written": "話します"
           },
           {
             "kana": "。",
@@ -4191,7 +4454,8 @@
         "tokens": [
           {
             "kana": "きょう",
-            "romaji": "kyō"
+            "romaji": "kyō",
+            "written": "今日"
           },
           {
             "kana": "は",
@@ -4199,7 +4463,8 @@
           },
           {
             "kana": "あさ",
-            "romaji": "asa"
+            "romaji": "asa",
+            "written": "朝"
           },
           {
             "kana": "から",
@@ -4219,7 +4484,8 @@
           },
           {
             "kana": "しりょう",
-            "romaji": "shiryō"
+            "romaji": "shiryō",
+            "written": "資料"
           },
           {
             "kana": "を",
@@ -4227,7 +4493,8 @@
           },
           {
             "kana": "つくって",
-            "romaji": "tsukutte"
+            "romaji": "tsukutte",
+            "written": "作って"
           },
           {
             "kana": "います",
@@ -4255,7 +4522,8 @@
           },
           {
             "kana": "いれたり",
-            "romaji": "iretari"
+            "romaji": "iretari",
+            "written": "入れたり"
           },
           {
             "kana": "、",
@@ -4271,7 +4539,8 @@
           },
           {
             "kana": "なおしたり",
-            "romaji": "naoshitari"
+            "romaji": "naoshitari",
+            "written": "直したり"
           },
           {
             "kana": "しました",
@@ -4291,7 +4560,8 @@
         "tokens": [
           {
             "kana": "ごご",
-            "romaji": "gogo"
+            "romaji": "gogo",
+            "written": "午後"
           },
           {
             "kana": "、",
@@ -4315,7 +4585,8 @@
           },
           {
             "kana": "みて",
-            "romaji": "mite"
+            "romaji": "mite",
+            "written": "見て"
           },
           {
             "kana": "もらいました",
@@ -4335,7 +4606,8 @@
         "tokens": [
           {
             "kana": "せんぱい",
-            "romaji": "senpai"
+            "romaji": "senpai",
+            "written": "先輩"
           },
           {
             "kana": "から",
@@ -4379,7 +4651,8 @@
           },
           {
             "kana": "かいぎしつ",
-            "romaji": "kaigishitsu"
+            "romaji": "kaigishitsu",
+            "written": "会議室"
           },
           {
             "kana": "で",
@@ -4387,11 +4660,13 @@
           },
           {
             "kana": "いちど",
-            "romaji": "ichido"
+            "romaji": "ichido",
+            "written": "一度"
           },
           {
             "kana": "れんしゅう",
-            "romaji": "renshū"
+            "romaji": "renshū",
+            "written": "練習"
           },
           {
             "kana": "しました",
@@ -4419,7 +4694,8 @@
           },
           {
             "kana": "つかいかた",
-            "romaji": "tsukaikata"
+            "romaji": "tsukaikata",
+            "written": "使い方"
           },
           {
             "kana": "も",
@@ -4427,7 +4703,8 @@
           },
           {
             "kana": "かくにん",
-            "romaji": "kakunin"
+            "romaji": "kakunin",
+            "written": "確認"
           },
           {
             "kana": "しました",
@@ -4447,11 +4724,13 @@
         "tokens": [
           {
             "kana": "すこし",
-            "romaji": "sukoshi"
+            "romaji": "sukoshi",
+            "written": "少し"
           },
           {
             "kana": "きんちょう",
-            "romaji": "kinchō"
+            "romaji": "kinchō",
+            "written": "緊張"
           },
           {
             "kana": "して",
@@ -4483,7 +4762,8 @@
           },
           {
             "kana": "じゅんび",
-            "romaji": "junbi"
+            "romaji": "junbi",
+            "written": "準備"
           },
           {
             "kana": "は",
@@ -4491,7 +4771,8 @@
           },
           {
             "kana": "じゅうぶん",
-            "romaji": "jūbun"
+            "romaji": "jūbun",
+            "written": "十分"
           },
           {
             "kana": "です",
@@ -4511,7 +4792,8 @@
         "tokens": [
           {
             "kana": "こんや",
-            "romaji": "kon'ya"
+            "romaji": "kon'ya",
+            "written": "今夜"
           },
           {
             "kana": "は",
@@ -4519,11 +4801,13 @@
           },
           {
             "kana": "はやく",
-            "romaji": "hayaku"
+            "romaji": "hayaku",
+            "written": "早く"
           },
           {
             "kana": "ねて",
-            "romaji": "nete"
+            "romaji": "nete",
+            "written": "寝て"
           },
           {
             "kana": "、",
@@ -4531,7 +4815,8 @@
           },
           {
             "kana": "あした",
-            "romaji": "ashita"
+            "romaji": "ashita",
+            "written": "明日"
           },
           {
             "kana": "は",
@@ -4539,7 +4824,8 @@
           },
           {
             "kana": "がんばります",
-            "romaji": "ganbarimasu"
+            "romaji": "ganbarimasu",
+            "written": "頑張ります"
           },
           {
             "kana": "！",
@@ -4565,7 +4851,8 @@
         "tokens": [
           {
             "kana": "さいきん",
-            "romaji": "saikin"
+            "romaji": "saikin",
+            "written": "最近"
           },
           {
             "kana": "、",
@@ -4573,7 +4860,8 @@
           },
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "の",
@@ -4581,7 +4869,8 @@
           },
           {
             "kana": "かいしゃ",
-            "romaji": "kaisha"
+            "romaji": "kaisha",
+            "written": "会社"
           },
           {
             "kana": "で",
@@ -4601,7 +4890,8 @@
           },
           {
             "kana": "ふえました",
-            "romaji": "fuemashita"
+            "romaji": "fuemashita",
+            "written": "増えました"
           },
           {
             "kana": "。",
@@ -4617,7 +4907,8 @@
         "tokens": [
           {
             "kana": "わたし",
-            "romaji": "watashi"
+            "romaji": "watashi",
+            "written": "私"
           },
           {
             "kana": "は",
@@ -4625,7 +4916,8 @@
           },
           {
             "kana": "しゅう",
-            "romaji": "shū"
+            "romaji": "shū",
+            "written": "週"
           },
           {
             "kana": "に",
@@ -4633,7 +4925,8 @@
           },
           {
             "kana": "にかい",
-            "romaji": "nikai"
+            "romaji": "nikai",
+            "written": "二回"
           },
           {
             "kana": "、",
@@ -4649,7 +4942,8 @@
           },
           {
             "kana": "しごと",
-            "romaji": "shigoto"
+            "romaji": "shigoto",
+            "written": "仕事"
           },
           {
             "kana": "を",
@@ -4673,7 +4967,8 @@
         "tokens": [
           {
             "kana": "あさ",
-            "romaji": "asa"
+            "romaji": "asa",
+            "written": "朝"
           },
           {
             "kana": "は",
@@ -4681,7 +4976,8 @@
           },
           {
             "kana": "くじ",
-            "romaji": "kuji"
+            "romaji": "kuji",
+            "written": "九時"
           },
           {
             "kana": "に",
@@ -4733,7 +5029,8 @@
         "tokens": [
           {
             "kana": "じゅうじ",
-            "romaji": "jūji"
+            "romaji": "jūji",
+            "written": "十時"
           },
           {
             "kana": "に",
@@ -4801,7 +5098,8 @@
           },
           {
             "kana": "はなします",
-            "romaji": "hanashimasu"
+            "romaji": "hanashimasu",
+            "written": "話します"
           },
           {
             "kana": "。",
@@ -4829,7 +5127,8 @@
           },
           {
             "kana": "でんしゃ",
-            "romaji": "densha"
+            "romaji": "densha",
+            "written": "電車"
           },
           {
             "kana": "に",
@@ -4837,7 +5136,8 @@
           },
           {
             "kana": "のらなくて",
-            "romaji": "noranakute"
+            "romaji": "noranakute",
+            "written": "乗らなくて"
           },
           {
             "kana": "も",
@@ -4861,7 +5161,8 @@
           },
           {
             "kana": "らく",
-            "romaji": "raku"
+            "romaji": "raku",
+            "written": "楽"
           },
           {
             "kana": "です",
@@ -4881,7 +5182,8 @@
         "tokens": [
           {
             "kana": "ひるごはん",
-            "romaji": "hirugohan"
+            "romaji": "hirugohan",
+            "written": "昼ご飯"
           },
           {
             "kana": "も",
@@ -4889,7 +5191,8 @@
           },
           {
             "kana": "じぶん",
-            "romaji": "jibun"
+            "romaji": "jibun",
+            "written": "自分"
           },
           {
             "kana": "で",
@@ -4897,7 +5200,8 @@
           },
           {
             "kana": "つくれます",
-            "romaji": "tsukuremasu"
+            "romaji": "tsukuremasu",
+            "written": "作れます"
           },
           {
             "kana": "。",
@@ -4921,11 +5225,13 @@
           },
           {
             "kana": "ときどき",
-            "romaji": "tokidoki"
+            "romaji": "tokidoki",
+            "written": "時々"
           },
           {
             "kana": "さびしい",
-            "romaji": "sabishii"
+            "romaji": "sabishii",
+            "written": "寂しい"
           },
           {
             "kana": "です",
@@ -4945,7 +5251,8 @@
         "tokens": [
           {
             "kana": "どうりょう",
-            "romaji": "dōryō"
+            "romaji": "dōryō",
+            "written": "同僚"
           },
           {
             "kana": "と",
@@ -4961,15 +5268,18 @@
           },
           {
             "kana": "のみながら",
-            "romaji": "nominagara"
+            "romaji": "nominagara",
+            "written": "飲みながら"
           },
           {
             "kana": "はなす",
-            "romaji": "hanasu"
+            "romaji": "hanasu",
+            "written": "話す"
           },
           {
             "kana": "じかん",
-            "romaji": "jikan"
+            "romaji": "jikan",
+            "written": "時間"
           },
           {
             "kana": "が",
@@ -5001,7 +5311,8 @@
           },
           {
             "kana": "しごと",
-            "romaji": "shigoto"
+            "romaji": "shigoto",
+            "written": "仕事"
           },
           {
             "kana": "と",
@@ -5009,7 +5320,8 @@
           },
           {
             "kana": "やすみ",
-            "romaji": "yasumi"
+            "romaji": "yasumi",
+            "written": "休み"
           },
           {
             "kana": "の",
@@ -5017,7 +5329,8 @@
           },
           {
             "kana": "じかん",
-            "romaji": "jikan"
+            "romaji": "jikan",
+            "written": "時間"
           },
           {
             "kana": "を",
@@ -5025,7 +5338,8 @@
           },
           {
             "kana": "わける",
-            "romaji": "wakeru"
+            "romaji": "wakeru",
+            "written": "分ける"
           },
           {
             "kana": "の",
@@ -5037,7 +5351,8 @@
           },
           {
             "kana": "むずかしい",
-            "romaji": "muzukashii"
+            "romaji": "muzukashii",
+            "written": "難しい"
           },
           {
             "kana": "です",
@@ -5065,7 +5380,8 @@
           },
           {
             "kana": "ろくじ",
-            "romaji": "rokuji"
+            "romaji": "rokuji",
+            "written": "六時"
           },
           {
             "kana": "に",
@@ -5085,7 +5401,8 @@
           },
           {
             "kana": "とじます",
-            "romaji": "tojimasu"
+            "romaji": "tojimasu",
+            "written": "閉じます"
           },
           {
             "kana": "。",
@@ -5095,6 +5412,5021 @@
         "meaning": {
           "en": "So when it gets to six, I close my laptop.",
           "vi": "Vì vậy, cứ đến sáu giờ là tôi gập máy tính lại."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-1-usagi-to-kame",
+    "level": "hiragana-1",
+    "title": {
+      "en": "The hare and the tortoise",
+      "vi": "Thỏ và rùa"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "むかし",
+            "romaji": "mukashi",
+            "written": "昔"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "うさぎ",
+            "romaji": "usagi"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "かめ",
+            "romaji": "kame"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "いました",
+            "romaji": "imashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Long ago there were a hare and a tortoise.",
+          "vi": "Ngày xưa có một con thỏ và một con rùa."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "うさぎ",
+            "romaji": "usagi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "あし",
+            "romaji": "ashi",
+            "written": "足"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "とても",
+            "romaji": "totemo"
+          },
+          {
+            "kana": "はやい",
+            "romaji": "hayai",
+            "written": "速い"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The hare was a very fast runner.",
+          "vi": "Thỏ chạy rất nhanh."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "かめ",
+            "romaji": "kame"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "あるく",
+            "romaji": "aruku",
+            "written": "歩く"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "おそい",
+            "romaji": "osoi",
+            "written": "遅い"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The tortoise walked slowly.",
+          "vi": "Rùa thì đi rất chậm."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ある",
+            "romaji": "aru"
+          },
+          {
+            "kana": "ひ",
+            "romaji": "hi",
+            "written": "日"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ふたり",
+            "romaji": "futari",
+            "written": "二人"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "やま",
+            "romaji": "yama",
+            "written": "山"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "うえ",
+            "romaji": "ue",
+            "written": "上"
+          },
+          {
+            "kana": "まで",
+            "romaji": "made"
+          },
+          {
+            "kana": "はしる",
+            "romaji": "hashiru",
+            "written": "走る"
+          },
+          {
+            "kana": "こと",
+            "romaji": "koto"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "One day the two decided to race to the top of the mountain.",
+          "vi": "Một hôm, hai bạn quyết định chạy thi lên đỉnh núi."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "うさぎ",
+            "romaji": "usagi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "どんどん",
+            "romaji": "dondon"
+          },
+          {
+            "kana": "はしりました",
+            "romaji": "hashirimashita",
+            "written": "走りました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The hare ran on and on.",
+          "vi": "Thỏ chạy vùn vụt."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "かめ",
+            "romaji": "kame"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "まだ",
+            "romaji": "mada"
+          },
+          {
+            "kana": "ずいぶん",
+            "romaji": "zuibun"
+          },
+          {
+            "kana": "うしろ",
+            "romaji": "ushiro",
+            "written": "後ろ"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The tortoise was still far behind.",
+          "vi": "Rùa vẫn còn ở tít phía sau."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "うさぎ",
+            "romaji": "usagi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki",
+            "written": "木"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "した",
+            "romaji": "shita",
+            "written": "下"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "すこし",
+            "romaji": "sukoshi",
+            "written": "少し"
+          },
+          {
+            "kana": "やすむ",
+            "romaji": "yasumu",
+            "written": "休む"
+          },
+          {
+            "kana": "こと",
+            "romaji": "koto"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The hare decided to rest a little under a tree.",
+          "vi": "Thỏ quyết định nghỉ một chút dưới gốc cây."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "そして",
+            "romaji": "soshite"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ねて",
+            "romaji": "nete",
+            "written": "寝て"
+          },
+          {
+            "kana": "しまいました",
+            "romaji": "shimaimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "And then it fell asleep.",
+          "vi": "Rồi nó ngủ quên mất."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "かめ",
+            "romaji": "kame"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "やすまないで",
+            "romaji": "yasumanaide",
+            "written": "休まないで"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "すこしずつ",
+            "romaji": "sukoshizutsu",
+            "written": "少しずつ"
+          },
+          {
+            "kana": "あるきました",
+            "romaji": "arukimashita",
+            "written": "歩きました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The tortoise didn't stop, and walked on little by little.",
+          "vi": "Rùa không nghỉ, cứ từng bước từng bước đi tiếp."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "そして",
+            "romaji": "soshite"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ねて",
+            "romaji": "nete",
+            "written": "寝て"
+          },
+          {
+            "kana": "いる",
+            "romaji": "iru"
+          },
+          {
+            "kana": "うさぎ",
+            "romaji": "usagi"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "そば",
+            "romaji": "soba"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "とおりました",
+            "romaji": "tōrimashita",
+            "written": "通りました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "And it went past the sleeping hare.",
+          "vi": "Rồi rùa đi ngang qua chỗ thỏ đang ngủ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "うさぎ",
+            "romaji": "usagi"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "おきた",
+            "romaji": "okita",
+            "written": "起きた"
+          },
+          {
+            "kana": "とき",
+            "romaji": "toki",
+            "written": "時"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "かめ",
+            "romaji": "kame"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "もう",
+            "romaji": "mō"
+          },
+          {
+            "kana": "やま",
+            "romaji": "yama",
+            "written": "山"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "うえ",
+            "romaji": "ue",
+            "written": "上"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "いました",
+            "romaji": "imashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "When the hare woke up, the tortoise was already at the top of the mountain.",
+          "vi": "Khi thỏ thức dậy thì rùa đã ở trên đỉnh núi rồi."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おそくても",
+            "romaji": "osokutemo",
+            "written": "遅くても"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "やすまない",
+            "romaji": "yasumanai",
+            "written": "休まない"
+          },
+          {
+            "kana": "ひと",
+            "romaji": "hito",
+            "written": "人"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "かちます",
+            "romaji": "kachimasu",
+            "written": "勝ちます"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Even if you are slow, the one who keeps going wins.",
+          "vi": "Dù chậm, ai không ngừng nghỉ sẽ chiến thắng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-1-kitakaze-to-ohisama",
+    "level": "hiragana-1",
+    "title": {
+      "en": "The North Wind and the Sun",
+      "vi": "Gió Bấc và Mặt Trời"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "むかし",
+            "romaji": "mukashi",
+            "written": "昔"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "きたかぜ",
+            "romaji": "kitakaze",
+            "written": "北風"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "おひさま",
+            "romaji": "ohisama",
+            "written": "お日さま"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "はなして",
+            "romaji": "hanashite",
+            "written": "話して"
+          },
+          {
+            "kana": "いました",
+            "romaji": "imashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Long ago, the North Wind and the Sun were talking.",
+          "vi": "Ngày xưa, Gió Bấc và Mặt Trời đang nói chuyện với nhau."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "どちら",
+            "romaji": "dochira"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "つよい",
+            "romaji": "tsuyoi",
+            "written": "強い"
+          },
+          {
+            "kana": "か",
+            "romaji": "ka"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "くらべる",
+            "romaji": "kuraberu",
+            "written": "比べる"
+          },
+          {
+            "kana": "こと",
+            "romaji": "koto"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "なりました",
+            "romaji": "narimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "They decided to find out which of them was stronger.",
+          "vi": "Hai bên quyết định so xem ai mạnh hơn."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "みち",
+            "romaji": "michi",
+            "written": "道"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "ひとり",
+            "romaji": "hitori",
+            "written": "一人"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "たびびと",
+            "romaji": "tabibito",
+            "written": "旅人"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あるいて",
+            "romaji": "aruite",
+            "written": "歩いて"
+          },
+          {
+            "kana": "いました",
+            "romaji": "imashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "A traveller was walking along the road.",
+          "vi": "Có một người lữ khách đang đi trên đường."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "たびびと",
+            "romaji": "tabibito",
+            "written": "旅人"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "うわぎ",
+            "romaji": "uwagi",
+            "written": "上着"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "ぬがせた",
+            "romaji": "nugaseta",
+            "written": "脱がせた"
+          },
+          {
+            "kana": "ほう",
+            "romaji": "hō",
+            "written": "方"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "かち",
+            "romaji": "kachi",
+            "written": "勝ち"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Whoever made the traveller take off their coat would win.",
+          "vi": "Ai làm người lữ khách cởi áo khoác ra thì thắng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "はじめ",
+            "romaji": "hajime",
+            "written": "初め"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "きたかぜ",
+            "romaji": "kitakaze",
+            "written": "北風"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "つよく",
+            "romaji": "tsuyoku",
+            "written": "強く"
+          },
+          {
+            "kana": "ふきました",
+            "romaji": "fukimashita",
+            "written": "吹きました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "First, the North Wind blew hard.",
+          "vi": "Đầu tiên, Gió Bấc thổi thật mạnh."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "でも",
+            "romaji": "demo"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "たびびと",
+            "romaji": "tabibito",
+            "written": "旅人"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "さむくて",
+            "romaji": "samukute",
+            "written": "寒くて"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "うわぎ",
+            "romaji": "uwagi",
+            "written": "上着"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "つよく",
+            "romaji": "tsuyoku",
+            "written": "強く"
+          },
+          {
+            "kana": "おさえました",
+            "romaji": "osaemashita",
+            "written": "押さえました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "But the traveller felt cold and held the coat tightly.",
+          "vi": "Nhưng người lữ khách thấy lạnh nên giữ chặt áo khoác."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "きたかぜ",
+            "romaji": "kitakaze",
+            "written": "北風"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "ふけば",
+            "romaji": "fukeba",
+            "written": "吹けば"
+          },
+          {
+            "kana": "ふく",
+            "romaji": "fuku",
+            "written": "吹く"
+          },
+          {
+            "kana": "ほど",
+            "romaji": "hodo"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "うわぎ",
+            "romaji": "uwagi",
+            "written": "上着"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ぬげません",
+            "romaji": "nugemasen",
+            "written": "脱げません"
+          },
+          {
+            "kana": "でした",
+            "romaji": "deshita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The harder the North Wind blew, the less the coat came off.",
+          "vi": "Gió Bấc càng thổi, áo khoác càng không cởi ra được."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "つぎ",
+            "romaji": "tsugi",
+            "written": "次"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "おひさま",
+            "romaji": "ohisama",
+            "written": "お日さま"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あたたかく",
+            "romaji": "atatakaku",
+            "written": "暖かく"
+          },
+          {
+            "kana": "てりました",
+            "romaji": "terimashita",
+            "written": "照りました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Next, the Sun shone warmly.",
+          "vi": "Tiếp theo, Mặt Trời chiếu nắng ấm áp."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "たびびと",
+            "romaji": "tabibito",
+            "written": "旅人"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "だんだん",
+            "romaji": "dandan"
+          },
+          {
+            "kana": "あつく",
+            "romaji": "atsuku",
+            "written": "暑く"
+          },
+          {
+            "kana": "なりました",
+            "romaji": "narimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The traveller gradually got hot.",
+          "vi": "Người lữ khách dần thấy nóng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "そして",
+            "romaji": "soshite"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "じぶん",
+            "romaji": "jibun",
+            "written": "自分"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "うわぎ",
+            "romaji": "uwagi",
+            "written": "上着"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "ぬぎました",
+            "romaji": "nugimashita",
+            "written": "脱ぎました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "And took off the coat without being made to.",
+          "vi": "Rồi tự mình cởi áo khoác ra."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おひさま",
+            "romaji": "ohisama",
+            "written": "お日さま"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "かち",
+            "romaji": "kachi",
+            "written": "勝ち"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The Sun won.",
+          "vi": "Mặt Trời đã thắng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ちから",
+            "romaji": "chikara",
+            "written": "力"
+          },
+          {
+            "kana": "より",
+            "romaji": "yori"
+          },
+          {
+            "kana": "やさしさ",
+            "romaji": "yasashisa",
+            "written": "優しさ"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "ほう",
+            "romaji": "hō",
+            "written": "方"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "つよい",
+            "romaji": "tsuyoi",
+            "written": "強い"
+          },
+          {
+            "kana": "こと",
+            "romaji": "koto"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Sometimes kindness is stronger than force.",
+          "vi": "Đôi khi sự dịu dàng mạnh hơn sức mạnh."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-2-momotaro",
+    "level": "hiragana-2",
+    "title": {
+      "en": "Momotarō, the peach boy",
+      "vi": "Momotarō, cậu bé quả đào"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "むかし",
+            "romaji": "mukashi",
+            "written": "昔"
+          },
+          {
+            "kana": "むかし",
+            "romaji": "mukashi",
+            "written": "昔"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ある",
+            "romaji": "aru"
+          },
+          {
+            "kana": "ところ",
+            "romaji": "tokoro"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "おじいさん",
+            "romaji": "ojīsan"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "おばあさん",
+            "romaji": "obāsan"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "いました",
+            "romaji": "imashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Once upon a time, somewhere, there lived an old man and an old woman.",
+          "vi": "Ngày xửa ngày xưa, ở một nơi nọ có ông lão và bà lão."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おじいさん",
+            "romaji": "ojīsan"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "やま",
+            "romaji": "yama",
+            "written": "山"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "しばかり",
+            "romaji": "shibakari"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "おばあさん",
+            "romaji": "obāsan"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "かわ",
+            "romaji": "kawa",
+            "written": "川"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "せんたく",
+            "romaji": "sentaku",
+            "written": "洗濯"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "いきました",
+            "romaji": "ikimashita",
+            "written": "行きました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The old man went to the mountains to gather firewood, and the old woman went to the river to do the washing.",
+          "vi": "Ông lão lên núi kiếm củi, bà lão ra sông giặt đồ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "かわ",
+            "romaji": "kawa",
+            "written": "川"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "おおきな",
+            "romaji": "ōkina",
+            "written": "大きな"
+          },
+          {
+            "kana": "もも",
+            "romaji": "momo",
+            "written": "桃"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "ながれて",
+            "romaji": "nagarete",
+            "written": "流れて"
+          },
+          {
+            "kana": "きました",
+            "romaji": "kimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "A big peach came floating down the river.",
+          "vi": "Một quả đào to trôi theo dòng sông đến."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おばあさん",
+            "romaji": "obāsan"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "もも",
+            "romaji": "momo",
+            "written": "桃"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "いえ",
+            "romaji": "ie",
+            "written": "家"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "もって",
+            "romaji": "motte",
+            "written": "持って"
+          },
+          {
+            "kana": "かえりました",
+            "romaji": "kaerimashita",
+            "written": "帰りました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The old woman took the peach home.",
+          "vi": "Bà lão mang quả đào về nhà."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "もも",
+            "romaji": "momo",
+            "written": "桃"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "きる",
+            "romaji": "kiru",
+            "written": "切る"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "なか",
+            "romaji": "naka",
+            "written": "中"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "げんき",
+            "romaji": "genki",
+            "written": "元気"
+          },
+          {
+            "kana": "な",
+            "romaji": "na"
+          },
+          {
+            "kana": "おとこ",
+            "romaji": "otoko",
+            "written": "男"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "こ",
+            "romaji": "ko",
+            "written": "子"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "でて",
+            "romaji": "dete",
+            "written": "出て"
+          },
+          {
+            "kana": "きました",
+            "romaji": "kimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "When they cut the peach open, a lively little boy came out.",
+          "vi": "Khi bổ quả đào ra, một cậu bé khỏe mạnh bước ra từ bên trong."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ふたり",
+            "romaji": "futari",
+            "written": "二人"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "その",
+            "romaji": "sono"
+          },
+          {
+            "kana": "こ",
+            "romaji": "ko",
+            "written": "子"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "ももたろう",
+            "romaji": "Momotarō",
+            "written": "桃太郎"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "なづけました",
+            "romaji": "nazukemashita",
+            "written": "名付けました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "They named the boy Momotarō.",
+          "vi": "Hai ông bà đặt tên cậu bé là Momotarō."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ももたろう",
+            "romaji": "Momotarō",
+            "written": "桃太郎"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "おおきく",
+            "romaji": "ōkiku",
+            "written": "大きく"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "つよく",
+            "romaji": "tsuyoku",
+            "written": "強く"
+          },
+          {
+            "kana": "なりました",
+            "romaji": "narimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Momotarō grew up big and strong.",
+          "vi": "Momotarō lớn lên to khỏe."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ある",
+            "romaji": "aru"
+          },
+          {
+            "kana": "ひ",
+            "romaji": "hi",
+            "written": "日"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ももたろう",
+            "romaji": "Momotarō",
+            "written": "桃太郎"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "おにたいじ",
+            "romaji": "onitaiji",
+            "written": "鬼退治"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "いく",
+            "romaji": "iku",
+            "written": "行く"
+          },
+          {
+            "kana": "こと",
+            "romaji": "koto"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "One day Momotarō decided to go and fight the ogres.",
+          "vi": "Một hôm, Momotarō quyết định lên đường đánh quỷ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おばあさん",
+            "romaji": "obāsan"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "きびだんご",
+            "romaji": "kibidango"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "つくって",
+            "romaji": "tsukutte",
+            "written": "作って"
+          },
+          {
+            "kana": "くれました",
+            "romaji": "kuremashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The old woman made millet dumplings for Momotarō.",
+          "vi": "Bà lão làm bánh kibidango cho cậu."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "みち",
+            "romaji": "michi",
+            "written": "道"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "いぬ",
+            "romaji": "inu",
+            "written": "犬"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "さる",
+            "romaji": "saru",
+            "written": "猿"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "きじ",
+            "romaji": "kiji"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "あいました",
+            "romaji": "aimashita",
+            "written": "会いました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "On the way, Momotarō met a dog, a monkey and a pheasant.",
+          "vi": "Trên đường đi, cậu gặp một con chó, một con khỉ và một con chim trĩ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "きびだんご",
+            "romaji": "kibidango"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "あげる",
+            "romaji": "ageru"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "みんな",
+            "romaji": "minna"
+          },
+          {
+            "kana": "なかま",
+            "romaji": "nakama",
+            "written": "仲間"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "なりました",
+            "romaji": "narimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "When he gave them dumplings, they all joined him.",
+          "vi": "Cậu chia bánh cho chúng, và tất cả trở thành bạn đồng hành."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ももたろう",
+            "romaji": "Momotarō",
+            "written": "桃太郎"
+          },
+          {
+            "kana": "たち",
+            "romaji": "tachi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ふね",
+            "romaji": "fune",
+            "written": "船"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "おにがしま",
+            "romaji": "Onigashima",
+            "written": "鬼が島"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "いきました",
+            "romaji": "ikimashita",
+            "written": "行きました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Momotarō and his companions went by boat to Ogre Island.",
+          "vi": "Momotarō cùng các bạn đi thuyền đến đảo Quỷ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "みんな",
+            "romaji": "minna"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "ちから",
+            "romaji": "chikara",
+            "written": "力"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "あわせて",
+            "romaji": "awasete",
+            "written": "合わせて"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "おに",
+            "romaji": "oni",
+            "written": "鬼"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "やっつけました",
+            "romaji": "yattsukemashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Working together, they beat the ogres.",
+          "vi": "Cả nhóm hợp sức đánh bại lũ quỷ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "そして",
+            "romaji": "soshite"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "たからもの",
+            "romaji": "takaramono",
+            "written": "宝物"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "もって",
+            "romaji": "motte",
+            "written": "持って"
+          },
+          {
+            "kana": "むら",
+            "romaji": "mura",
+            "written": "村"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "かえりました",
+            "romaji": "kaerimashita",
+            "written": "帰りました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Then they carried the treasure back to the village.",
+          "vi": "Rồi họ mang kho báu trở về làng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-2-kasajizo",
+    "level": "hiragana-2",
+    "title": {
+      "en": "The six Jizō and the straw hats",
+      "vi": "Sáu tượng Jizō và những chiếc nón"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "むかし",
+            "romaji": "mukashi",
+            "written": "昔"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "やま",
+            "romaji": "yama",
+            "written": "山"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "ちかく",
+            "romaji": "chikaku",
+            "written": "近く"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "まずしい",
+            "romaji": "mazushii",
+            "written": "貧しい"
+          },
+          {
+            "kana": "おじいさん",
+            "romaji": "ojīsan"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "おばあさん",
+            "romaji": "obāsan"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "すんで",
+            "romaji": "sunde",
+            "written": "住んで"
+          },
+          {
+            "kana": "いました",
+            "romaji": "imashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Long ago, a poor old man and old woman lived near the mountains.",
+          "vi": "Ngày xưa, gần núi có hai ông bà nghèo sinh sống."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "もうすぐ",
+            "romaji": "mōsugu"
+          },
+          {
+            "kana": "おしょうがつ",
+            "romaji": "oshōgatsu",
+            "written": "お正月"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "いえ",
+            "romaji": "ie",
+            "written": "家"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "おもち",
+            "romaji": "omochi",
+            "written": "お餅"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "かう",
+            "romaji": "kau",
+            "written": "買う"
+          },
+          {
+            "kana": "おかね",
+            "romaji": "okane",
+            "written": "お金"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "ありません",
+            "romaji": "arimasen"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "New Year was coming, but they had no money even to buy rice cakes.",
+          "vi": "Sắp đến Tết mà trong nhà không có cả tiền mua bánh mochi."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おじいさん",
+            "romaji": "ojīsan"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "かさ",
+            "romaji": "kasa"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "ごまい",
+            "romaji": "gomai",
+            "written": "五枚"
+          },
+          {
+            "kana": "つくって",
+            "romaji": "tsukutte",
+            "written": "作って"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "まち",
+            "romaji": "machi",
+            "written": "町"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "うり",
+            "romaji": "uri",
+            "written": "売り"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "いきました",
+            "romaji": "ikimashita",
+            "written": "行きました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The old man made five straw hats and went to town to sell them.",
+          "vi": "Ông lão đan năm chiếc nón rồi mang ra phố bán."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "でも",
+            "romaji": "demo"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "かさ",
+            "romaji": "kasa"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ひとつ",
+            "romaji": "hitotsu",
+            "written": "一つ"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "うれません",
+            "romaji": "uremasen",
+            "written": "売れません"
+          },
+          {
+            "kana": "でした",
+            "romaji": "deshita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "But he couldn't sell a single hat.",
+          "vi": "Nhưng không bán được chiếc nào."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "かえり",
+            "romaji": "kaeri",
+            "written": "帰り"
+          },
+          {
+            "kana": "みち",
+            "romaji": "michi",
+            "written": "道"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ゆき",
+            "romaji": "yuki",
+            "written": "雪"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "たくさん",
+            "romaji": "takusan"
+          },
+          {
+            "kana": "ふって",
+            "romaji": "futte",
+            "written": "降って"
+          },
+          {
+            "kana": "きました",
+            "romaji": "kimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "On the way home, it began to snow heavily.",
+          "vi": "Trên đường về, tuyết bắt đầu rơi dày."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "みち",
+            "romaji": "michi",
+            "written": "道"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "そば",
+            "romaji": "soba"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "おじぞうさま",
+            "romaji": "ojizōsama",
+            "written": "お地蔵さま"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "ろくにん",
+            "romaji": "rokunin",
+            "written": "六人"
+          },
+          {
+            "kana": "たって",
+            "romaji": "tatte",
+            "written": "立って"
+          },
+          {
+            "kana": "いました",
+            "romaji": "imashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Six Jizō statues stood by the road.",
+          "vi": "Bên đường có sáu bức tượng Jizō đứng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おじぞうさま",
+            "romaji": "ojizōsama",
+            "written": "お地蔵さま"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "あたま",
+            "romaji": "atama",
+            "written": "頭"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ゆき",
+            "romaji": "yuki",
+            "written": "雪"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "つもって",
+            "romaji": "tsumotte",
+            "written": "積もって"
+          },
+          {
+            "kana": "いました",
+            "romaji": "imashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Snow had piled up on their heads.",
+          "vi": "Tuyết phủ đầy trên đầu các bức tượng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おじいさん",
+            "romaji": "ojīsan"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "かわいそう",
+            "romaji": "kawaisō"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "おもって",
+            "romaji": "omotte",
+            "written": "思って"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "かさ",
+            "romaji": "kasa"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "かぶせて",
+            "romaji": "kabusete"
+          },
+          {
+            "kana": "あげました",
+            "romaji": "agemashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Feeling sorry for them, the old man put the hats on them.",
+          "vi": "Ông lão thấy thương nên đội nón cho các tượng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "でも",
+            "romaji": "demo"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "かさ",
+            "romaji": "kasa"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ごまい",
+            "romaji": "gomai",
+            "written": "五枚"
+          },
+          {
+            "kana": "しか",
+            "romaji": "shika"
+          },
+          {
+            "kana": "ありません",
+            "romaji": "arimasen"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "But there were only five hats.",
+          "vi": "Nhưng chỉ có năm chiếc nón."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "さいご",
+            "romaji": "saigo",
+            "written": "最後"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "ひとり",
+            "romaji": "hitori",
+            "written": "一人"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "じぶん",
+            "romaji": "jibun",
+            "written": "自分"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "てぬぐい",
+            "romaji": "tenugui",
+            "written": "手ぬぐい"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "かぶせました",
+            "romaji": "kabusemashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "On the last one, he put his own cloth towel.",
+          "vi": "Tượng cuối cùng, ông đội cho chiếc khăn của chính mình."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "その",
+            "romaji": "sono"
+          },
+          {
+            "kana": "よる",
+            "romaji": "yoru",
+            "written": "夜"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "いえ",
+            "romaji": "ie",
+            "written": "家"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "そと",
+            "romaji": "soto",
+            "written": "外"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "おおきな",
+            "romaji": "ōkina",
+            "written": "大きな"
+          },
+          {
+            "kana": "おと",
+            "romaji": "oto",
+            "written": "音"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "That night there was a loud noise outside the house.",
+          "vi": "Đêm đó, ngoài nhà vang lên một tiếng động lớn."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "げんかん",
+            "romaji": "genkan",
+            "written": "玄関"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "あける",
+            "romaji": "akeru",
+            "written": "開ける"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "おもち",
+            "romaji": "omochi",
+            "written": "お餅"
+          },
+          {
+            "kana": "や",
+            "romaji": "ya"
+          },
+          {
+            "kana": "たべもの",
+            "romaji": "tabemono",
+            "written": "食べ物"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "たくさん",
+            "romaji": "takusan"
+          },
+          {
+            "kana": "ありました",
+            "romaji": "arimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "When they opened the door, there were lots of rice cakes and food.",
+          "vi": "Mở cửa ra, họ thấy rất nhiều bánh mochi và đồ ăn."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ゆき",
+            "romaji": "yuki",
+            "written": "雪"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "なか",
+            "romaji": "naka",
+            "written": "中"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ろくにん",
+            "romaji": "rokunin",
+            "written": "六人"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "おじぞうさま",
+            "romaji": "ojizōsama",
+            "written": "お地蔵さま"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "かえって",
+            "romaji": "kaette",
+            "written": "帰って"
+          },
+          {
+            "kana": "いく",
+            "romaji": "iku"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "みえました",
+            "romaji": "miemashita",
+            "written": "見えました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "They could see the six Jizō walking away through the snow.",
+          "vi": "Họ nhìn thấy sáu bức tượng Jizō đang đi về giữa trời tuyết."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-2-kin-no-ono",
+    "level": "hiragana-2",
+    "title": {
+      "en": "The golden axe",
+      "vi": "Chiếc rìu vàng"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "むかし",
+            "romaji": "mukashi",
+            "written": "昔"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "もり",
+            "romaji": "mori",
+            "written": "森"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "ちかく",
+            "romaji": "chikaku",
+            "written": "近く"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "しょうじき",
+            "romaji": "shōjiki",
+            "written": "正直"
+          },
+          {
+            "kana": "な",
+            "romaji": "na"
+          },
+          {
+            "kana": "きこり",
+            "romaji": "kikori",
+            "written": "木こり"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "いました",
+            "romaji": "imashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Long ago, an honest woodcutter lived near a forest.",
+          "vi": "Ngày xưa, gần khu rừng có một bác tiều phu thật thà."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ある",
+            "romaji": "aru"
+          },
+          {
+            "kana": "ひ",
+            "romaji": "hi",
+            "written": "日"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "きこり",
+            "romaji": "kikori",
+            "written": "木こり"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "いずみ",
+            "romaji": "izumi",
+            "written": "泉"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "そば",
+            "romaji": "soba"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki",
+            "written": "木"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "きって",
+            "romaji": "kitte",
+            "written": "切って"
+          },
+          {
+            "kana": "いました",
+            "romaji": "imashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "One day, the woodcutter was cutting a tree beside a spring.",
+          "vi": "Một hôm, bác tiều phu đang đốn cây bên một con suối."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "すると",
+            "romaji": "suruto"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "おの",
+            "romaji": "ono"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "て",
+            "romaji": "te",
+            "written": "手"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "すべって",
+            "romaji": "subette",
+            "written": "滑って"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "いずみ",
+            "romaji": "izumi",
+            "written": "泉"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "おちて",
+            "romaji": "ochite",
+            "written": "落ちて"
+          },
+          {
+            "kana": "しまいました",
+            "romaji": "shimaimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Suddenly the axe slipped from the woodcutter's hand and fell into the spring.",
+          "vi": "Bỗng chiếc rìu tuột khỏi tay và rơi xuống suối."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "きこり",
+            "romaji": "kikori",
+            "written": "木こり"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "こまって",
+            "romaji": "komatte",
+            "written": "困って"
+          },
+          {
+            "kana": "いる",
+            "romaji": "iru"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "いずみ",
+            "romaji": "izumi",
+            "written": "泉"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "めがみ",
+            "romaji": "megami",
+            "written": "女神"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "でて",
+            "romaji": "dete",
+            "written": "出て"
+          },
+          {
+            "kana": "きました",
+            "romaji": "kimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "As the woodcutter stood there troubled, a goddess rose out of the spring.",
+          "vi": "Trong lúc bác đang bối rối thì một nữ thần hiện lên từ dòng suối."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "めがみ",
+            "romaji": "megami",
+            "written": "女神"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "きん",
+            "romaji": "kin",
+            "written": "金"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "おの",
+            "romaji": "ono"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "みせて",
+            "romaji": "misete",
+            "written": "見せて"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "これ",
+            "romaji": "kore"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "あなた",
+            "romaji": "anata"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "か",
+            "romaji": "ka"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "ききました",
+            "romaji": "kikimashita",
+            "written": "聞きました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The goddess showed a golden axe and asked whether it was the woodcutter's.",
+          "vi": "Nữ thần đưa ra một chiếc rìu vàng và hỏi có phải của bác không."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "きこり",
+            "romaji": "kikori",
+            "written": "木こり"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "いいえ",
+            "romaji": "iie"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ちがいます",
+            "romaji": "chigaimasu",
+            "written": "違います"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "こたえました",
+            "romaji": "kotaemashita",
+            "written": "答えました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The woodcutter answered, “No, it isn't.”",
+          "vi": "Bác tiều phu trả lời: “Không, không phải ạ.”"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "つぎ",
+            "romaji": "tsugi",
+            "written": "次"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "めがみ",
+            "romaji": "megami",
+            "written": "女神"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ぎん",
+            "romaji": "gin",
+            "written": "銀"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "おの",
+            "romaji": "ono"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "みせました",
+            "romaji": "misemashita",
+            "written": "見せました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Next, the goddess showed a silver axe.",
+          "vi": "Tiếp theo, nữ thần đưa ra một chiếc rìu bạc."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "きこり",
+            "romaji": "kikori",
+            "written": "木こり"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "また",
+            "romaji": "mata"
+          },
+          {
+            "kana": "ちがいます",
+            "romaji": "chigaimasu",
+            "written": "違います"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "いいました",
+            "romaji": "iimashita",
+            "written": "言いました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Again the woodcutter said it wasn't.",
+          "vi": "Bác lại nói không phải."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "さいご",
+            "romaji": "saigo",
+            "written": "最後"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ふるい",
+            "romaji": "furui",
+            "written": "古い"
+          },
+          {
+            "kana": "てつ",
+            "romaji": "tetsu",
+            "written": "鉄"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "おの",
+            "romaji": "ono"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "みせる",
+            "romaji": "miseru",
+            "written": "見せる"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "それ",
+            "romaji": "sore"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "いいました",
+            "romaji": "iimashita",
+            "written": "言いました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Finally, when she showed an old iron axe, the woodcutter said, “That's mine.”",
+          "vi": "Cuối cùng, khi nữ thần đưa ra chiếc rìu sắt cũ, bác nói: “Chính là nó.”"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "めがみ",
+            "romaji": "megami",
+            "written": "女神"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "しょうじき",
+            "romaji": "shōjiki",
+            "written": "正直"
+          },
+          {
+            "kana": "な",
+            "romaji": "na"
+          },
+          {
+            "kana": "こころ",
+            "romaji": "kokoro",
+            "written": "心"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "ほめて",
+            "romaji": "homete",
+            "written": "褒めて"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "さんぼん",
+            "romaji": "sanbon",
+            "written": "三本"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "くれました",
+            "romaji": "kuremashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Praising the woodcutter's honest heart, the goddess gave all three axes.",
+          "vi": "Nữ thần khen tấm lòng thật thà của bác và tặng cả ba chiếc rìu."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "その",
+            "romaji": "sono"
+          },
+          {
+            "kana": "はなし",
+            "romaji": "hanashi",
+            "written": "話"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "きいた",
+            "romaji": "kiita",
+            "written": "聞いた"
+          },
+          {
+            "kana": "よくばり",
+            "romaji": "yokubari",
+            "written": "欲張り"
+          },
+          {
+            "kana": "な",
+            "romaji": "na"
+          },
+          {
+            "kana": "おとこ",
+            "romaji": "otoko",
+            "written": "男"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "いずみ",
+            "romaji": "izumi",
+            "written": "泉"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "いきました",
+            "romaji": "ikimashita",
+            "written": "行きました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "A greedy man who heard the story went to the spring too.",
+          "vi": "Một gã tham lam nghe chuyện cũng tìm đến con suối."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おとこ",
+            "romaji": "otoko",
+            "written": "男"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "わざと",
+            "romaji": "wazato"
+          },
+          {
+            "kana": "おの",
+            "romaji": "ono"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "おとして",
+            "romaji": "otoshite",
+            "written": "落として"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "きん",
+            "romaji": "kin",
+            "written": "金"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "おの",
+            "romaji": "ono"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "じぶん",
+            "romaji": "jibun",
+            "written": "自分"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "いいました",
+            "romaji": "iimashita",
+            "written": "言いました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "He dropped his axe on purpose and said the golden axe was his.",
+          "vi": "Gã cố ý đánh rơi rìu rồi nói chiếc rìu vàng là của mình."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "めがみ",
+            "romaji": "megami",
+            "written": "女神"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "なにも",
+            "romaji": "nanimo",
+            "written": "何も"
+          },
+          {
+            "kana": "いわないで",
+            "romaji": "iwanaide",
+            "written": "言わないで"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "いずみ",
+            "romaji": "izumi",
+            "written": "泉"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "きえて",
+            "romaji": "kiete",
+            "written": "消えて"
+          },
+          {
+            "kana": "しまいました",
+            "romaji": "shimaimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The goddess said nothing and vanished into the spring.",
+          "vi": "Nữ thần không nói gì và biến mất vào dòng suối."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おとこ",
+            "romaji": "otoko",
+            "written": "男"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "じぶん",
+            "romaji": "jibun",
+            "written": "自分"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "おの",
+            "romaji": "ono"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "なくして",
+            "romaji": "nakushite"
+          },
+          {
+            "kana": "しまいました",
+            "romaji": "shimaimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The man lost even his own axe.",
+          "vi": "Gã mất luôn cả chiếc rìu của mình."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-katakana-supotsu",
+    "level": "katakana",
+    "title": {
+      "en": "Sports",
+      "vi": "Thể thao"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "スポーツ",
+            "romaji": "supōtsu"
+          }
+        ],
+        "meaning": {
+          "en": "Sports",
+          "vi": "Thể thao"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "サッカー",
+            "romaji": "sakkā"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "テニス",
+            "romaji": "tenisu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ゴルフ",
+            "romaji": "gorufu"
+          }
+        ],
+        "meaning": {
+          "en": "Football, tennis, golf",
+          "vi": "Bóng đá, quần vợt, golf"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "バスケットボール",
+            "romaji": "basukettobōru"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "バレーボール",
+            "romaji": "barēbōru"
+          }
+        ],
+        "meaning": {
+          "en": "Basketball, volleyball",
+          "vi": "Bóng rổ, bóng chuyền"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "スキー",
+            "romaji": "sukī"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "スケート",
+            "romaji": "sukēto"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "スノーボード",
+            "romaji": "sunōbōdo"
+          }
+        ],
+        "meaning": {
+          "en": "Skiing, skating, snowboarding",
+          "vi": "Trượt tuyết, trượt băng, trượt ván tuyết"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "マラソン",
+            "romaji": "marason"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ジョギング",
+            "romaji": "jogingu"
+          }
+        ],
+        "meaning": {
+          "en": "Marathon, jogging",
+          "vi": "Chạy marathon, chạy bộ"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ボクシング",
+            "romaji": "bokushingu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ヨガ",
+            "romaji": "yoga"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ダンス",
+            "romaji": "dansu"
+          }
+        ],
+        "meaning": {
+          "en": "Boxing, yoga, dance",
+          "vi": "Quyền anh, yoga, nhảy"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "チーム",
+            "romaji": "chīmu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ゲーム",
+            "romaji": "gēmu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ルール",
+            "romaji": "rūru"
+          }
+        ],
+        "meaning": {
+          "en": "Team, game, rules",
+          "vi": "Đội, trận đấu, luật chơi"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "スタジアム",
+            "romaji": "sutajiamu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "チケット",
+            "romaji": "chiketto"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ファン",
+            "romaji": "fan"
+          }
+        ],
+        "meaning": {
+          "en": "Stadium, tickets, fans",
+          "vi": "Sân vận động, vé, người hâm mộ"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-mixed-denwa",
+    "level": "mixed",
+    "title": {
+      "en": "A phone call at work",
+      "vi": "Nghe điện thoại ở công ty"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "かいしゃ",
+            "romaji": "kaisha",
+            "written": "会社"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "でんわ",
+            "romaji": "denwa",
+            "written": "電話"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "ことば",
+            "romaji": "kotoba",
+            "written": "言葉"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "とても",
+            "romaji": "totemo"
+          },
+          {
+            "kana": "だいじ",
+            "romaji": "daiji",
+            "written": "大事"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "At a company, how you speak on the phone is very important.",
+          "vi": "Ở công ty, cách nói chuyện qua điện thoại rất quan trọng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "でんわ",
+            "romaji": "denwa",
+            "written": "電話"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "でる",
+            "romaji": "deru",
+            "written": "出る"
+          },
+          {
+            "kana": "とき",
+            "romaji": "toki",
+            "written": "時"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "まず",
+            "romaji": "mazu"
+          },
+          {
+            "kana": "かいしゃ",
+            "romaji": "kaisha",
+            "written": "会社"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "なまえ",
+            "romaji": "namae",
+            "written": "名前"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "いいます",
+            "romaji": "iimasu",
+            "written": "言います"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "When you answer the phone, you first say the company's name.",
+          "vi": "Khi nghe điện thoại, đầu tiên phải nói tên công ty."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "それから",
+            "romaji": "sorekara"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "あいて",
+            "romaji": "aite",
+            "written": "相手"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "なまえ",
+            "romaji": "namae",
+            "written": "名前"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "ようけん",
+            "romaji": "yōken",
+            "written": "用件"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "ききます",
+            "romaji": "kikimasu",
+            "written": "聞きます"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Then you ask for the caller's name and what they are calling about.",
+          "vi": "Sau đó hỏi tên người gọi và việc họ cần."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "きのう",
+            "romaji": "kinō",
+            "written": "昨日"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "わたし",
+            "romaji": "watashi",
+            "written": "私"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "でんわ",
+            "romaji": "denwa",
+            "written": "電話"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "でました",
+            "romaji": "demashita",
+            "written": "出ました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Yesterday I answered the phone.",
+          "vi": "Hôm qua, tôi là người nghe điện thoại."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "とりひきさき",
+            "romaji": "torihikisaki",
+            "written": "取引先"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "たなか",
+            "romaji": "Tanaka",
+            "written": "田中"
+          },
+          {
+            "kana": "さん",
+            "romaji": "san"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "でした",
+            "romaji": "deshita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "It was Tanaka-san from a client company.",
+          "vi": "Đó là anh/chị Tanaka bên công ty đối tác."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ぶちょう",
+            "romaji": "buchō",
+            "written": "部長"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "かわって",
+            "romaji": "kawatte",
+            "written": "代わって"
+          },
+          {
+            "kana": "ほしい",
+            "romaji": "hoshii"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "いわれました",
+            "romaji": "iwaremashita",
+            "written": "言われました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I was asked to put the call through to the department manager.",
+          "vi": "Họ nhờ tôi chuyển máy cho trưởng phòng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "でも",
+            "romaji": "demo"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ぶちょう",
+            "romaji": "buchō",
+            "written": "部長"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ミーティング",
+            "romaji": "mītingu"
+          },
+          {
+            "kana": "ちゅう",
+            "romaji": "chū",
+            "written": "中"
+          },
+          {
+            "kana": "でした",
+            "romaji": "deshita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "But the manager was in a meeting.",
+          "vi": "Nhưng trưởng phòng đang họp."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "そこで",
+            "romaji": "sokode"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "たなか",
+            "romaji": "Tanaka",
+            "written": "田中"
+          },
+          {
+            "kana": "さん",
+            "romaji": "san"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "でんわ",
+            "romaji": "denwa",
+            "written": "電話"
+          },
+          {
+            "kana": "ばんごう",
+            "romaji": "bangō",
+            "written": "番号"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "メモ",
+            "romaji": "memo"
+          },
+          {
+            "kana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "So I wrote down Tanaka-san's phone number.",
+          "vi": "Vì vậy, tôi ghi lại số điện thoại của anh/chị Tanaka."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ミーティング",
+            "romaji": "mītingu"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "あと",
+            "romaji": "ato",
+            "written": "後"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ぶちょう",
+            "romaji": "buchō",
+            "written": "部長"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "メモ",
+            "romaji": "memo"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "わたしました",
+            "romaji": "watashimashita",
+            "written": "渡しました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "After the meeting, I gave the note to the manager.",
+          "vi": "Sau cuộc họp, tôi đưa tờ ghi chú cho trưởng phòng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ぶちょう",
+            "romaji": "buchō",
+            "written": "部長"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "すぐ",
+            "romaji": "sugu"
+          },
+          {
+            "kana": "たなか",
+            "romaji": "Tanaka",
+            "written": "田中"
+          },
+          {
+            "kana": "さん",
+            "romaji": "san"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "でんわ",
+            "romaji": "denwa",
+            "written": "電話"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "かけました",
+            "romaji": "kakemashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The manager called Tanaka-san back right away.",
+          "vi": "Trưởng phòng gọi lại cho anh/chị Tanaka ngay."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "あとで",
+            "romaji": "atode",
+            "written": "後で"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ぶちょう",
+            "romaji": "buchō",
+            "written": "部長"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ありがとう",
+            "romaji": "arigatō"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "いわれて",
+            "romaji": "iwarete",
+            "written": "言われて"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "うれしかった",
+            "romaji": "ureshikatta"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Later the manager thanked me, and I was happy.",
+          "vi": "Sau đó trưởng phòng cảm ơn tôi, tôi thấy rất vui."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "でんわ",
+            "romaji": "denwa",
+            "written": "電話"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "まだ",
+            "romaji": "mada"
+          },
+          {
+            "kana": "にがて",
+            "romaji": "nigate",
+            "written": "苦手"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "すこし",
+            "romaji": "sukoshi",
+            "written": "少し"
+          },
+          {
+            "kana": "じしん",
+            "romaji": "jishin",
+            "written": "自信"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "つきました",
+            "romaji": "tsukimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I'm still not good on the phone, but I've gained a little confidence.",
+          "vi": "Tôi vẫn còn ngại nghe điện thoại, nhưng đã tự tin hơn một chút."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-mixed-hajimete-no-shigoto",
+    "level": "mixed",
+    "title": {
+      "en": "My first day at work",
+      "vi": "Ngày đầu tiên đi làm"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "きょう",
+            "romaji": "kyō",
+            "written": "今日"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "あたらしい",
+            "romaji": "atarashii",
+            "written": "新しい"
+          },
+          {
+            "kana": "しごと",
+            "romaji": "shigoto",
+            "written": "仕事"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "さいしょ",
+            "romaji": "saisho",
+            "written": "最初"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "ひ",
+            "romaji": "hi",
+            "written": "日"
+          },
+          {
+            "kana": "でした",
+            "romaji": "deshita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Today was the first day of my new job.",
+          "vi": "Hôm nay là ngày đầu tiên ở công việc mới."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "あさ",
+            "romaji": "asa",
+            "written": "朝"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "スーツ",
+            "romaji": "sūtsu"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "きて",
+            "romaji": "kite",
+            "written": "着て"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "はちじ",
+            "romaji": "hachiji",
+            "written": "八時"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "いえ",
+            "romaji": "ie",
+            "written": "家"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "でました",
+            "romaji": "demashita",
+            "written": "出ました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "In the morning I put on a suit and left home at eight.",
+          "vi": "Buổi sáng tôi mặc vest và ra khỏi nhà lúc tám giờ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "オフィス",
+            "romaji": "ofisu"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ビル",
+            "romaji": "biru"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "じゅうごかい",
+            "romaji": "jūgokai",
+            "written": "十五階"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The office is on the fifteenth floor of a building.",
+          "vi": "Văn phòng ở tầng mười lăm của một tòa nhà."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "うけつけ",
+            "romaji": "uketsuke",
+            "written": "受付"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "なまえ",
+            "romaji": "namae",
+            "written": "名前"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "いう",
+            "romaji": "iu",
+            "written": "言う"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "かちょう",
+            "romaji": "kachō",
+            "written": "課長"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "きて",
+            "romaji": "kite",
+            "written": "来て"
+          },
+          {
+            "kana": "くれました",
+            "romaji": "kuremashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "When I gave my name at reception, the section manager came to meet me.",
+          "vi": "Khi tôi nói tên ở quầy lễ tân, trưởng nhóm đã ra đón."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "まず",
+            "romaji": "mazu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "チーム",
+            "romaji": "chīmu"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "みんな",
+            "romaji": "minna"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "あいさつ",
+            "romaji": "aisatsu",
+            "written": "挨拶"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "First, I greeted everyone on the team.",
+          "vi": "Đầu tiên, tôi chào hỏi mọi người trong nhóm."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "きんちょう",
+            "romaji": "kinchō",
+            "written": "緊張"
+          },
+          {
+            "kana": "して",
+            "romaji": "shite"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "こえ",
+            "romaji": "koe",
+            "written": "声"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "ちいさく",
+            "romaji": "chiisaku",
+            "written": "小さく"
+          },
+          {
+            "kana": "なりました",
+            "romaji": "narimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I was nervous, and my voice got quiet.",
+          "vi": "Tôi hồi hộp nên giọng nói nhỏ lại."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "でも",
+            "romaji": "demo"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "みんな",
+            "romaji": "minna"
+          },
+          {
+            "kana": "えがお",
+            "romaji": "egao",
+            "written": "笑顔"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "よろしく",
+            "romaji": "yoroshiku"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "いって",
+            "romaji": "itte",
+            "written": "言って"
+          },
+          {
+            "kana": "くれました",
+            "romaji": "kuremashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "But everyone smiled and said they looked forward to working with me.",
+          "vi": "Nhưng mọi người đều tươi cười nói “rất mong được làm việc cùng bạn”."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "それから",
+            "romaji": "sorekara"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "パソコン",
+            "romaji": "pasokon"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "メール",
+            "romaji": "mēru"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "せってい",
+            "romaji": "settei",
+            "written": "設定"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Then I set up my computer and email.",
+          "vi": "Sau đó tôi cài đặt máy tính và email."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ひる",
+            "romaji": "hiru",
+            "written": "昼"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "せんぱい",
+            "romaji": "senpai",
+            "written": "先輩"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "ちかく",
+            "romaji": "chikaku",
+            "written": "近く"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "ラーメンや",
+            "romaji": "rāmen'ya",
+            "written": "ラーメン屋"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "つれて",
+            "romaji": "tsurete",
+            "written": "連れて"
+          },
+          {
+            "kana": "いって",
+            "romaji": "itte",
+            "written": "行って"
+          },
+          {
+            "kana": "くれました",
+            "romaji": "kuremashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "At lunch, a senior colleague took me to a nearby ramen shop.",
+          "vi": "Buổi trưa, đàn anh dẫn tôi đến một quán mì ramen gần đó."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ごご",
+            "romaji": "gogo",
+            "written": "午後"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "かいしゃ",
+            "romaji": "kaisha",
+            "written": "会社"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "ルール",
+            "romaji": "rūru"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ついて",
+            "romaji": "tsuite"
+          },
+          {
+            "kana": "せつめい",
+            "romaji": "setsumei",
+            "written": "説明"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "ききました",
+            "romaji": "kikimashita",
+            "written": "聞きました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "In the afternoon I listened to an explanation of the company rules.",
+          "vi": "Buổi chiều tôi nghe giải thích về nội quy công ty."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おぼえる",
+            "romaji": "oboeru",
+            "written": "覚える"
+          },
+          {
+            "kana": "こと",
+            "romaji": "koto"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "たくさん",
+            "romaji": "takusan"
+          },
+          {
+            "kana": "あって",
+            "romaji": "atte"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "すこし",
+            "romaji": "sukoshi",
+            "written": "少し"
+          },
+          {
+            "kana": "つかれました",
+            "romaji": "tsukaremashita",
+            "written": "疲れました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "There was a lot to remember, and I got a little tired.",
+          "vi": "Có nhiều điều phải nhớ nên tôi hơi mệt."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ろくじ",
+            "romaji": "rokuji",
+            "written": "六時"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "おさきに",
+            "romaji": "osakini",
+            "written": "お先に"
+          },
+          {
+            "kana": "しつれいします",
+            "romaji": "shitsureishimasu",
+            "written": "失礼します"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "いって",
+            "romaji": "itte",
+            "written": "言って"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "かいしゃ",
+            "romaji": "kaisha",
+            "written": "会社"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "でました",
+            "romaji": "demashita",
+            "written": "出ました"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "At six, I said “Excuse me for leaving first” and left the office.",
+          "vi": "Sáu giờ, tôi chào “xin phép về trước” rồi rời công ty."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "あした",
+            "romaji": "ashita",
+            "written": "明日"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "がんばります",
+            "romaji": "ganbarimasu",
+            "written": "頑張ります"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I'll keep doing my best from tomorrow too.",
+          "vi": "Từ ngày mai tôi cũng sẽ tiếp tục cố gắng."
         }
       }
     ]
