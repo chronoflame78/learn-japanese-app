@@ -1882,5 +1882,3221 @@
         }
       }
     ]
+  },
+  {
+    "id": "reading-hiragana-1-shigoto",
+    "level": "hiragana-1",
+    "title": {
+      "en": "My job",
+      "vi": "Công việc của tôi"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ぎんこう",
+            "romaji": "ginkō"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "はたらいて",
+            "romaji": "hataraite"
+          },
+          {
+            "kana": "います",
+            "romaji": "imasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I work at a bank.",
+          "vi": "Tôi làm việc ở ngân hàng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "まいにち",
+            "romaji": "mainichi"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "あさ",
+            "romaji": "asa"
+          },
+          {
+            "kana": "くじ",
+            "romaji": "kuji"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "しごと",
+            "romaji": "shigoto"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "はじめます",
+            "romaji": "hajimemasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Every day I start work at nine in the morning.",
+          "vi": "Mỗi ngày tôi bắt đầu làm việc lúc chín giờ sáng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ごぜん",
+            "romaji": "gozen"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "たいてい",
+            "romaji": "taitei"
+          },
+          {
+            "kana": "かいぎ",
+            "romaji": "kaigi"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "There is usually a meeting in the morning.",
+          "vi": "Buổi sáng thường có cuộc họp."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "かいぎ",
+            "romaji": "kaigi"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "あと",
+            "romaji": "ato"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "でんわ",
+            "romaji": "denwa"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "かけます",
+            "romaji": "kakemasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "After the meeting, I make phone calls.",
+          "vi": "Sau cuộc họp, tôi gọi điện thoại."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ひる",
+            "romaji": "hiru"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "なかま",
+            "romaji": "nakama"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "ごはん",
+            "romaji": "gohan"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "たべます",
+            "romaji": "tabemasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "At lunchtime I eat with my colleagues.",
+          "vi": "Buổi trưa tôi ăn cơm với đồng nghiệp."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ごご",
+            "romaji": "gogo"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "いつも",
+            "romaji": "itsumo"
+          },
+          {
+            "kana": "いそがしい",
+            "romaji": "isogashii"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The afternoons are always busy.",
+          "vi": "Buổi chiều lúc nào cũng bận."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "たくさん",
+            "romaji": "takusan"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "てがみ",
+            "romaji": "tegami"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "かきます",
+            "romaji": "kakimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I write a lot of letters.",
+          "vi": "Tôi viết rất nhiều thư."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ときどき",
+            "romaji": "tokidoki"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "そと",
+            "romaji": "soto"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "でかけます",
+            "romaji": "dekakemasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Sometimes I go out to visit clients.",
+          "vi": "Thỉnh thoảng tôi ra ngoài gặp khách."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "しごと",
+            "romaji": "shigoto"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ろくじ",
+            "romaji": "rokuji"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "おわります",
+            "romaji": "owarimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Work finishes at six.",
+          "vi": "Công việc kết thúc lúc sáu giờ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "しごと",
+            "romaji": "shigoto"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "たいへん",
+            "romaji": "taihen"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "おもしろい",
+            "romaji": "omoshiroi"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The work is hard, but it is interesting.",
+          "vi": "Công việc vất vả nhưng thú vị."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "きんようび",
+            "romaji": "kin'yōbi"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "よる",
+            "romaji": "yoru"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "なかま",
+            "romaji": "nakama"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "のみ",
+            "romaji": "nomi"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "いきます",
+            "romaji": "ikimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "On Friday nights I go out for drinks with my colleagues.",
+          "vi": "Tối thứ Sáu tôi đi nhậu với đồng nghiệp."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-1-nichiyobi",
+    "level": "hiragana-1",
+    "title": {
+      "en": "A Sunday",
+      "vi": "Một ngày chủ nhật"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "にちようび",
+            "romaji": "nichiyōbi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "いい",
+            "romaji": "ii"
+          },
+          {
+            "kana": "てんき",
+            "romaji": "tenki"
+          },
+          {
+            "kana": "でした",
+            "romaji": "deshita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Sunday was a nice day.",
+          "vi": "Chủ nhật trời đẹp."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "あさ",
+            "romaji": "asa"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "おそく",
+            "romaji": "osoku"
+          },
+          {
+            "kana": "おきました",
+            "romaji": "okimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "In the morning I got up late.",
+          "vi": "Buổi sáng tôi dậy muộn."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ごはん",
+            "romaji": "gohan"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "たべて",
+            "romaji": "tabete"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "そうじ",
+            "romaji": "sōji"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "After eating, I cleaned the house.",
+          "vi": "Ăn xong, tôi dọn dẹp nhà cửa."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ごご",
+            "romaji": "gogo"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "かぞく",
+            "romaji": "kazoku"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "こうえん",
+            "romaji": "kōen"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "いきました",
+            "romaji": "ikimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "In the afternoon I went to the park with my family.",
+          "vi": "Buổi chiều tôi đi công viên với gia đình."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "こうえん",
+            "romaji": "kōen"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "はな",
+            "romaji": "hana"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "たくさん",
+            "romaji": "takusan"
+          },
+          {
+            "kana": "さいて",
+            "romaji": "saite"
+          },
+          {
+            "kana": "いました",
+            "romaji": "imashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Lots of flowers were blooming in the park.",
+          "vi": "Trong công viên có rất nhiều hoa nở."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "こどもたち",
+            "romaji": "kodomotachi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "いぬ",
+            "romaji": "inu"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "あそびました",
+            "romaji": "asobimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The children played with the dog.",
+          "vi": "Bọn trẻ chơi với con chó."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "した",
+            "romaji": "shita"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "ほん",
+            "romaji": "hon"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "よみました",
+            "romaji": "yomimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I read a book under a tree.",
+          "vi": "Tôi đọc sách dưới gốc cây."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ゆうがた",
+            "romaji": "yūgata"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "みんな",
+            "romaji": "minna"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "ばんごはん",
+            "romaji": "bangohan"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "つくりました",
+            "romaji": "tsukurimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "In the evening we all made dinner together.",
+          "vi": "Chiều tối, cả nhà cùng nấu bữa tối."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "よる",
+            "romaji": "yoru"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "はやく",
+            "romaji": "hayaku"
+          },
+          {
+            "kana": "ねました",
+            "romaji": "nemashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "At night I went to bed early.",
+          "vi": "Buổi tối tôi đi ngủ sớm."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "たのしい",
+            "romaji": "tanoshii"
+          },
+          {
+            "kana": "いちにち",
+            "romaji": "ichinichi"
+          },
+          {
+            "kana": "でした",
+            "romaji": "deshita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "It was a fun day.",
+          "vi": "Đó là một ngày vui."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-2-kaisha",
+    "level": "hiragana-2",
+    "title": {
+      "en": "My new company",
+      "vi": "Công ty mới của tôi"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "せんげつ",
+            "romaji": "sengetsu"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "あたらしい",
+            "romaji": "atarashii"
+          },
+          {
+            "kana": "かいしゃ",
+            "romaji": "kaisha"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "はたらいて",
+            "romaji": "hataraite"
+          },
+          {
+            "kana": "います",
+            "romaji": "imasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Since last month I have been working at a new company.",
+          "vi": "Từ tháng trước tôi làm việc ở một công ty mới."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "かいしゃ",
+            "romaji": "kaisha"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "えき",
+            "romaji": "eki"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "あるいて",
+            "romaji": "aruite"
+          },
+          {
+            "kana": "ごふん",
+            "romaji": "gofun"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The company is a five-minute walk from the station.",
+          "vi": "Công ty cách nhà ga năm phút đi bộ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "しごと",
+            "romaji": "shigoto"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ごぜん",
+            "romaji": "gozen"
+          },
+          {
+            "kana": "はちじはん",
+            "romaji": "hachijihan"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "はじまります",
+            "romaji": "hajimarimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Work starts at 8:30 in the morning.",
+          "vi": "Công việc bắt đầu lúc tám giờ rưỡi sáng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "まず",
+            "romaji": "mazu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "きょう",
+            "romaji": "kyō"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "よてい",
+            "romaji": "yotei"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "かくにん",
+            "romaji": "kakunin"
+          },
+          {
+            "kana": "します",
+            "romaji": "shimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "First, I check today's schedule.",
+          "vi": "Đầu tiên, tôi kiểm tra lịch làm việc hôm nay."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "じゅうじ",
+            "romaji": "jūji"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "ぶちょう",
+            "romaji": "buchō"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "かいぎ",
+            "romaji": "kaigi"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "From ten o'clock I have a meeting with the department manager.",
+          "vi": "Từ mười giờ tôi có cuộc họp với trưởng phòng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "かいぎ",
+            "romaji": "kaigi"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "らいしゅう",
+            "romaji": "raishū"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "しごと",
+            "romaji": "shigoto"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ついて",
+            "romaji": "tsuite"
+          },
+          {
+            "kana": "はなします",
+            "romaji": "hanashimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "At the meeting we talk about next week's work.",
+          "vi": "Trong cuộc họp, chúng tôi bàn về công việc tuần sau."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ひるやすみ",
+            "romaji": "hiruyasumi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "じゅうにじ",
+            "romaji": "jūniji"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "いちじ",
+            "romaji": "ichiji"
+          },
+          {
+            "kana": "まで",
+            "romaji": "made"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The lunch break is from twelve to one.",
+          "vi": "Giờ nghỉ trưa từ mười hai giờ đến một giờ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "どうりょう",
+            "romaji": "dōryō"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "いっしょ",
+            "romaji": "issho"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "しょくどう",
+            "romaji": "shokudō"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "たべます",
+            "romaji": "tabemasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I eat in the canteen with my colleagues.",
+          "vi": "Tôi ăn ở căng tin cùng đồng nghiệp."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ごご",
+            "romaji": "gogo"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "しりょう",
+            "romaji": "shiryō"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "つくったり",
+            "romaji": "tsukuttari"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "でんわ",
+            "romaji": "denwa"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "でたり",
+            "romaji": "detari"
+          },
+          {
+            "kana": "します",
+            "romaji": "shimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "In the afternoon I make documents, answer the phone and so on.",
+          "vi": "Buổi chiều tôi làm tài liệu, nghe điện thoại, v.v."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "わからない",
+            "romaji": "wakaranai"
+          },
+          {
+            "kana": "こと",
+            "romaji": "koto"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あったら",
+            "romaji": "attara"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "せんぱい",
+            "romaji": "senpai"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ききます",
+            "romaji": "kikimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "If there is something I don't understand, I ask a senior colleague.",
+          "vi": "Nếu có điều gì không hiểu, tôi hỏi đàn anh, đàn chị."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "せんぱい",
+            "romaji": "senpai"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "みんな",
+            "romaji": "minna"
+          },
+          {
+            "kana": "しんせつ",
+            "romaji": "shinsetsu"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The senior colleagues are all kind.",
+          "vi": "Các anh chị đi trước đều tốt bụng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "しごと",
+            "romaji": "shigoto"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "たいてい",
+            "romaji": "taitei"
+          },
+          {
+            "kana": "ろくじ",
+            "romaji": "rokuji"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "おわります",
+            "romaji": "owarimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Work usually finishes at six.",
+          "vi": "Công việc thường kết thúc lúc sáu giờ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "まだ",
+            "romaji": "mada"
+          },
+          {
+            "kana": "なれません",
+            "romaji": "naremasen"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "まいにち",
+            "romaji": "mainichi"
+          },
+          {
+            "kana": "がんばって",
+            "romaji": "ganbatte"
+          },
+          {
+            "kana": "います",
+            "romaji": "imasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I'm not used to it yet, but I'm doing my best every day.",
+          "vi": "Tôi vẫn chưa quen, nhưng ngày nào cũng cố gắng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-hiragana-2-kyoto",
+    "level": "hiragana-2",
+    "title": {
+      "en": "A trip to Kyoto",
+      "vi": "Chuyến đi Kyoto"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "きょねん",
+            "romaji": "kyonen"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "はる",
+            "romaji": "haru"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ともだち",
+            "romaji": "tomodachi"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "きょうと",
+            "romaji": "Kyōto"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "いきました",
+            "romaji": "ikimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Last spring I went to Kyoto with a friend.",
+          "vi": "Mùa xuân năm ngoái, tôi đi Kyoto với bạn."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "とうきょう",
+            "romaji": "Tōkyō"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "しんかんせん",
+            "romaji": "shinkansen"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "にじかん",
+            "romaji": "nijikan"
+          },
+          {
+            "kana": "ぐらい",
+            "romaji": "gurai"
+          },
+          {
+            "kana": "かかりました",
+            "romaji": "kakarimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "It took about two hours from Tokyo by shinkansen.",
+          "vi": "Từ Tokyo đi tàu shinkansen mất khoảng hai tiếng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "きょうと",
+            "romaji": "Kyōto"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ふるい",
+            "romaji": "furui"
+          },
+          {
+            "kana": "おてら",
+            "romaji": "otera"
+          },
+          {
+            "kana": "や",
+            "romaji": "ya"
+          },
+          {
+            "kana": "じんじゃ",
+            "romaji": "jinja"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "おおい",
+            "romaji": "ōi"
+          },
+          {
+            "kana": "まち",
+            "romaji": "machi"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Kyoto is a city with many old temples and shrines.",
+          "vi": "Kyoto là thành phố có nhiều chùa và đền cổ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "いちにちめ",
+            "romaji": "ichinichime"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "きんかくじ",
+            "romaji": "Kinkakuji"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "みました",
+            "romaji": "mimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "On the first day we saw Kinkakuji.",
+          "vi": "Ngày đầu tiên chúng tôi ngắm chùa Vàng Kinkakuji."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "きんいろ",
+            "romaji": "kin'iro"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "おてら",
+            "romaji": "otera"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "いけ",
+            "romaji": "ike"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "うつって",
+            "romaji": "utsutte"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "とても",
+            "romaji": "totemo"
+          },
+          {
+            "kana": "きれい",
+            "romaji": "kirei"
+          },
+          {
+            "kana": "でした",
+            "romaji": "deshita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "The golden temple was reflected in the pond and was very beautiful.",
+          "vi": "Ngôi chùa màu vàng soi bóng xuống hồ, rất đẹp."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ひる",
+            "romaji": "hiru"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "ゆどうふ",
+            "romaji": "yudōfu"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "たべました",
+            "romaji": "tabemashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "For lunch we ate simmered tofu.",
+          "vi": "Buổi trưa chúng tôi ăn đậu phụ hầm."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ふつかめ",
+            "romaji": "futsukame"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "きもの",
+            "romaji": "kimono"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "きて",
+            "romaji": "kite"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "まち",
+            "romaji": "machi"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "あるきました",
+            "romaji": "arukimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "On the second day we wore kimono and walked around the town.",
+          "vi": "Ngày thứ hai chúng tôi mặc kimono và dạo phố."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "しゃしん",
+            "romaji": "shashin"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "たくさん",
+            "romaji": "takusan"
+          },
+          {
+            "kana": "とりました",
+            "romaji": "torimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "We took lots of photos.",
+          "vi": "Chúng tôi chụp rất nhiều ảnh."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "よる",
+            "romaji": "yoru"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "りょかん",
+            "romaji": "ryokan"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "とまりました",
+            "romaji": "tomarimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "At night we stayed at a traditional inn.",
+          "vi": "Buổi tối chúng tôi nghỉ ở một nhà trọ kiểu Nhật."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "おんせん",
+            "romaji": "onsen"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "はいって",
+            "romaji": "haitte"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ゆっくり",
+            "romaji": "yukkuri"
+          },
+          {
+            "kana": "やすみました",
+            "romaji": "yasumimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "We got into the hot spring and had a good rest.",
+          "vi": "Chúng tôi tắm suối nước nóng và nghỉ ngơi thong thả."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "また",
+            "romaji": "mata"
+          },
+          {
+            "kana": "いつか",
+            "romaji": "itsuka"
+          },
+          {
+            "kana": "きょうと",
+            "romaji": "Kyōto"
+          },
+          {
+            "kana": "へ",
+            "romaji": "e"
+          },
+          {
+            "kana": "いきたい",
+            "romaji": "ikitai"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I want to go to Kyoto again someday.",
+          "vi": "Một ngày nào đó tôi muốn lại đến Kyoto."
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-katakana-ofisu",
+    "level": "katakana",
+    "title": {
+      "en": "Office words",
+      "vi": "Từ vựng văn phòng"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "オフィス",
+            "romaji": "ofisu"
+          }
+        ],
+        "meaning": {
+          "en": "Office",
+          "vi": "Văn phòng"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ミーティング",
+            "romaji": "mītingu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "プレゼン",
+            "romaji": "purezen"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "スケジュール",
+            "romaji": "sukejūru"
+          }
+        ],
+        "meaning": {
+          "en": "Meeting, presentation, schedule",
+          "vi": "Cuộc họp, thuyết trình, lịch làm việc"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "パソコン",
+            "romaji": "pasokon"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "プリンター",
+            "romaji": "purintā"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "コピー",
+            "romaji": "kopī"
+          }
+        ],
+        "meaning": {
+          "en": "Computer, printer, copy",
+          "vi": "Máy tính, máy in, bản sao"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "メール",
+            "romaji": "mēru"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ファイル",
+            "romaji": "fairu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "パスワード",
+            "romaji": "pasuwādo"
+          }
+        ],
+        "meaning": {
+          "en": "Email, file, password",
+          "vi": "Email, tệp, mật khẩu"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "プロジェクト",
+            "romaji": "purojekuto"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "チーム",
+            "romaji": "chīmu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "リーダー",
+            "romaji": "rīdā"
+          }
+        ],
+        "meaning": {
+          "en": "Project, team, leader",
+          "vi": "Dự án, nhóm, trưởng nhóm"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "デザイン",
+            "romaji": "dezain"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "マーケティング",
+            "romaji": "māketingu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "セールス",
+            "romaji": "sērusu"
+          }
+        ],
+        "meaning": {
+          "en": "Design, marketing, sales",
+          "vi": "Thiết kế, marketing, bán hàng"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "オンライン",
+            "romaji": "onrain"
+          },
+          {
+            "kana": "ミーティング",
+            "romaji": "mītingu"
+          }
+        ],
+        "meaning": {
+          "en": "Online meeting",
+          "vi": "Họp trực tuyến"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ランチ",
+            "romaji": "ranchi"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "コーヒーブレイク",
+            "romaji": "kōhībureiku"
+          }
+        ],
+        "meaning": {
+          "en": "Lunch, coffee break",
+          "vi": "Bữa trưa, giờ nghỉ uống cà phê"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-katakana-supa",
+    "level": "katakana",
+    "title": {
+      "en": "Shopping list",
+      "vi": "Danh sách đi chợ"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "スーパー",
+            "romaji": "sūpā"
+          }
+        ],
+        "meaning": {
+          "en": "Supermarket",
+          "vi": "Siêu thị"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "トマト",
+            "romaji": "tomato"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "キャベツ",
+            "romaji": "kyabetsu"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "レタス",
+            "romaji": "retasu"
+          }
+        ],
+        "meaning": {
+          "en": "Tomatoes, cabbage, lettuce",
+          "vi": "Cà chua, bắp cải, xà lách"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "バナナ",
+            "romaji": "banana"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "オレンジ",
+            "romaji": "orenji"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "メロン",
+            "romaji": "meron"
+          }
+        ],
+        "meaning": {
+          "en": "Bananas, oranges, melon",
+          "vi": "Chuối, cam, dưa lưới"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "パン",
+            "romaji": "pan"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "バター",
+            "romaji": "batā"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "チーズ",
+            "romaji": "chīzu"
+          }
+        ],
+        "meaning": {
+          "en": "Bread, butter, cheese",
+          "vi": "Bánh mì, bơ, phô mai"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ヨーグルト",
+            "romaji": "yōguruto"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ミルク",
+            "romaji": "miruku"
+          }
+        ],
+        "meaning": {
+          "en": "Yoghurt, milk",
+          "vi": "Sữa chua, sữa"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "チョコレート",
+            "romaji": "chokorēto"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "クッキー",
+            "romaji": "kukkī"
+          }
+        ],
+        "meaning": {
+          "en": "Chocolate, cookies",
+          "vi": "Sô-cô-la, bánh quy"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "シャンプー",
+            "romaji": "shanpū"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ティッシュ",
+            "romaji": "tisshu"
+          }
+        ],
+        "meaning": {
+          "en": "Shampoo, tissues",
+          "vi": "Dầu gội, khăn giấy"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "トイレットペーパー",
+            "romaji": "toirettopēpā"
+          }
+        ],
+        "meaning": {
+          "en": "Toilet paper",
+          "vi": "Giấy vệ sinh"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-mixed-purezen",
+    "level": "mixed",
+    "title": {
+      "en": "Before the presentation",
+      "vi": "Trước buổi thuyết trình"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "あした",
+            "romaji": "ashita"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "だいじ",
+            "romaji": "daiji"
+          },
+          {
+            "kana": "な",
+            "romaji": "na"
+          },
+          {
+            "kana": "プレゼン",
+            "romaji": "purezen"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Tomorrow I have an important presentation.",
+          "vi": "Ngày mai tôi có một buổi thuyết trình quan trọng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "あたらしい",
+            "romaji": "atarashii"
+          },
+          {
+            "kana": "プロジェクト",
+            "romaji": "purojekuto"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ついて",
+            "romaji": "tsuite"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ぶちょう",
+            "romaji": "buchō"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "おきゃくさん",
+            "romaji": "okyakusan"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "まえ",
+            "romaji": "mae"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "はなします",
+            "romaji": "hanashimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I will talk about the new project in front of the department manager and the clients.",
+          "vi": "Tôi sẽ trình bày về dự án mới trước trưởng phòng và khách hàng."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "きょう",
+            "romaji": "kyō"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "あさ",
+            "romaji": "asa"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "ずっと",
+            "romaji": "zutto"
+          },
+          {
+            "kana": "パソコン",
+            "romaji": "pasokon"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "しりょう",
+            "romaji": "shiryō"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "つくって",
+            "romaji": "tsukutte"
+          },
+          {
+            "kana": "います",
+            "romaji": "imasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Since this morning I have been making the materials on my computer.",
+          "vi": "Hôm nay từ sáng tôi đã ngồi làm tài liệu trên máy tính."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "グラフ",
+            "romaji": "gurafu"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "いれたり",
+            "romaji": "iretari"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "デザイン",
+            "romaji": "dezain"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "なおしたり",
+            "romaji": "naoshitari"
+          },
+          {
+            "kana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I added graphs, fixed the design, and so on.",
+          "vi": "Tôi thêm biểu đồ, chỉnh sửa thiết kế, v.v."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ごご",
+            "romaji": "gogo"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "チーム",
+            "romaji": "chīmu"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "みんな",
+            "romaji": "minna"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "みて",
+            "romaji": "mite"
+          },
+          {
+            "kana": "もらいました",
+            "romaji": "moraimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "In the afternoon I had everyone on the team look at it.",
+          "vi": "Buổi chiều, tôi nhờ mọi người trong nhóm xem qua."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "せんぱい",
+            "romaji": "senpai"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "いい",
+            "romaji": "ii"
+          },
+          {
+            "kana": "アドバイス",
+            "romaji": "adobaisu"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "もらいました",
+            "romaji": "moraimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I got good advice from a senior colleague.",
+          "vi": "Tôi nhận được lời khuyên hay từ đàn anh."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "それから",
+            "romaji": "sorekara"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "かいぎしつ",
+            "romaji": "kaigishitsu"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "いちど",
+            "romaji": "ichido"
+          },
+          {
+            "kana": "れんしゅう",
+            "romaji": "renshū"
+          },
+          {
+            "kana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Then I practised once in the meeting room.",
+          "vi": "Sau đó tôi tập thử một lần trong phòng họp."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "プロジェクター",
+            "romaji": "purojekutā"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "つかいかた",
+            "romaji": "tsukaikata"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "かくにん",
+            "romaji": "kakunin"
+          },
+          {
+            "kana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I also checked how to use the projector.",
+          "vi": "Tôi cũng kiểm tra cách dùng máy chiếu."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "すこし",
+            "romaji": "sukoshi"
+          },
+          {
+            "kana": "きんちょう",
+            "romaji": "kinchō"
+          },
+          {
+            "kana": "して",
+            "romaji": "shite"
+          },
+          {
+            "kana": "います",
+            "romaji": "imasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I'm a little nervous.",
+          "vi": "Tôi hơi hồi hộp."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "でも",
+            "romaji": "demo"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "じゅんび",
+            "romaji": "junbi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "じゅうぶん",
+            "romaji": "jūbun"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "But I am well prepared.",
+          "vi": "Nhưng tôi đã chuẩn bị đầy đủ."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "こんや",
+            "romaji": "kon'ya"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "はやく",
+            "romaji": "hayaku"
+          },
+          {
+            "kana": "ねて",
+            "romaji": "nete"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "あした",
+            "romaji": "ashita"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "がんばります",
+            "romaji": "ganbarimasu"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "meaning": {
+          "en": "Tonight I'll go to bed early, and tomorrow I'll do my best!",
+          "vi": "Tối nay tôi sẽ ngủ sớm, ngày mai sẽ cố gắng hết sức!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reading-mixed-terewaku",
+    "level": "mixed",
+    "title": {
+      "en": "Working from home",
+      "vi": "Làm việc tại nhà"
+    },
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "kana": "さいきん",
+            "romaji": "saikin"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "かいしゃ",
+            "romaji": "kaisha"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "テレワーク",
+            "romaji": "terewāku"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "ふえました",
+            "romaji": "fuemashita"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Recently, remote work has increased at my company.",
+          "vi": "Gần đây, ở công ty tôi làm việc từ xa nhiều hơn."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "しゅう",
+            "romaji": "shū"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "にかい",
+            "romaji": "nikai"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "うち",
+            "romaji": "uchi"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "しごと",
+            "romaji": "shigoto"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "します",
+            "romaji": "shimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I work at home twice a week.",
+          "vi": "Mỗi tuần tôi làm việc ở nhà hai lần."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "あさ",
+            "romaji": "asa"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "くじ",
+            "romaji": "kuji"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "パソコン",
+            "romaji": "pasokon"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "つけて",
+            "romaji": "tsukete"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "メール",
+            "romaji": "mēru"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "チェック",
+            "romaji": "chekku"
+          },
+          {
+            "kana": "します",
+            "romaji": "shimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "In the morning I turn on my computer at nine and check my email.",
+          "vi": "Buổi sáng, chín giờ tôi bật máy tính và kiểm tra email."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "じゅうじ",
+            "romaji": "jūji"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "オンライン",
+            "romaji": "onrain"
+          },
+          {
+            "kana": "ミーティング",
+            "romaji": "mītingu"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "At ten there is an online meeting.",
+          "vi": "Mười giờ có cuộc họp trực tuyến."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "カメラ",
+            "romaji": "kamera"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "つけて",
+            "romaji": "tsukete"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "チーム",
+            "romaji": "chīmu"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "みんな",
+            "romaji": "minna"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "はなします",
+            "romaji": "hanashimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I turn on the camera and talk with everyone on the team.",
+          "vi": "Tôi bật camera và nói chuyện với mọi người trong nhóm."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "うち",
+            "romaji": "uchi"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "は",
+            "romaji": "wa"
+          },
+          {
+            "kana": "でんしゃ",
+            "romaji": "densha"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "のらなくて",
+            "romaji": "noranakute"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "いい",
+            "romaji": "ii"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "から",
+            "romaji": "kara"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "らく",
+            "romaji": "raku"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "At home I don't have to take the train, so it's easy.",
+          "vi": "Ở nhà không phải đi tàu điện nên rất thoải mái."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "ひるごはん",
+            "romaji": "hirugohan"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "じぶん",
+            "romaji": "jibun"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "つくれます",
+            "romaji": "tsukuremasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "I can make lunch myself, too.",
+          "vi": "Tôi cũng có thể tự nấu bữa trưa."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "でも",
+            "romaji": "demo"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ときどき",
+            "romaji": "tokidoki"
+          },
+          {
+            "kana": "さびしい",
+            "romaji": "sabishii"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "But sometimes I feel lonely.",
+          "vi": "Nhưng đôi khi tôi thấy cô đơn."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "どうりょう",
+            "romaji": "dōryō"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "コーヒー",
+            "romaji": "kōhī"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "のみながら",
+            "romaji": "nominagara"
+          },
+          {
+            "kana": "はなす",
+            "romaji": "hanasu"
+          },
+          {
+            "kana": "じかん",
+            "romaji": "jikan"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "ありません",
+            "romaji": "arimasen"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "There's no time to chat with colleagues over coffee.",
+          "vi": "Không có lúc nào vừa uống cà phê vừa trò chuyện với đồng nghiệp."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "それに",
+            "romaji": "soreni"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "しごと",
+            "romaji": "shigoto"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "やすみ",
+            "romaji": "yasumi"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "じかん",
+            "romaji": "jikan"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "わける",
+            "romaji": "wakeru"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "むずかしい",
+            "romaji": "muzukashii"
+          },
+          {
+            "kana": "です",
+            "romaji": "desu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "Also, it's hard to separate work time from rest time.",
+          "vi": "Hơn nữa, rất khó tách thời gian làm việc và nghỉ ngơi."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "kana": "だから",
+            "romaji": "dakara"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ろくじ",
+            "romaji": "rokuji"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "なったら",
+            "romaji": "nattara"
+          },
+          {
+            "kana": "パソコン",
+            "romaji": "pasokon"
+          },
+          {
+            "kana": "を",
+            "romaji": "o"
+          },
+          {
+            "kana": "とじます",
+            "romaji": "tojimasu"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "meaning": {
+          "en": "So when it gets to six, I close my laptop.",
+          "vi": "Vì vậy, cứ đến sáu giờ là tôi gập máy tính lại."
+        }
+      }
+    ]
   }
 ]

@@ -35,10 +35,20 @@ from single characters to connected text.
    *Why:* automatic kana→romaji conversion gets は/へ/を as particles wrong, and it
    can't place word boundaries. Hand-written tokens also make tap-a-word and the
    spacing toggle possible.
-4. **Three ways to reveal, all hidden by default:**
-   - tap a word → its romaji appears above it (as `<ruby>`), tap again to hide;
-   - per sentence: **Romaji** and **Meaning** buttons show a line under that sentence;
-   - toolbar: **Show all romaji** and **Show all meanings**.
+4. **The passage is one continuous paragraph**, not one block per sentence
+   (changed 2026-12-07 at the user's request). There are three ways to reveal, all
+   hidden by default:
+   - tap a word → its romaji appears above it (as `<ruby>`), tap again to hide.
+     The tap also **selects the word's sentence**;
+   - per sentence: tapping a sentence (a word, its punctuation, or the gaps)
+     selects it. A **sentence panel** stuck to the bottom of the screen shows
+     "Sentence n of N", ‹ › to move between sentences, and **Romaji**, **Meaning**
+     and 🔊 for the selected sentence. The panel's romaji and meaning stay hidden
+     until pressed, so selecting a sentence doesn't give the answer away. (The user
+     chose this over dropping per-sentence checks.)
+   - toolbar: **Show all romaji** puts ruby romaji over every word inside the
+     paragraph; **Show all meanings** shows the whole translation as one paragraph
+     under the text.
 5. **Word spacing toggle** (on by default). It puts a space between tokens, the way
    children's books are written. Turned off, the text runs together as normal
    Japanese. The choice is remembered.
@@ -47,7 +57,7 @@ from single characters to connected text.
    quiz `progress` map. *Why:* reading is self-checked and has no right/wrong
    answer, so it doesn't fit `ItemProgress` (correct/wrong/streak). The list shows ✓
    and "N of M read" per level.
-7. **A speak button per sentence** reuses the existing `SpeakButton`/`useSpeech`. It
+7. **A speak button for the selected sentence** (in the sentence panel) reuses the existing `SpeakButton`/`useSpeech`. It
    is hidden when the device has no Japanese voice, as in the rest of the app.
    *Why:* it costs almost nothing, and hearing the sentence after reading it is a
    second way to check.
@@ -64,7 +74,11 @@ from single characters to connected text.
     *Why:* this matches the chart-page note and AGENTS.md. Letter-for-letter romaji
     (`toukyou`) was the alternative. (Approved with the design on 2026-12-07; the
     recommended option was taken.)
-12. **12 passages to start: 3 per level**, with 4–6 sentences each.
+12. **20 passages: 5 per level.** The first 3 per level are short (4–6 sentences).
+    2 longer ones per level (8–13 sentences) were added on 2026-12-07. Half of the
+    longer ones are set at work (job, new company, office words, presentation,
+    working from home), at the user's request. Within a level, passages are listed
+    in data order, short ones first.
 13. **The Reading card on the Kana home page shows "N of M read"** and a progress
     bar once the passages have loaded, and a one-line hint before that.
 
@@ -100,8 +114,9 @@ src/lib/reading.ts                         allowedChars(level), sentenceRomaji, 
                                            sortPassages, nextPassage, countRead (pure), loadPassages
 src/lib/reading.test.ts
 src/features/kana/ReadingListPage.tsx      passages grouped by level
-src/features/kana/ReadingPage.tsx          one passage: toolbar + sentences + mark as read
-src/features/kana/ReadingSentence.tsx      tokens, per-sentence reveal buttons, speak
+src/features/kana/ReadingPage.tsx          one passage: toolbar, text, panel, mark as read; holds reveal/selection state
+src/features/kana/ReadingText.tsx          the whole passage as one paragraph of tappable words
+src/features/kana/SentencePanel.tsx        sticky panel for the selected sentence: ‹ ›, romaji, meaning, speak
 src/features/kana/ReadingCard.tsx          the card on the Kana home page
 src/features/kana/WithPassages.tsx         loading / error wrapper (like WithKanji)
 src/features/kana/useReadingData.ts        lazy load with retry
@@ -226,25 +241,32 @@ New routes only; no existing route changes. An unknown `:id` shows the not-found
 **Passage page**
 - Header: title, level, ← back to list.
 - Toolbar (wraps on mobile): **Spaces between words** (toggle), **Show all romaji**,
-  **Show all meanings**. The show-all buttons are toggles (`aria-pressed`) and
-  override the per-sentence state while they are on.
-- Each sentence is a block:
-  - kana text, large (`--font-ja`, ~1.5rem on mobile). Every word token is a
-    `<button>`, and tapping it toggles its romaji as `<ruby>` above. Punctuation is
-    plain text kept on the same line as the word before it (no-wrap unit). With
-    spacing on, word buttons are at least 44 × 44 px;
-  - a row of small buttons: **Romaji**, **Meaning**, 🔊 (speak). While a show-all
-    toggle is on, the matching per-sentence button is disabled and shown pressed.
-    The revealed lines appear under the kana: romaji in a muted style, meaning in
-    the body font.
+  **Show all meanings**. The show-all buttons are toggles (`aria-pressed`).
+- **Text:** the whole passage is one `<p lang="ja">`, large (`--font-ja`, 1.5rem on
+  mobile, 1.75rem from 640 px). Sentences follow each other on the same line, and
+  each sentence is a `<span>` that can be selected. Every word token is a `<button>`;
+  tapping it toggles its romaji as `<ruby>` above and selects the sentence. While
+  *Show all romaji* is on, every word shows its ruby and tapping only selects.
+  Punctuation is plain text kept on the same line as the word before it (no-wrap
+  unit). With spacing on, word buttons are at least 44 × 44 px.
+- **Selected sentence:** a soft accent background, plus an accent bar under each
+  word (so the selection doesn't rely on colour alone).
+- **All meanings:** one paragraph under the text, with an accent border on the left.
+- **Sentence panel:** sticky above the bottom tab bar on mobile, and at the window
+  bottom on desktop, like the kana chart's start bar. With nothing selected it shows
+  a hint ("Tap a word or a sentence to check it here."). With a sentence selected:
+  ‹ "Sentence n of N" › (disabled at the ends), then **Romaji**, **Meaning**
+  (toggles, `aria-pressed`) and 🔊. Revealed romaji/meaning lines appear inside the
+  panel. Each sentence remembers what was revealed while the page is open.
 - End of the passage: **Mark as read** / **Read ✓ (undo)**, then **Next passage**
   (the next one in the same level, or the first of the next level).
-- Mobile (360 px): sentence text wraps freely. With spacing on, lines break between
+- Mobile (360 px): the paragraph wraps freely. With spacing on, lines break between
   words. With spacing off, a long sentence may break anywhere, which is normal for
   Japanese. Ruby romaji makes the line taller but never causes horizontal scrolling.
 - Keyboard: words and buttons are in normal tab order, and Enter/Space toggles them.
-  Shortcuts on the passage page: `r` = show all romaji, `m` = show all meanings,
-  `s` = toggle spacing. They are ignored while focus is in a text field (there are
+  Focusing a word selects its sentence. Shortcuts on the passage page: `←` / `→` =
+  previous / next sentence (the first press selects sentence 1), `r` = show all
+  romaji, `m` = show all meanings, `s` = toggle spacing. They are ignored while focus is in a text field (there are
   none today) or a modifier key is held. A one-line hint lists them; it is hidden
   on touch-only devices (`hover: none`).
 
@@ -260,7 +282,8 @@ New UI keys (`en.json` + `vi.json`):
 `lang="ja"`), `reading.sentences` ("{n} sentences"), `reading.readBadge`,
 `reading.spacing`, `reading.showAllRomaji`, `reading.showAllMeanings`,
 `reading.romaji`, `reading.meaning`, `reading.wordRomaji` ("Romaji for {word}"),
-`reading.sentenceN`, `reading.markRead`, `reading.markedRead`, `reading.next`,
+`reading.sentenceOf` ("Sentence {n} of {total}"), `reading.sentencePanel`,
+`reading.selectHint`, `reading.prevSentence`, `reading.nextSentence`, `reading.markRead`, `reading.markedRead`, `reading.next`,
 `reading.backToList`, `reading.reset`, `reading.resetConfirm`, `reading.loadError`,
 `reading.shortcuts`. Loading/retry/cancel reuse `common.*` and `practice.reset*`.
 
@@ -276,6 +299,10 @@ the same in both locales.
   (gzip 121.6 → 124.5 KB, +12 KB raw, about 1.5× the estimate: three pages, the
   card, the data hooks and the reading helpers). CSS 22.8 → 26.3 KB (gzip 4.9 →
   5.4 KB). The Kana home page loads the passages chunk to show the read count.
+  After the switch to one paragraph plus a sentence panel: main JS 412.7 KB (125.2 KB
+  gzip), CSS 27.3 KB (5.6 KB gzip). With 20 passages the lazy passages chunk is
+  52.4 KB (10.9 KB gzip). It is still loaded only by the reading screens and the
+  Kana home card.
 
 ## Accessibility
 
@@ -285,7 +312,13 @@ the same in both locales.
 - Word buttons: `aria-pressed` shows whether the romaji is revealed. Their
   accessible name is the kana itself (plus the romaji once revealed);
   `reading.wordRomaji` is only a `title` tooltip, so the label doesn't hide the
-  Japanese text. Each sentence `<li>` is labelled "Sentence n".
+  Japanese text.
+- The sentence panel is a labelled region ("Selected sentence"). Its "Sentence n of
+  N" label is `aria-live="polite"`, so moving the selection is announced. ‹ › have
+  `aria-label`s.
+- The sentence `<span>` is clickable only as a convenience for mouse/touch.
+  Keyboard users select a sentence by focusing a word or with ← →, so no
+  non-button element needs to be focusable.
 - Revealed lines are in the DOM only when shown (not hidden with CSS), so a screen
   reader doesn't give the answer away.
 - Colour is never the only signal (✓ text plus icon). With `prefers-reduced-motion`,
@@ -308,9 +341,11 @@ the same in both locales.
 - **Read marks outside `progress`.** This keeps `ItemProgress` meaning "answered a
   question" and avoids counting reading in the kana "known" totals.
 - **Many tab stops** (every word is a button). It is acceptable for short passages.
-  The sentence buttons come after the words in each block, matching the visual
-  order. The show-all shortcuts (`r`, `m`) let keyboard users skip the per-word
-  stops.
+  The sentence panel comes after the text, matching the visual order. The shortcuts
+  (`←` `→`, `r`, `m`) let keyboard users skip the per-word stops.
+- **Sentence panel vs per-sentence buttons in the text.** Buttons inside the text
+  would break the continuous paragraph. The sticky panel keeps the text clean, and
+  the checks stay within reach on a phone while scrolling.
 
 ## Verification
 
@@ -329,9 +364,12 @@ Automated (Vitest + RTL, harness exists):
 - `storage.test.ts`: v3 state migrates to v4 keeping progress and selections; corrupt
   `reading` fields fall back individually.
 - `reading.flows.test.tsx`: `/kana/reading` renders the list (not the chart's
-  not-found); tapping a word shows its romaji; the sentence **Romaji** button shows
-  that sentence's line only; **Show all romaji** shows every line; spacing toggle
-  persists across remount; **Mark as read** shows ✓ on the list; Vietnamese locale
+  not-found); the passage is one `lang="ja"` paragraph; tapping a word shows its
+  romaji and selects its sentence without revealing the sentence's romaji; the
+  panel's **Romaji** / **Meaning** reveal only the selected sentence, and › moves on
+  with that sentence's reveals hidden; **Show all romaji** puts ruby on every word
+  and **Show all meanings** shows the full translation; `r` and ← → work; spacing
+  toggle persists across remount; **Mark as read** shows ✓ on the list; Vietnamese locale
   shows Vietnamese titles/meanings; unknown ID → not-found.
 
 ## Manual checks
