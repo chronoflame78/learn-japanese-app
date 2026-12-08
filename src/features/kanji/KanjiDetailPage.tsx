@@ -10,7 +10,8 @@ import { loadKanjiStrokes } from "../../lib/strokes";
 import shared from "../../styles/page.module.css";
 import type { Kanji } from "../../types/kanji";
 import styles from "./KanjiDetailPage.module.css";
-import { HanViet, Readings } from "./Readings";
+import { ReadingRow } from "./ReadingRow";
+import { HanViet } from "./Readings";
 import { WithKanji } from "./WithKanji";
 
 export function KanjiDetailPage() {
@@ -59,11 +60,11 @@ function Detail({ index, k }: { index: KanjiIndex; k: Kanji }) {
             )}
             <dt>{t("kanji.onyomi")}</dt>
             <dd>
-              <Readings readings={k.onyomi} />
+              <ReadingRow readings={k.onyomi} />
             </dd>
             <dt>{t("kanji.kunyomi")}</dt>
             <dd>
-              <Readings readings={k.kunyomi} />
+              <ReadingRow readings={k.kunyomi} />
             </dd>
             <dt>{t("kanji.strokeCountLabel")}</dt>
             <dd>{t("kanji.strokes", { n: k.strokeCount })}</dd>

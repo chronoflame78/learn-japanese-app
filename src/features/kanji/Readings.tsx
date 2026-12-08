@@ -1,17 +1,27 @@
 import { splitOkurigana } from "../../lib/kanji";
+import { kanaToRomaji } from "../../lib/romaji";
 import styles from "./Readings.module.css";
 
-/** Readings with okurigana dimmed: た.べる → た(べる). */
-export function Readings({ readings }: { readings: string[] }) {
+/** Readings with okurigana dimmed: た.べる → た(べる). With `romaji`, each shows its romaji under it. */
+export function Readings({ readings, romaji = false }: { readings: string[]; romaji?: boolean }) {
   if (readings.length === 0) return <span aria-hidden="true">—</span>;
   return (
-    <ul className={styles.list} lang="ja">
+    <ul className={styles.list}>
       {readings.map((r) => {
         const { stem, okurigana } = splitOkurigana(r);
+        const latin = splitOkurigana(kanaToRomaji(r));
         return (
-          <li key={r}>
-            {stem}
-            {okurigana && <span className={styles.okurigana}>{okurigana}</span>}
+          <li key={r} className={romaji ? styles.withRomaji : undefined}>
+            <span lang="ja">
+              {stem}
+              {okurigana && <span className={styles.okurigana}>{okurigana}</span>}
+            </span>
+            {romaji && (
+              <span className={styles.romaji}>
+                {latin.stem}
+                {latin.okurigana && <span className={styles.okurigana}>{latin.okurigana}</span>}
+              </span>
+            )}
           </li>
         );
       })}

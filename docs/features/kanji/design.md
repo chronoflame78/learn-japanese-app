@@ -241,7 +241,10 @@ language), Hán Việt under it in the Vietnamese interface, source badges, stat
 Buttons to practise just this lesson (sets the selection to this lesson and starts).
 
 **Kanji detail** — big kanji + stroke-order animation (`StrokeOrder`), meaning,
-readings (on'yomi / kun'yomi with dimmed okurigana; Hán Việt in Vietnamese only),
+readings (on'yomi / kun'yomi with dimmed okurigana; Hán Việt in Vietnamese only;
+each reading row has a 🔊 button that reads all its readings and a **Romaji** toggle
+that shows Hepburn romaji under each reading, converted from the kana by
+`src/lib/romaji.ts` — not stored in the data, not remembered between visits),
 stroke count, sources ("Kanji book: lesson 3 · Vocabulary: lesson 1" as links), example
 words with furigana (`<ruby>`) and a 🔊 button each (reads the word), and
 previous/next kanji within the lesson.

@@ -79,6 +79,23 @@ describe("kanji detail", () => {
     expect(await screen.findByText(/Stroke 1 of 4/)).toBeInTheDocument();
   });
 
+  it("toggles romaji for on'yomi and kun'yomi separately", async () => {
+    renderApp(`/kanji/k/${encodeURIComponent("生")}`);
+    await screen.findByText("ショウ");
+    const [onToggle, kunToggle] = screen.getAllByRole("button", { name: "Romaji" });
+    if (!onToggle || !kunToggle) throw new Error("expected two romaji toggles");
+    expect(onToggle).toHaveAttribute("aria-pressed", "false");
+    expect(screen.queryByText("shō")).not.toBeInTheDocument();
+
+    await userEvent.click(onToggle);
+    expect(onToggle).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByText("shō")).toBeInTheDocument();
+    expect(screen.queryByText("nama")).not.toBeInTheDocument();
+
+    await userEvent.click(kunToggle);
+    expect(screen.getByText("nama")).toBeInTheDocument();
+  });
+
   it("shows not-found for an unknown kanji", async () => {
     renderApp(`/kanji/k/${encodeURIComponent("鬱")}`);
     expect(await screen.findByText("Page not found")).toBeInTheDocument();
