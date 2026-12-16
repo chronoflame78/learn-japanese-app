@@ -13,7 +13,10 @@ import { KanjiLessonPage } from "../features/kanji/KanjiLessonPage";
 import { KanjiDetailPage } from "../features/kanji/KanjiDetailPage";
 import { KanjiFlashcardsPage } from "../features/kanji/KanjiFlashcardsPage";
 import { KanjiQuizPage } from "../features/kanji/KanjiQuizPage";
-import { GrammarPage } from "../features/grammar/GrammarPage";
+import { GrammarHomePage } from "../features/grammar/GrammarHomePage";
+import { GrammarLevelPage } from "../features/grammar/GrammarLevelPage";
+import { GrammarPointPage } from "../features/grammar/GrammarPointPage";
+import { GrammarQuizPage } from "../features/grammar/GrammarQuizPage";
 import { SettingsPage } from "../features/settings/SettingsPage";
 
 export const routes: RouteObject[] = [
@@ -33,7 +36,10 @@ export const routes: RouteObject[] = [
       { path: "kanji/k/:kanji", element: <KanjiDetailPage /> },
       { path: "kanji/flashcards", element: <KanjiFlashcardsPage /> },
       { path: "kanji/quiz", element: <KanjiQuizPage /> },
-      { path: "grammar", element: <GrammarPage /> },
+      { path: "grammar", element: <GrammarHomePage /> },
+      { path: "grammar/quiz", element: <GrammarQuizPage /> },
+      { path: "grammar/p/:id", element: <GrammarPointPage /> },
+      { path: "grammar/:level", element: <GrammarLevelPage /> },
       { path: "settings", element: <SettingsPage /> },
       { path: "*", element: <NotFoundPage /> },
     ],

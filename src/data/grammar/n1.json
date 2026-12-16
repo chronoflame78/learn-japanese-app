@@ -1,0 +1,4387 @@
+[
+  {
+    "id": "grammar-wo-motte",
+    "level": "n1",
+    "pattern": "N を もって",
+    "meaning": {
+      "en": "by means of; as of (formal)",
+      "vi": "bằng; kể từ (trang trọng)"
+    },
+    "connection": {
+      "en": "Noun + を もって (を もちまして is humble)",
+      "vi": "Danh từ + を もって (を もちまして là khiêm nhường)"
+    },
+    "explanation": {
+      "short": {
+        "en": "Formal: marks a means (じつりょくを もって) or a time limit (ほんじつを もって しめきります).",
+        "vi": "Trang trọng: chỉ phương tiện (じつりょくを もって) hoặc mốc thời gian (ほんじつを もって しめきります)."
+      },
+      "long": {
+        "en": "As a time marker it announces an ending: これを もちまして かいを おわります. As a means it is stiffer than で.\n\nIt is typical of ceremonies, notices and official letters.",
+        "vi": "Khi chỉ thời điểm, nó thông báo sự kết thúc: これを もちまして かいを おわります. Khi chỉ phương tiện, nó cứng hơn で.\n\nĐặc trưng cho nghi lễ, thông báo và công văn."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{本日|ほんじつ}を もって {受付|うけつけ}を {終了|しゅうりょう}いたします。",
+        "meaning": {
+          "en": "Applications close as of today.",
+          "vi": "Kể từ hôm nay, chúng tôi ngừng tiếp nhận."
+        }
+      },
+      {
+        "ja": "{彼|かれ}は {誠意|せいい}を もって {謝罪|しゃざい}した。",
+        "meaning": {
+          "en": "He apologised with sincerity.",
+          "vi": "Anh ấy đã xin lỗi bằng tất cả thành ý."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "これ＿＿ もちまして、{式|しき}を {終|お}わります。",
+        "answer": "を",
+        "distractors": [
+          "に",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "With this, we conclude the ceremony.",
+          "vi": "Đến đây, xin kết thúc buổi lễ."
+        }
+      },
+      {
+        "ja": "{書面|しょめん}を ＿＿ ご{連絡|れんらく}いたします。",
+        "answer": "もって",
+        "distractors": [
+          "めぐって",
+          "へて",
+          "かぎりに"
+        ],
+        "meaning": {
+          "en": "We will notify you in writing.",
+          "vi": "Chúng tôi sẽ thông báo bằng văn bản."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-wo-kagiri-ni",
+    "level": "n1",
+    "pattern": "N を 限りに",
+    "meaning": {
+      "en": "as of (the last time); from … on no more",
+      "vi": "kể từ … (là lần cuối)"
+    },
+    "connection": {
+      "en": "Noun (time) + を かぎりに",
+      "vi": "Danh từ (thời gian) + を かぎりに"
+    },
+    "explanation": {
+      "short": {
+        "en": "Marks a point after which something stops: こんやを かぎりに、たばこを やめる.",
+        "vi": "Đánh dấu thời điểm mà sau đó việc gì đó chấm dứt: こんやを かぎりに、たばこを やめる."
+      },
+      "long": {
+        "en": "Common with きょう, こんかい, こんげつ. It often announces retirement, closure or a personal resolution.\n\nこえを かぎりに means “at the top of one's voice”.",
+        "vi": "Thường đi với きょう, こんかい, こんげつ. Hay dùng để thông báo nghỉ hưu, đóng cửa hoặc quyết tâm cá nhân.\n\nこえを かぎりに nghĩa là “gào hết cỡ”."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{今日|きょう}を {限|かぎ}りに、お{酒|さけ}を やめます。",
+        "meaning": {
+          "en": "From today, I'm giving up alcohol.",
+          "vi": "Kể từ hôm nay, tôi bỏ rượu."
+        }
+      },
+      {
+        "ja": "この {店|みせ}は {今月|こんげつ}を {限|かぎ}りに {閉店|へいてん}する。",
+        "meaning": {
+          "en": "This shop closes at the end of this month.",
+          "vi": "Cửa hàng này sẽ đóng cửa sau tháng này."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{今季|こんき}を ＿＿ {引退|いんたい}する ことに しました。",
+        "answer": "限りに",
+        "distractors": [
+          "限らず",
+          "限って",
+          "限る"
+        ],
+        "meaning": {
+          "en": "I've decided to retire at the end of this season.",
+          "vi": "Tôi quyết định giải nghệ sau mùa giải này."
+        }
+      },
+      {
+        "ja": "{今回|こんかい}＿＿ {限|かぎ}りに、{大会|たいかい}は {終了|しゅうりょう}と なります。",
+        "answer": "を",
+        "distractors": [
+          "に",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "The tournament will end with this edition.",
+          "vi": "Giải đấu sẽ kết thúc sau lần này."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-wo-hete",
+    "level": "n1",
+    "pattern": "N を 経て",
+    "meaning": {
+      "en": "after going through; via",
+      "vi": "trải qua; thông qua"
+    },
+    "connection": {
+      "en": "Noun + を へて",
+      "vi": "Danh từ + を へて"
+    },
+    "explanation": {
+      "short": {
+        "en": "Something is reached after passing a stage or place: きびしい しんさを へて、さいようが きまった.",
+        "vi": "Đạt được điều gì đó sau khi trải qua một giai đoạn hoặc địa điểm: きびしい しんさを へて、さいようが きまった."
+      },
+      "long": {
+        "en": "For places: ソウルを へて ペキンへ. For processes: ながい ぎろんを へて. It stresses the steps taken.\n\nIt is formal and written.",
+        "vi": "Với địa điểm: ソウルを へて ペキンへ. Với quá trình: ながい ぎろんを へて. Nhấn mạnh các bước đã trải qua.\n\nMang tính trang trọng, văn viết."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{三年|さんねん}の {準備期間|じゅんびきかん}を {経|へ}て、ついに {店|みせ}が {開|ひら}いた。",
+        "meaning": {
+          "en": "After three years of preparation, the shop finally opened.",
+          "vi": "Trải qua ba năm chuẩn bị, cuối cùng cửa hàng đã khai trương."
+        }
+      },
+      {
+        "ja": "この {飛行機|ひこうき}は {香港|ほんこん}を {経|へ}て {東京|とうきょう}に {向|む}かう。",
+        "meaning": {
+          "en": "This plane goes to Tokyo via Hong Kong.",
+          "vi": "Máy bay này đi Tokyo qua Hồng Kông."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{厳|きび}しい {審査|しんさ}を ＿＿、{代表|だいひょう}に {選|えら}ばれた。",
+        "answer": "経て",
+        "distractors": [
+          "もって",
+          "限りに",
+          "めぐって"
+        ],
+        "meaning": {
+          "en": "After a strict selection process, she was chosen as representative.",
+          "vi": "Trải qua vòng tuyển chọn khắt khe, cô ấy được chọn làm đại diện."
+        }
+      },
+      {
+        "ja": "{長|なが}い {議論|ぎろん}＿＿ {経|へ}て、{法案|ほうあん}が {成立|せいりつ}した。",
+        "answer": "を",
+        "distractors": [
+          "に",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "After long debate, the bill was passed.",
+          "vi": "Trải qua tranh luận dài, dự luật đã được thông qua."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-wo-yoginaku-sareru",
+    "level": "n1",
+    "pattern": "N を 余儀なく される",
+    "meaning": {
+      "en": "be forced to; have no choice but to",
+      "vi": "buộc phải; bị ép phải"
+    },
+    "connection": {
+      "en": "Noun (する-noun) + を よぎなく される",
+      "vi": "Danh từ (danh từ する) + を よぎなく される"
+    },
+    "explanation": {
+      "short": {
+        "en": "Circumstances force someone to do something: たいふうで、ちゅうしを よぎなく された.",
+        "vi": "Hoàn cảnh buộc ai đó phải làm gì: たいふうで、ちゅうしを よぎなく された."
+      },
+      "long": {
+        "en": "Common nouns: ちゅうし, へんこう, ひなん, たいがく, にゅういん. It is formal, used in news.\n\nThe active form を よぎなく させる means “forced (someone) to”.",
+        "vi": "Danh từ thường gặp: ちゅうし, へんこう, ひなん, たいがく, にゅういん. Mang tính trang trọng, dùng trong tin tức.\n\nDạng chủ động を よぎなく させる nghĩa là “buộc (ai đó) phải”."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{大雪|おおゆき}の ため、{試合|しあい}は {延期|えんき}を {余儀|よぎ}なく された。",
+        "meaning": {
+          "en": "Due to heavy snow, the match had to be postponed.",
+          "vi": "Do tuyết rơi dày, trận đấu buộc phải hoãn."
+        }
+      },
+      {
+        "ja": "{怪我|けが}で、{彼|かれ}は {引退|いんたい}を {余儀|よぎ}なく された。",
+        "meaning": {
+          "en": "Injury forced him to retire.",
+          "vi": "Vì chấn thương, anh ấy buộc phải giải nghệ."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{住民|じゅうみん}は {避難|ひなん}を {余儀|よぎ}なく ＿＿。",
+        "answer": "された",
+        "distractors": [
+          "させた",
+          "なった",
+          "できた"
+        ],
+        "meaning": {
+          "en": "Residents were forced to evacuate.",
+          "vi": "Người dân buộc phải sơ tán."
+        }
+      },
+      {
+        "ja": "{資金不足|しきんぶそく}で、{計画|けいかく}の {変更|へんこう}を ＿＿ された。",
+        "answer": "余儀なく",
+        "distractors": [
+          "禁じ得ず",
+          "限りに",
+          "ものともせず"
+        ],
+        "meaning": {
+          "en": "Lack of funds forced a change of plan.",
+          "vi": "Do thiếu vốn, kế hoạch buộc phải thay đổi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-wo-kinjienai",
+    "level": "n1",
+    "pattern": "N を 禁じ得ない",
+    "meaning": {
+      "en": "cannot help feeling",
+      "vi": "không kìm được (cảm xúc)"
+    },
+    "connection": {
+      "en": "Noun (emotion) + を きんじえない",
+      "vi": "Danh từ (cảm xúc) + を きんじえない"
+    },
+    "explanation": {
+      "short": {
+        "en": "A formal way to say an emotion wells up uncontrollably: どうじょうを きんじえない.",
+        "vi": "Cách trang trọng nói rằng cảm xúc trào dâng không kìm được: どうじょうを きんじえない."
+      },
+      "long": {
+        "en": "Typical nouns: いかり, おどろき, なみだ, どうじょう, いきどおり. It is stiff and written.\n\nCompare ずには いられない (more conversational).",
+        "vi": "Danh từ thường gặp: いかり, おどろき, なみだ, どうじょう, いきどおり. Rất cứng, văn viết.\n\nSo sánh với ずには いられない (mang tính hội thoại hơn)."
+      }
+    },
+    "related": [
+      "grammar-zu-ni-wa-irarenai"
+    ],
+    "examples": [
+      {
+        "ja": "{被害者|ひがいしゃ}の {話|はなし}を {聞|き}いて、{涙|なみだ}を {禁|きん}じ{得|え}なかった。",
+        "meaning": {
+          "en": "Hearing the victims' stories, I couldn't hold back tears.",
+          "vi": "Nghe câu chuyện của nạn nhân, tôi không kìm được nước mắt."
+        }
+      },
+      {
+        "ja": "その {無責任|むせきにん}な {発言|はつげん}には {怒|いか}りを {禁|きん}じ{得|え}ない。",
+        "meaning": {
+          "en": "I can't help feeling anger at that irresponsible remark.",
+          "vi": "Trước phát ngôn vô trách nhiệm đó, tôi không kìm được cơn giận."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{事故|じこ}の {知|し}らせに {驚|おどろ}きを ＿＿。",
+        "answer": "禁じ得ない",
+        "distractors": [
+          "余儀なくされる",
+          "限りにする",
+          "経てない"
+        ],
+        "meaning": {
+          "en": "I can't help being shocked by news of the accident.",
+          "vi": "Tôi không khỏi bàng hoàng trước tin tai nạn."
+        }
+      },
+      {
+        "ja": "{彼|かれ}の {境遇|きょうぐう}には {同情|どうじょう}＿＿ {禁|きん}じ{得|え}ない。",
+        "answer": "を",
+        "distractors": [
+          "に",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "I can't help feeling sympathy for his situation.",
+          "vi": "Tôi không khỏi thương cảm cho hoàn cảnh của anh ấy."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-wo-mono-tomo-sezu",
+    "level": "n1",
+    "pattern": "N を ものとも せず（に）",
+    "meaning": {
+      "en": "in defiance of; undaunted by",
+      "vi": "bất chấp; không hề nao núng trước"
+    },
+    "connection": {
+      "en": "Noun + を ものとも せず(に)",
+      "vi": "Danh từ + を ものとも せず(に)"
+    },
+    "explanation": {
+      "short": {
+        "en": "Someone overcomes a difficulty bravely: けがを ものとも せず、さいごまで たたかった.",
+        "vi": "Ai đó dũng cảm vượt qua khó khăn: けがを ものとも せず、さいごまで たたかった."
+      },
+      "long": {
+        "en": "It praises another person's courage; it isn't used about oneself. Typical nouns: きけん, はんたい, あくてんこう, しょうがい.\n\nCompare も かまわず (careless, not admiring).",
+        "vi": "Dùng để khen sự dũng cảm của người khác; không dùng cho bản thân. Danh từ thường gặp: きけん, はんたい, あくてんこう, しょうがい.\n\nSo sánh với も かまわず (cẩu thả, không mang ý khen)."
+      }
+    },
+    "related": [
+      "grammar-mo-kamawazu"
+    ],
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {周囲|しゅうい}の {反対|はんたい}を ものとも せず、{起業|きぎょう}した。",
+        "meaning": {
+          "en": "Undaunted by opposition around him, he started a company.",
+          "vi": "Bất chấp sự phản đối xung quanh, anh ấy đã khởi nghiệp."
+        }
+      },
+      {
+        "ja": "{選手|せんしゅ}たちは {悪天候|あくてんこう}を ものとも せずに {走|はし}り{抜|ぬ}いた。",
+        "meaning": {
+          "en": "The athletes ran to the end, undeterred by the bad weather.",
+          "vi": "Các vận động viên chạy đến cùng, bất chấp thời tiết xấu."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼女|かのじょ}は {病気|びょうき}を ものとも ＿＿、{舞台|ぶたい}に {立|た}った。",
+        "answer": "せず",
+        "distractors": [
+          "しない",
+          "されず",
+          "させず"
+        ],
+        "meaning": {
+          "en": "Undaunted by her illness, she went on stage.",
+          "vi": "Bất chấp bệnh tật, cô ấy vẫn bước lên sân khấu."
+        }
+      },
+      {
+        "ja": "{救助隊|きゅうじょたい}は {危険|きけん}＿＿ ものとも せず、{山|やま}に {入|はい}った。",
+        "answer": "を",
+        "distractors": [
+          "に",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "The rescue team entered the mountains, undeterred by the danger.",
+          "vi": "Đội cứu hộ bất chấp nguy hiểm, tiến vào núi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-wo-kawakiri-ni",
+    "level": "n1",
+    "pattern": "N を 皮切りに",
+    "meaning": {
+      "en": "starting with; beginning with",
+      "vi": "mở đầu bằng; bắt đầu từ"
+    },
+    "connection": {
+      "en": "Noun + を かわきりに (して) / を かわきりと して",
+      "vi": "Danh từ + を かわきりに (して) / を かわきりと して"
+    },
+    "explanation": {
+      "short": {
+        "en": "An event is the first of a series that then spreads: とうきょうを かわきりに、ぜんこく ツアーが はじまる.",
+        "vi": "Một sự kiện là bước đầu của chuỗi sự kiện lan rộng sau đó: とうきょうを かわきりに、ぜんこく ツアーが はじまる."
+      },
+      "long": {
+        "en": "The second part describes rapid expansion or a series of events. It is typical of tours, campaigns and business expansion.\n\nIt has a positive, energetic feel.",
+        "vi": "Vế sau mô tả sự mở rộng nhanh hoặc chuỗi sự kiện. Đặc trưng cho tour lưu diễn, chiến dịch và mở rộng kinh doanh.\n\nMang cảm giác tích cực, sôi nổi."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{大阪|おおさか}{公演|こうえん}を {皮切|かわき}りに、{全国|ぜんこく}{二十|にじゅう}{都市|とし}を {回|まわ}る。",
+        "meaning": {
+          "en": "Starting with Osaka, the tour will visit twenty cities nationwide.",
+          "vi": "Mở đầu bằng buổi diễn ở Osaka, đoàn sẽ đi qua hai mươi thành phố."
+        }
+      },
+      {
+        "ja": "{一号店|いちごうてん}の {成功|せいこう}を {皮切|かわき}りに、{店舗|てんぽ}を {次々|つぎつぎ}に {増|ふ}やした。",
+        "meaning": {
+          "en": "Starting with the success of the first shop, they opened one branch after another.",
+          "vi": "Bắt đầu từ thành công của cửa hàng đầu tiên, họ liên tục mở thêm chi nhánh."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼|かれ}の {発言|はつげん}を ＿＿、{次々|つぎつぎ}と {意見|いけん}が {出|で}た。",
+        "answer": "皮切りに",
+        "distractors": [
+          "限りに",
+          "経て",
+          "もって"
+        ],
+        "meaning": {
+          "en": "Starting with his remark, opinions came out one after another.",
+          "vi": "Mở đầu bằng phát biểu của anh ấy, ý kiến liên tục được đưa ra."
+        }
+      },
+      {
+        "ja": "{来月|らいげつ}の {札幌|さっぽろ}＿＿ {皮切|かわき}りに、{全国|ぜんこく}で {販売|はんばい}を {開始|かいし}する。",
+        "answer": "を",
+        "distractors": [
+          "に",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "Starting in Sapporo next month, sales will begin nationwide.",
+          "vi": "Bắt đầu từ Sapporo tháng sau, sẽ bán trên toàn quốc."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-wo-yoso-ni",
+    "level": "n1",
+    "pattern": "N を よそに",
+    "meaning": {
+      "en": "ignoring; paying no attention to",
+      "vi": "mặc kệ; phớt lờ"
+    },
+    "connection": {
+      "en": "Noun + を よそに",
+      "vi": "Danh từ + を よそに"
+    },
+    "explanation": {
+      "short": {
+        "en": "Someone acts with no regard for others' feelings or a situation: おやの しんぱいを よそに、かれは あそんで いる.",
+        "vi": "Ai đó hành động mà không màng đến cảm xúc của người khác hoặc tình hình: おやの しんぱいを よそに、かれは あそんで いる."
+      },
+      "long": {
+        "en": "Typical nouns: しんぱい, はんたい, きたい, ふあん, こんらん. It usually implies criticism.\n\nIt describes others, not oneself.",
+        "vi": "Danh từ thường gặp: しんぱい, はんたい, きたい, ふあん, こんらん. Thường hàm ý phê phán.\n\nDùng để mô tả người khác, không dùng cho bản thân."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{家族|かぞく}の {心配|しんぱい}を よそに、{彼|かれ}は {一人|ひとり}で {冬山|ふゆやま}に {登|のぼ}った。",
+        "meaning": {
+          "en": "Ignoring his family's worries, he climbed the winter mountain alone.",
+          "vi": "Mặc kệ gia đình lo lắng, anh ấy một mình leo núi mùa đông."
+        }
+      },
+      {
+        "ja": "{住民|じゅうみん}の {反対|はんたい}を よそに、{工事|こうじ}が {始|はじ}まった。",
+        "meaning": {
+          "en": "Construction began despite residents' opposition.",
+          "vi": "Bất chấp sự phản đối của người dân, công trình đã khởi công."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{周囲|しゅうい}の {期待|きたい}を ＿＿、{彼|かれ}は {進学|しんがく}しなかった。",
+        "answer": "よそに",
+        "distractors": [
+          "もって",
+          "経て",
+          "皮切りに"
+        ],
+        "meaning": {
+          "en": "Ignoring everyone's expectations, he didn't go on to university.",
+          "vi": "Phớt lờ kỳ vọng của mọi người, anh ấy không học lên."
+        }
+      },
+      {
+        "ja": "{親|おや}の {不安|ふあん}＿＿ よそに、{子|こ}どもは {元気|げんき}に {出発|しゅっぱつ}した。",
+        "answer": "を",
+        "distractors": [
+          "に",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "Paying no heed to the parents' anxiety, the child set off cheerfully.",
+          "vi": "Mặc kệ nỗi lo của bố mẹ, đứa trẻ hớn hở lên đường."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ni-hikikae",
+    "level": "n1",
+    "pattern": "N に 引き換え",
+    "meaning": {
+      "en": "in contrast to; whereas",
+      "vi": "trái ngược với; so với"
+    },
+    "connection": {
+      "en": "Noun / plain form + の + に ひきかえ",
+      "vi": "Danh từ / thể thông thường + の + に ひきかえ"
+    },
+    "explanation": {
+      "short": {
+        "en": "Contrasts two things sharply, often with the speaker's evaluation: あには まじめなのに ひきかえ、おとうとは なまけものだ.",
+        "vi": "Đối lập rõ rệt hai sự việc, thường kèm đánh giá của người nói: あには まじめなのに ひきかえ、おとうとは なまけものだ."
+      },
+      "long": {
+        "en": "It is subjective: one side is praised and the other criticised. それに ひきかえ at the start of a sentence means “by contrast”.\n\nCompare に たいして (neutral contrast).",
+        "vi": "Mang tính chủ quan: một bên được khen, bên kia bị chê. それに ひきかえ ở đầu câu nghĩa là “trái lại”.\n\nSo sánh với に たいして (đối lập trung lập)."
+      }
+    },
+    "related": [
+      "grammar-ni-taishite"
+    ],
+    "examples": [
+      {
+        "ja": "{去年|きょねん}の {猛暑|もうしょ}に {引|ひ}き{換|か}え、{今年|ことし}の {夏|なつ}は {涼|すず}しい。",
+        "meaning": {
+          "en": "In contrast to last year's heatwave, this summer is cool.",
+          "vi": "Trái ngược với cái nóng gay gắt năm ngoái, hè năm nay mát mẻ."
+        }
+      },
+      {
+        "ja": "{姉|あね}が {社交的|しゃこうてき}なのに {引|ひ}き{換|か}え、{妹|いもうと}は {人見知|ひとみし}りだ。",
+        "meaning": {
+          "en": "Whereas the older sister is outgoing, the younger is shy.",
+          "vi": "Trái với người chị hòa đồng, cô em lại nhút nhát."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{前|まえ}の {部長|ぶちょう}に ＿＿、{今度|こんど}の {部長|ぶちょう}は {話|はな}しやすい。",
+        "answer": "引き換え",
+        "distractors": [
+          "即して",
+          "かこつけて",
+          "堪えて"
+        ],
+        "meaning": {
+          "en": "Unlike the previous manager, the new one is easy to talk to.",
+          "vi": "Trái với trưởng phòng cũ, trưởng phòng mới dễ nói chuyện."
+        }
+      },
+      {
+        "ja": "{兄|あに}が {優秀|ゆうしゅう}な＿＿に {引|ひ}き{換|か}え、{僕|ぼく}は {平凡|へいぼん}だ。",
+        "answer": "の",
+        "distractors": [
+          "わけ",
+          "はず",
+          "ため"
+        ],
+        "meaning": {
+          "en": "Whereas my brother is brilliant, I'm ordinary.",
+          "vi": "Trái với anh trai xuất sắc, tôi chỉ bình thường."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ni-sokushite",
+    "level": "n1",
+    "pattern": "N に 即して",
+    "meaning": {
+      "en": "in accordance with; in line with (facts, rules)",
+      "vi": "theo đúng; phù hợp với (thực tế, quy định)"
+    },
+    "connection": {
+      "en": "Noun + に そくして / に そくした + noun",
+      "vi": "Danh từ + に そくして / に そくした + danh từ"
+    },
+    "explanation": {
+      "short": {
+        "en": "Acting in close accordance with facts or rules: じじつに そくして はんだんする.",
+        "vi": "Hành động sát với thực tế hoặc quy định: じじつに そくして はんだんする."
+      },
+      "long": {
+        "en": "Typical nouns: じじつ, じったい, げんじょう, ほうりつ, きそく. It is formal and stresses fitting reality closely.\n\nCompare に そって and に もとづいて.",
+        "vi": "Danh từ thường gặp: じじつ, じったい, げんじょう, ほうりつ, きそく. Mang tính trang trọng, nhấn mạnh sự sát với thực tế.\n\nSo sánh với に そって và に もとづいて."
+      }
+    },
+    "related": [
+      "grammar-ni-sotte",
+      "grammar-ni-motozuite"
+    ],
+    "examples": [
+      {
+        "ja": "{現状|げんじょう}に {即|そく}して {計画|けいかく}を {見直|みなお}す {必要|ひつよう}が ある。",
+        "meaning": {
+          "en": "We need to revise the plan in line with the current situation.",
+          "vi": "Cần xem xét lại kế hoạch cho phù hợp với tình hình hiện tại."
+        }
+      },
+      {
+        "ja": "{法律|ほうりつ}に {即|そく}して {処分|しょぶん}が {決|き}められた。",
+        "meaning": {
+          "en": "The penalty was decided in accordance with the law.",
+          "vi": "Hình thức xử lý được quyết định theo đúng pháp luật."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{実態|じったい}に ＿＿ {対策|たいさく}を {考|かんが}えるべきだ。",
+        "answer": "即した",
+        "distractors": [
+          "即しての",
+          "即するに",
+          "即せ"
+        ],
+        "meaning": {
+          "en": "We should consider measures that fit the actual situation.",
+          "vi": "Nên suy nghĩ biện pháp phù hợp với thực tế."
+        }
+      },
+      {
+        "ja": "{事実|じじつ}＿＿ {即|そく}して {報道|ほうどう}する。",
+        "answer": "に",
+        "distractors": [
+          "を",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "Report in accordance with the facts.",
+          "vi": "Đưa tin đúng với sự thật."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ni-kotsukete",
+    "level": "n1",
+    "pattern": "N に かこつけて",
+    "meaning": {
+      "en": "using … as an excuse",
+      "vi": "lấy cớ; mượn cớ"
+    },
+    "connection": {
+      "en": "Noun + に かこつけて",
+      "vi": "Danh từ + に かこつけて"
+    },
+    "explanation": {
+      "short": {
+        "en": "Using something as a pretext for what you really want to do: しゅっちょうに かこつけて、かんこうした.",
+        "vi": "Lấy một việc làm cớ để làm điều thật sự muốn: しゅっちょうに かこつけて、かんこうした."
+      },
+      "long": {
+        "en": "The reason given is not the true one. Common: しごと, びょうき, あめ, ようじ. It often carries criticism.\n\nCompare を こうじつに (as a pretext).",
+        "vi": "Lý do đưa ra không phải lý do thật. Thường gặp: しごと, びょうき, あめ, ようじ. Thường mang sắc thái phê phán.\n\nSo sánh với を こうじつに (lấy làm cớ)."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{父|ちち}は {接待|せったい}に かこつけて、{毎晩|まいばん} {飲|の}み{歩|ある}いて いる。",
+        "meaning": {
+          "en": "Using client entertaining as an excuse, my father goes drinking every night.",
+          "vi": "Bố tôi lấy cớ tiếp khách để tối nào cũng đi nhậu."
+        }
+      },
+      {
+        "ja": "{体調|たいちょう}{不良|ふりょう}に かこつけて、{面倒|めんどう}な {会議|かいぎ}を {休|やす}んだ。",
+        "meaning": {
+          "en": "Claiming to be unwell, he skipped the tiresome meeting.",
+          "vi": "Mượn cớ không khỏe, anh ta nghỉ cuộc họp phiền phức."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{出張|しゅっちょう}に ＿＿、{温泉|おんせん}を {楽|たの}しんだ。",
+        "answer": "かこつけて",
+        "distractors": [
+          "引き換え",
+          "即して",
+          "堪えて"
+        ],
+        "meaning": {
+          "en": "Using a business trip as an excuse, he enjoyed the hot springs.",
+          "vi": "Mượn cớ đi công tác để tận hưởng suối nước nóng."
+        }
+      },
+      {
+        "ja": "{雨|あめ}＿＿ かこつけて、{練習|れんしゅう}を さぼった。",
+        "answer": "に",
+        "distractors": [
+          "を",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "I used the rain as an excuse to skip practice.",
+          "vi": "Lấy cớ trời mưa để trốn tập."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ni-taenai",
+    "level": "n1",
+    "pattern": "〜に 堪えない",
+    "meaning": {
+      "en": "too … to bear; deeply (feeling)",
+      "vi": "không đáng / không chịu nổi; vô cùng (cảm xúc)"
+    },
+    "connection": {
+      "en": "Verb dictionary form + に たえない (みる, きく, よむ); noun (emotion) + に たえない",
+      "vi": "Động từ thể từ điển + に たえない (みる, きく, よむ); danh từ (cảm xúc) + に たえない"
+    },
+    "explanation": {
+      "short": {
+        "en": "Two uses: something is too awful to watch or hear (みるに たえない), and very formal strong feelings (かんしゃに たえない).",
+        "vi": "Hai cách dùng: thứ gì đó tệ đến mức không xem/nghe nổi (みるに たえない), và cảm xúc mạnh trang trọng (かんしゃに たえない)."
+      },
+      "long": {
+        "en": "With verbs it is critical: きくに たえない わるくち. With emotion nouns (かんしゃ, よろこび, かなしみ) it is a very formal expression in speeches.\n\nCompare に たえる (worth …ing).",
+        "vi": "Với động từ mang tính phê phán: きくに たえない わるくち. Với danh từ cảm xúc (かんしゃ, よろこび, かなしみ) là cách nói rất trang trọng trong phát biểu.\n\nSo sánh với に たえる (đáng để …)."
+      }
+    },
+    "related": [
+      "grammar-ni-taeru"
+    ],
+    "examples": [
+      {
+        "ja": "{事故|じこ}{現場|げんば}は {見|み}るに {堪|た}えない {状態|じょうたい}だった。",
+        "meaning": {
+          "en": "The accident scene was too terrible to look at.",
+          "vi": "Hiện trường tai nạn thảm khốc đến mức không thể nhìn nổi."
+        }
+      },
+      {
+        "ja": "{皆様|みなさま}の ご{支援|しえん}に、{感謝|かんしゃ}に {堪|た}えません。",
+        "meaning": {
+          "en": "I am deeply grateful for everyone's support.",
+          "vi": "Tôi vô cùng biết ơn sự ủng hộ của mọi người."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼|かれ}の {悪口|わるぐち}は {聞|き}くに ＿＿。",
+        "answer": "堪えない",
+        "distractors": [
+          "値する",
+          "足る",
+          "及ぶ"
+        ],
+        "meaning": {
+          "en": "His insults are unbearable to listen to.",
+          "vi": "Những lời nói xấu của anh ta nghe không lọt tai."
+        }
+      },
+      {
+        "ja": "{恩師|おんし}の {訃報|ふほう}に {接|せっ}し、{悲|かな}しみ＿＿ {堪|た}えない。",
+        "answer": "に",
+        "distractors": [
+          "を",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "On hearing of my mentor's death, I am overcome with grief.",
+          "vi": "Nghe tin thầy qua đời, tôi đau buồn khôn xiết."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ni-taeru",
+    "level": "n1",
+    "pattern": "V る に 堪える",
+    "meaning": {
+      "en": "worth …ing; able to withstand",
+      "vi": "đáng để; chịu được"
+    },
+    "connection": {
+      "en": "Verb dictionary form / noun + に たえる",
+      "vi": "Động từ thể từ điển / danh từ + に たえる"
+    },
+    "explanation": {
+      "short": {
+        "en": "Something has enough quality to be worth doing: よむに たえる さくひん (a work worth reading).",
+        "vi": "Thứ gì đó đủ chất lượng để đáng làm: よむに たえる さくひん (tác phẩm đáng đọc)."
+      },
+      "long": {
+        "en": "Common verbs: よむ, みる, きく, かんしょうする. With nouns it also means “withstand”: じしんに たえる たてもの.\n\nIt is formal and evaluative.",
+        "vi": "Động từ thường gặp: よむ, みる, きく, かんしょうする. Với danh từ còn nghĩa là “chịu được”: じしんに たえる たてもの.\n\nMang tính trang trọng, mang ý đánh giá."
+      }
+    },
+    "related": [
+      "grammar-ni-taenai"
+    ],
+    "examples": [
+      {
+        "ja": "これは {大人|おとな}の {鑑賞|かんしょう}に {堪|た}える {絵本|えほん}だ。",
+        "meaning": {
+          "en": "This is a picture book worthy of adult appreciation.",
+          "vi": "Đây là cuốn truyện tranh đáng để người lớn thưởng thức."
+        }
+      },
+      {
+        "ja": "{大|おお}きな {地震|じしん}に {堪|た}える {建物|たてもの}を {設計|せっけい}する。",
+        "meaning": {
+          "en": "Design buildings that can withstand big earthquakes.",
+          "vi": "Thiết kế những tòa nhà chịu được động đất lớn."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{学生|がくせい}の {作品|さくひん}だが、{十分|じゅうぶん} {読|よ}むに ＿＿ {内容|ないよう}だ。",
+        "answer": "堪える",
+        "distractors": [
+          "堪えない",
+          "足らない",
+          "及ばない"
+        ],
+        "meaning": {
+          "en": "It's a student's work, but well worth reading.",
+          "vi": "Tuy là tác phẩm của sinh viên nhưng nội dung rất đáng đọc."
+        }
+      },
+      {
+        "ja": "{専門家|せんもんか}の {批評|ひひょう}＿＿ {堪|た}える {研究|けんきゅう}だ。",
+        "answer": "に",
+        "distractors": [
+          "を",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "It's research that can stand up to expert criticism.",
+          "vi": "Đây là nghiên cứu chịu được sự phê bình của chuyên gia."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ni-atai-suru",
+    "level": "n1",
+    "pattern": "〜に 値する",
+    "meaning": {
+      "en": "worthy of; deserve",
+      "vi": "đáng; xứng đáng"
+    },
+    "connection": {
+      "en": "Verb dictionary form / noun + に あたいする",
+      "vi": "Động từ thể từ điển / danh từ + に あたいする"
+    },
+    "explanation": {
+      "short": {
+        "en": "Something deserves a certain evaluation: かれの どりょくは しょうさんに あたいする.",
+        "vi": "Điều gì đó xứng đáng với một sự đánh giá: かれの どりょくは しょうさんに あたいする."
+      },
+      "long": {
+        "en": "Common: そんけい, しょうさん, ちゅうもく, いっけん (one look), よむ. The negative に あたいしない means “not worth”.\n\nIt is formal.",
+        "vi": "Thường gặp: そんけい, しょうさん, ちゅうもく, いっけん (một lần xem), よむ. Phủ định に あたいしない nghĩa là “không đáng”.\n\nMang tính trang trọng."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{彼女|かのじょ}の {勇気|ゆうき}ある {行動|こうどう}は {称賛|しょうさん}に {値|あたい}する。",
+        "meaning": {
+          "en": "Her brave action deserves praise.",
+          "vi": "Hành động dũng cảm của cô ấy xứng đáng được khen ngợi."
+        }
+      },
+      {
+        "ja": "この {美術館|びじゅつかん}は {一見|いっけん}に {値|あたい}する。",
+        "meaning": {
+          "en": "This museum is worth a visit.",
+          "vi": "Bảo tàng này đáng để ghé xem một lần."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "その {意見|いけん}は {検討|けんとう}に ＿＿。",
+        "answer": "値する",
+        "distractors": [
+          "値しての",
+          "値すれ",
+          "値しよう"
+        ],
+        "meaning": {
+          "en": "That opinion is worth considering.",
+          "vi": "Ý kiến đó đáng để xem xét."
+        }
+      },
+      {
+        "ja": "{彼|かれ}の {言葉|ことば}は {信用|しんよう}＿＿ {値|あたい}しない。",
+        "answer": "に",
+        "distractors": [
+          "を",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "His words are not worth trusting.",
+          "vi": "Lời anh ta nói không đáng tin."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ni-tarinai",
+    "level": "n1",
+    "pattern": "〜に 足りない／に 足る",
+    "meaning": {
+      "en": "not worth; trivial / worthy of",
+      "vi": "không đáng / đáng để"
+    },
+    "connection": {
+      "en": "Verb dictionary form / noun + に たりない / に たる",
+      "vi": "Động từ thể từ điển / danh từ + に たりない / に たる"
+    },
+    "explanation": {
+      "short": {
+        "en": "に たりない: not worth bothering about (おそれるに たりない). に たる: worthy (しんらいするに たる ひと).",
+        "vi": "に たりない: không đáng bận tâm (おそれるに たりない). に たる: đáng (しんらいするに たる ひと)."
+      },
+      "long": {
+        "en": "Common: とるに たりない (trivial), おどろくに たりない (not surprising), しんらいに たる.\n\nBoth are formal and written.",
+        "vi": "Thường gặp: とるに たりない (vặt vãnh), おどろくに たりない (chẳng có gì lạ), しんらいに たる.\n\nCả hai đều trang trọng, văn viết."
+      }
+    },
+    "related": [
+      "grammar-ni-atai-suru"
+    ],
+    "examples": [
+      {
+        "ja": "そんな {取|と}るに {足|た}りない ことで {悩|なや}む {必要|ひつよう}は ない。",
+        "meaning": {
+          "en": "No need to worry about something so trivial.",
+          "vi": "Không cần phải phiền não vì chuyện vặt vãnh như thế."
+        }
+      },
+      {
+        "ja": "{彼|かれ}は {信頼|しんらい}するに {足|た}る {人物|じんぶつ}だ。",
+        "meaning": {
+          "en": "He is a person worthy of trust.",
+          "vi": "Anh ấy là người đáng tin cậy."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{相手|あいて}は {弱|よわ}い。{恐|おそ}れるに ＿＿。",
+        "answer": "足りない",
+        "distractors": [
+          "堪える",
+          "値する",
+          "限る"
+        ],
+        "meaning": {
+          "en": "The opponent is weak – nothing to fear.",
+          "vi": "Đối thủ yếu. Không có gì đáng sợ."
+        }
+      },
+      {
+        "ja": "{満足|まんぞく}に ＿＿ {結果|けっか}が {得|え}られた。",
+        "answer": "足る",
+        "distractors": [
+          "足りない",
+          "堪えない",
+          "過ぎない"
+        ],
+        "meaning": {
+          "en": "We got a satisfactory result.",
+          "vi": "Đã đạt được kết quả đáng hài lòng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ni-wa-oyobanai",
+    "level": "n1",
+    "pattern": "V る には 及ばない",
+    "meaning": {
+      "en": "there's no need to",
+      "vi": "không cần phải"
+    },
+    "connection": {
+      "en": "Verb dictionary form / noun + には およばない",
+      "vi": "Động từ thể từ điển / danh từ + には およばない"
+    },
+    "explanation": {
+      "short": {
+        "en": "A polite, formal “no need”: わざわざ くるには およばない.",
+        "vi": "“Không cần” lịch sự, trang trọng: わざわざ くるには およばない."
+      },
+      "long": {
+        "en": "It is used to spare someone trouble: しんぱいするには およびません. それには およばない = “that won't be necessary”.\n\nに およばない (without は) can also mean “not as good as”.",
+        "vi": "Dùng để miễn cho ai đó khỏi phiền: しんぱいするには およびません. それには およばない = “việc đó không cần đâu”.\n\nに およばない (không có は) còn nghĩa là “không bằng”."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{簡単|かんたん}な {手術|しゅじゅつ}ですから、ご{心配|しんぱい}には {及|およ}びません。",
+        "meaning": {
+          "en": "It's a simple operation, so there's no need to worry.",
+          "vi": "Ca phẫu thuật đơn giản nên không cần lo lắng."
+        }
+      },
+      {
+        "ja": "わざわざ {届|とど}けて いただくには {及|およ}びません。",
+        "meaning": {
+          "en": "There's no need to go to the trouble of delivering it.",
+          "vi": "Không cần phải mất công mang đến đâu ạ."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{遠|とお}いですから、{駅|えき}まで {迎|むか}えに {来|く}る＿＿ {及|およ}びません。",
+        "answer": "には",
+        "distractors": [
+          "では",
+          "とは",
+          "にも"
+        ],
+        "meaning": {
+          "en": "It's far, so there's no need to come and meet me at the station.",
+          "vi": "Xa lắm nên không cần ra ga đón đâu."
+        }
+      },
+      {
+        "ja": "{謝|あやま}るには ＿＿。{誰|だれ}の せいでも ないよ。",
+        "answer": "及ばない",
+        "distractors": [
+          "足る",
+          "堪える",
+          "値する"
+        ],
+        "meaning": {
+          "en": "No need to apologise. It's nobody's fault.",
+          "vi": "Không cần xin lỗi. Chẳng phải lỗi của ai cả."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ya-ina-ya",
+    "level": "n1",
+    "pattern": "V る や 否や",
+    "meaning": {
+      "en": "no sooner … than; the instant",
+      "vi": "vừa mới … thì ngay lập tức"
+    },
+    "connection": {
+      "en": "Verb dictionary form + や いなや / や",
+      "vi": "Động từ thể từ điển + や いなや / や"
+    },
+    "explanation": {
+      "short": {
+        "en": "A second event happens immediately after the first: ベルが なる や いなや、こどもたちは とびだした.",
+        "vi": "Sự việc thứ hai xảy ra ngay sau sự việc thứ nhất: ベルが なる や いなや、こどもたちは とびだした."
+      },
+      "long": {
+        "en": "It is literary and describes past events. The second part is not the speaker's intention or a request.\n\nSimilar: が はやいか, とたん, なり.",
+        "vi": "Mang tính văn chương, mô tả sự việc trong quá khứ. Vế sau không phải ý định của người nói hay lời nhờ.\n\nTương tự: が はやいか, とたん, なり."
+      }
+    },
+    "related": [
+      "grammar-ga-hayai-ka",
+      "grammar-nari",
+      "grammar-totan"
+    ],
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {家|いえ}に {着|つ}く や {否|いな}や、ベッドに {倒|たお}れ{込|こ}んだ。",
+        "meaning": {
+          "en": "The moment he got home, he collapsed onto the bed.",
+          "vi": "Vừa về đến nhà, anh ấy đã đổ vật xuống giường."
+        }
+      },
+      {
+        "ja": "{新商品|しんしょうひん}は {発売|はつばい}される や {否|いな}や、{売|う}り{切|き}れた。",
+        "meaning": {
+          "en": "The new product sold out the instant it went on sale.",
+          "vi": "Sản phẩm mới vừa được bán ra đã hết sạch."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{電車|でんしゃ}の ドアが {開|ひら}く や ＿＿、{乗客|じょうきゃく}が {降|お}りて きた。",
+        "answer": "否や",
+        "distractors": [
+          "まいや",
+          "ならや",
+          "とてや"
+        ],
+        "meaning": {
+          "en": "The moment the train doors opened, the passengers poured out.",
+          "vi": "Cửa tàu vừa mở, hành khách đã ùa ra."
+        }
+      },
+      {
+        "ja": "{彼女|かのじょ}は {知|し}らせを {聞|き}く＿＿ {否|いな}や、{泣|な}き{出|だ}した。",
+        "answer": "や",
+        "distractors": [
+          "か",
+          "と",
+          "が"
+        ],
+        "meaning": {
+          "en": "She burst into tears the instant she heard the news.",
+          "vi": "Vừa nghe tin, cô ấy đã òa khóc."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ga-hayai-ka",
+    "level": "n1",
+    "pattern": "V る が 早いか",
+    "meaning": {
+      "en": "as soon as; no sooner than",
+      "vi": "vừa … là đã"
+    },
+    "connection": {
+      "en": "Verb dictionary form + が はやいか",
+      "vi": "Động từ thể từ điển + が はやいか"
+    },
+    "explanation": {
+      "short": {
+        "en": "Describes two actions happening almost at the same moment: かれは かねを うけとるが はやいか、はしりさった.",
+        "vi": "Mô tả hai hành động xảy ra gần như cùng lúc: かれは かねを うけとるが はやいか、はしりさった."
+      },
+      "long": {
+        "en": "It is literary, used in narration for past events. It stresses how fast the second action follows.\n\nIt isn't used with the speaker's own will or requests.",
+        "vi": "Mang tính văn chương, dùng trong tường thuật sự việc quá khứ. Nhấn mạnh hành động thứ hai đến nhanh đến mức nào.\n\nKhông dùng cho ý chí của người nói hay lời nhờ."
+      }
+    },
+    "related": [
+      "grammar-ya-ina-ya"
+    ],
+    "examples": [
+      {
+        "ja": "{息子|むすこ}は {学校|がっこう}から {帰|かえ}るが {早|はや}いか、{遊|あそ}びに {出|で}かけた。",
+        "meaning": {
+          "en": "My son went out to play as soon as he got home from school.",
+          "vi": "Con trai vừa đi học về là đã chạy đi chơi."
+        }
+      },
+      {
+        "ja": "{犬|いぬ}は {餌|えさ}を {見|み}るが {早|はや}いか、{飛|と}びついた。",
+        "meaning": {
+          "en": "The dog pounced on the food the moment it saw it.",
+          "vi": "Con chó vừa thấy thức ăn là đã lao tới."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼|かれ}は {給料|きゅうりょう}を もらうが ＿＿、{全部|ぜんぶ} {使|つか}って しまった。",
+        "answer": "早いか",
+        "distractors": [
+          "速いか",
+          "早くて",
+          "早いと"
+        ],
+        "meaning": {
+          "en": "He spent his entire salary the moment he got it.",
+          "vi": "Anh ta vừa lĩnh lương là đã tiêu sạch."
+        }
+      },
+      {
+        "ja": "{授業|じゅぎょう}が {終|お}わる＿＿ {早|はや}いか、{学生|がくせい}たちは {教室|きょうしつ}を {出|で}た。",
+        "answer": "が",
+        "distractors": [
+          "を",
+          "に",
+          "の"
+        ],
+        "meaning": {
+          "en": "As soon as class ended, the students left the room.",
+          "vi": "Giờ học vừa kết thúc là sinh viên đã ra khỏi lớp."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-nari",
+    "level": "n1",
+    "pattern": "V る なり",
+    "meaning": {
+      "en": "as soon as; the moment (and suddenly)",
+      "vi": "vừa … liền"
+    },
+    "connection": {
+      "en": "Verb dictionary form + なり",
+      "vi": "Động từ thể từ điển + なり"
+    },
+    "explanation": {
+      "short": {
+        "en": "Right after an action, the same person does something unexpected: かれは へやに はいる なり、どなりはじめた.",
+        "vi": "Ngay sau một hành động, cùng người đó làm điều bất ngờ: かれは へやに はいる なり、どなりはじめた."
+      },
+      "long": {
+        "en": "Both actions share the same subject (a third person) and it's used for past events. た + なり means “and stayed that way”: でかけた なり もどらない.\n\nSimilar: や いなや, とたん.",
+        "vi": "Hai hành động có cùng chủ ngữ (ngôi thứ ba) và dùng cho sự việc quá khứ. た + なり nghĩa là “rồi cứ thế”: でかけた なり もどらない.\n\nTương tự: や いなや, とたん."
+      }
+    },
+    "related": [
+      "grammar-ya-ina-ya"
+    ],
+    "examples": [
+      {
+        "ja": "{父|ちち}は {電話|でんわ}を {切|き}る なり、{家|いえ}を {飛|と}び{出|だ}した。",
+        "meaning": {
+          "en": "My father rushed out of the house the moment he hung up.",
+          "vi": "Bố vừa cúp máy là lao ra khỏi nhà."
+        }
+      },
+      {
+        "ja": "{彼女|かのじょ}は {私|わたし}の {顔|かお}を {見|み}る なり、{笑|わら}い{出|だ}した。",
+        "meaning": {
+          "en": "She burst out laughing as soon as she saw my face.",
+          "vi": "Cô ấy vừa nhìn mặt tôi là phá lên cười."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼|かれ}は {一口|ひとくち} {飲|の}む ＿＿、{顔|かお}を しかめた。",
+        "answer": "なり",
+        "distractors": [
+          "ながら",
+          "つつ",
+          "ついで"
+        ],
+        "meaning": {
+          "en": "He grimaced the moment he took a sip.",
+          "vi": "Anh ấy vừa uống một ngụm là nhăn mặt."
+        }
+      },
+      {
+        "ja": "{娘|むすめ}は {部屋|へや}に {入|はい}る なり、ベッドに {倒|たお}れ＿＿。",
+        "answer": "込んだ",
+        "distractors": [
+          "込もう",
+          "込みたい",
+          "込みなさい"
+        ],
+        "meaning": {
+          "en": "My daughter flopped onto the bed as soon as she entered her room.",
+          "vi": "Con gái vừa vào phòng là đổ vật xuống giường."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-soba-kara",
+    "level": "n1",
+    "pattern": "V る／V た そばから",
+    "meaning": {
+      "en": "no sooner … than (again and again)",
+      "vi": "vừa … xong thì lại"
+    },
+    "connection": {
+      "en": "Verb dictionary form / た-form + そばから",
+      "vi": "Động từ thể từ điển / thể た + そばから"
+    },
+    "explanation": {
+      "short": {
+        "en": "Something is undone right after being done, repeatedly: かたづける そばから、こどもが ちらかす.",
+        "vi": "Việc vừa làm xong đã bị phá hỏng, lặp đi lặp lại: かたづける そばから、こどもが ちらかす."
+      },
+      "long": {
+        "en": "It describes a frustrating cycle, often in daily life: おぼえた そばから わすれる.\n\nUnlike や いなや, it emphasises repetition.",
+        "vi": "Mô tả một vòng lặp gây bực bội, thường trong đời sống: おぼえた そばから わすれる.\n\nKhác với や いなや, nó nhấn mạnh sự lặp lại."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{単語|たんご}を {覚|おぼ}えた そばから {忘|わす}れて しまう。",
+        "meaning": {
+          "en": "I forget words as soon as I learn them.",
+          "vi": "Vừa học từ xong là đã quên."
+        }
+      },
+      {
+        "ja": "{掃除|そうじ}する そばから、{犬|いぬ}が {部屋|へや}を {汚|よご}す。",
+        "meaning": {
+          "en": "No sooner do I clean than the dog messes up the room again.",
+          "vi": "Vừa dọn xong là con chó lại làm bẩn phòng."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{作|つく}る ＿＿ {子|こ}どもたちが {食|た}べて しまう。",
+        "answer": "そばから",
+        "distractors": [
+          "ところから",
+          "あいだから",
+          "うちから"
+        ],
+        "meaning": {
+          "en": "The kids eat it as fast as I make it.",
+          "vi": "Vừa nấu xong là bọn trẻ ăn sạch."
+        }
+      },
+      {
+        "ja": "{注意|ちゅうい}した ＿＿から、また {同|おな}じ {間違|まちが}いを する。",
+        "answer": "そば",
+        "distractors": [
+          "ところ",
+          "うち",
+          "まえ"
+        ],
+        "meaning": {
+          "en": "Right after I warn him, he makes the same mistake again.",
+          "vi": "Vừa nhắc xong là lại mắc đúng lỗi đó."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-to-omoikiya",
+    "level": "n1",
+    "pattern": "〜と 思いきや",
+    "meaning": {
+      "en": "I thought … but (actually)",
+      "vi": "tưởng là … nhưng hóa ra"
+    },
+    "connection": {
+      "en": "Plain form + と おもいきや",
+      "vi": "Thể thông thường + と おもいきや"
+    },
+    "explanation": {
+      "short": {
+        "en": "The result was contrary to expectation: かったと おもいきや、さいごに ぎゃくてんされた.",
+        "vi": "Kết quả trái với dự đoán: かったと おもいきや、さいごに ぎゃくてんされた."
+      },
+      "long": {
+        "en": "It is used for surprises, often in writing with a light, humorous tone. The second part shows the actual outcome.\n\nIt is not used for the speaker's own intentional actions.",
+        "vi": "Dùng cho sự bất ngờ, thường trong văn viết với giọng nhẹ nhàng, hài hước. Vế sau là kết quả thực tế.\n\nKhông dùng cho hành động có chủ ý của người nói."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{今年|ことし}の {冬|ふゆ}は {暖|あたた}かいと {思|おも}いきや、{三月|さんがつ}に {大雪|おおゆき}が {降|ふ}った。",
+        "meaning": {
+          "en": "I thought this winter was mild, but then it snowed heavily in March.",
+          "vi": "Tưởng mùa đông năm nay ấm, ai ngờ tháng Ba tuyết rơi dày."
+        }
+      },
+      {
+        "ja": "{簡単|かんたん}な {試験|しけん}だと {思|おも}いきや、{最後|さいご}の {問題|もんだい}が とても {難|むずか}しかった。",
+        "meaning": {
+          "en": "I thought the exam was easy, but the last question was really hard.",
+          "vi": "Tưởng bài thi dễ, hóa ra câu cuối rất khó."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{雨|あめ}が やんだと ＿＿、また {降|ふ}り{出|だ}した。",
+        "answer": "思いきや",
+        "distractors": [
+          "思うなり",
+          "思うが早いか",
+          "思うそばから"
+        ],
+        "meaning": {
+          "en": "I thought the rain had stopped, but it started again.",
+          "vi": "Tưởng mưa đã tạnh, ai ngờ lại mưa tiếp."
+        }
+      },
+      {
+        "ja": "{彼|かれ}は {怒|おこ}る＿＿ {思|おも}いきや、{笑|わら}って {許|ゆる}して くれた。",
+        "answer": "かと",
+        "distractors": [
+          "かに",
+          "かを",
+          "かで"
+        ],
+        "meaning": {
+          "en": "I thought he'd get angry, but he laughed and forgave me.",
+          "vi": "Tưởng anh ấy sẽ giận, ai ngờ lại cười và tha thứ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-kiwamaru",
+    "level": "n1",
+    "pattern": "〜極まる／極まりない",
+    "meaning": {
+      "en": "extremely; utterly",
+      "vi": "cực kỳ; vô cùng"
+    },
+    "connection": {
+      "en": "な-adj stem + きわまる / きわまりない",
+      "vi": "Gốc tính từ な + きわまる / きわまりない"
+    },
+    "explanation": {
+      "short": {
+        "en": "Expresses the highest degree, usually of something negative: しつれい きわまりない たいど.",
+        "vi": "Diễn tả mức độ cao nhất, thường là điều tiêu cực: しつれい きわまりない たいど."
+      },
+      "long": {
+        "en": "Both forms mean the same. Common adjectives: しつれい, きけん, ふゆかい, ひきょう, ざんねん. It is formal and emphatic.\n\nCompare の きわみ (the height of).",
+        "vi": "Hai dạng cùng nghĩa. Tính từ thường gặp: しつれい, きけん, ふゆかい, ひきょう, ざんねん. Mang tính trang trọng, nhấn mạnh.\n\nSo sánh với の きわみ (đỉnh điểm của)."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{彼|かれ}の {態度|たいど}は {失礼|しつれい}{極|きわ}まりない。",
+        "meaning": {
+          "en": "His attitude is extremely rude.",
+          "vi": "Thái độ của anh ta vô cùng thất lễ."
+        }
+      },
+      {
+        "ja": "{雨|あめ}の {夜|よる}の {山道|やまみち}の {運転|うんてん}は {危険|きけん}{極|きわ}まる。",
+        "meaning": {
+          "en": "Driving on mountain roads on a rainy night is extremely dangerous.",
+          "vi": "Lái xe trên đường núi đêm mưa cực kỳ nguy hiểm."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{約束|やくそく}を {平気|へいき}で {破|やぶ}るなんて、{不愉快|ふゆかい}＿＿。",
+        "answer": "極まりない",
+        "distractors": [
+          "極まらない",
+          "極めない",
+          "極みない"
+        ],
+        "meaning": {
+          "en": "Breaking promises so casually is utterly unpleasant.",
+          "vi": "Thản nhiên thất hứa như vậy thật vô cùng khó chịu."
+        }
+      },
+      {
+        "ja": "その {計画|けいかく}は {無謀|むぼう}＿＿。",
+        "answer": "極まる",
+        "distractors": [
+          "極まって",
+          "極めた",
+          "極みの"
+        ],
+        "meaning": {
+          "en": "That plan is utterly reckless.",
+          "vi": "Kế hoạch đó vô cùng liều lĩnh."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-no-kiwami",
+    "level": "n1",
+    "pattern": "N の 極み",
+    "meaning": {
+      "en": "the height of; utmost",
+      "vi": "tột cùng; tột đỉnh"
+    },
+    "connection": {
+      "en": "Noun + の きわみ",
+      "vi": "Danh từ + の きわみ"
+    },
+    "explanation": {
+      "short": {
+        "en": "The very highest point of a feeling or state: こうえいの きわみです (it's the greatest honour).",
+        "vi": "Điểm cao nhất của một cảm xúc hay trạng thái: こうえいの きわみです (là vinh dự tột bậc)."
+      },
+      "long": {
+        "en": "Common: こうえい, かんげき, ぜいたく, ひろう (exhaustion), ふこう. It's formal, often in speeches.\n\nCompare きわまりない (extremely, after な-adj).",
+        "vi": "Thường gặp: こうえい, かんげき, ぜいたく, ひろう (kiệt sức), ふこう. Trang trọng, hay dùng trong phát biểu.\n\nSo sánh với きわまりない (cực kỳ, đi sau tính từ な)."
+      }
+    },
+    "related": [
+      "grammar-kiwamaru"
+    ],
+    "examples": [
+      {
+        "ja": "このような {賞|しょう}を いただき、{光栄|こうえい}の {極|きわ}みです。",
+        "meaning": {
+          "en": "Receiving such an award is the greatest honour.",
+          "vi": "Được nhận giải thưởng này là vinh dự tột bậc."
+        }
+      },
+      {
+        "ja": "{三日|みっか} {徹夜|てつや}して、{疲労|ひろう}の {極|きわ}みに {達|たっ}した。",
+        "meaning": {
+          "en": "After three sleepless nights, I reached utter exhaustion.",
+          "vi": "Thức trắng ba đêm, tôi đã mệt mỏi đến tột cùng."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{一流|いちりゅう}ホテルで {一週間|いっしゅうかん} {過|す}ごすなんて、{贅沢|ぜいたく}の ＿＿だ。",
+        "answer": "極み",
+        "distractors": [
+          "極まり",
+          "極めて",
+          "極まる"
+        ],
+        "meaning": {
+          "en": "A week in a top hotel is the height of luxury.",
+          "vi": "Ở khách sạn hạng sang một tuần đúng là xa xỉ tột cùng."
+        }
+      },
+      {
+        "ja": "{憧|あこが}れの {人|ひと}に {会|あ}えて、{感激|かんげき}＿＿ {極|きわ}みです。",
+        "answer": "の",
+        "distractors": [
+          "な",
+          "に",
+          "を"
+        ],
+        "meaning": {
+          "en": "Meeting the person I admire is utterly moving.",
+          "vi": "Được gặp người mình ngưỡng mộ, tôi xúc động tột cùng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-made-mo-nai",
+    "level": "n1",
+    "pattern": "V る までも ない",
+    "meaning": {
+      "en": "there's no need to; it goes without saying",
+      "vi": "không cần phải; khỏi phải nói"
+    },
+    "connection": {
+      "en": "Verb dictionary form + までも ない",
+      "vi": "Động từ thể từ điển + までも ない"
+    },
+    "explanation": {
+      "short": {
+        "en": "Something is so obvious or minor that doing it is unnecessary: いう までも なく、けんこうは たいせつだ.",
+        "vi": "Điều gì đó quá rõ ràng hoặc nhỏ nhặt nên không cần làm: いう までも なく、けんこうは たいせつだ."
+      },
+      "long": {
+        "en": "いう までも ない (needless to say) is very common. With other verbs: びょういんに いく までも ない (not serious enough to see a doctor).\n\nCompare には およばない.",
+        "vi": "いう までも ない (khỏi phải nói) rất phổ biến. Với động từ khác: びょういんに いく までも ない (không đến mức phải đi viện).\n\nSo sánh với には およばない."
+      }
+    },
+    "related": [
+      "grammar-ni-wa-oyobanai"
+    ],
+    "examples": [
+      {
+        "ja": "{言|い}う までも なく、{安全|あんぜん}が {第一|だいいち}です。",
+        "meaning": {
+          "en": "Needless to say, safety comes first.",
+          "vi": "Khỏi phải nói, an toàn là trên hết."
+        }
+      },
+      {
+        "ja": "この {程度|ていど}の {傷|きず}なら、{病院|びょういん}に {行|い}く までも ない。",
+        "meaning": {
+          "en": "A cut like this doesn't need a hospital visit.",
+          "vi": "Vết thương cỡ này thì không cần phải đi viện."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{簡単|かんたん}な {質問|しつもん}だから、{先生|せんせい}に {聞|き}く ＿＿ ない。",
+        "answer": "までも",
+        "distractors": [
+          "ばかりも",
+          "ほども",
+          "だけも"
+        ],
+        "meaning": {
+          "en": "It's an easy question, so no need to ask the teacher.",
+          "vi": "Câu hỏi đơn giản nên không cần hỏi thầy."
+        }
+      },
+      {
+        "ja": "{確認|かくにん}する までも ＿＿、{答|こた}えは {明|あき}らかだ。",
+        "answer": "なく",
+        "distractors": [
+          "ないで",
+          "なくては",
+          "なしに"
+        ],
+        "meaning": {
+          "en": "There's no need to check – the answer is obvious.",
+          "vi": "Không cần kiểm tra, câu trả lời đã rõ ràng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-made-da",
+    "level": "n1",
+    "pattern": "〜までだ／までの ことだ",
+    "meaning": {
+      "en": "I'll just …; it's only that …",
+      "vi": "thì cứ … là được; chỉ là … mà thôi"
+    },
+    "connection": {
+      "en": "Verb dictionary form + までだ (resolve); verb た-form + までだ (just did)",
+      "vi": "Động từ thể từ điển + までだ (quyết tâm); động từ thể た + までだ (chỉ là đã làm)"
+    },
+    "explanation": {
+      "short": {
+        "en": "Dictionary form: if all else fails, I'll simply do this (だめなら、もう いちど やる までだ). た-form: I only did it, no deep meaning (きいて みた までだ).",
+        "vi": "Thể từ điển: nếu không được thì chỉ việc làm thế này (だめなら、もう いちど やる までだ). Thể た: chỉ là đã làm vậy, không có ý gì sâu xa (きいて みた までだ)."
+      },
+      "long": {
+        "en": "The resolve use shows calm determination: there's a simple fallback. The た-form use downplays one's action as a justification.\n\nまでの ことだ is the same, slightly more emphatic.",
+        "vi": "Cách dùng quyết tâm thể hiện sự bình tĩnh: luôn có phương án dự phòng đơn giản. Cách dùng thể た hạ thấp hành động của mình để biện minh.\n\nまでの ことだ cùng nghĩa, nhấn mạnh hơn một chút."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{電車|でんしゃ}が {動|うご}かないなら、{歩|ある}いて {帰|かえ}る までだ。",
+        "meaning": {
+          "en": "If the trains aren't running, I'll just walk home.",
+          "vi": "Tàu không chạy thì cứ đi bộ về là được."
+        }
+      },
+      {
+        "ja": "{別|べつ}に {怒|おこ}って いない。{本当|ほんとう}の ことを {言|い}った までだ。",
+        "meaning": {
+          "en": "I'm not angry. I only told the truth.",
+          "vi": "Tôi không giận. Chỉ là nói sự thật thôi."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{誰|だれ}も {手伝|てつだ}って くれないなら、{一人|ひとり}で やる ＿＿だ。",
+        "answer": "まで",
+        "distractors": [
+          "きり",
+          "しだい",
+          "ごと"
+        ],
+        "meaning": {
+          "en": "If nobody will help, I'll simply do it alone.",
+          "vi": "Không ai giúp thì cứ tự làm một mình là được."
+        }
+      },
+      {
+        "ja": "{気|き}に なったから {聞|き}いて みた までの ＿＿だ。",
+        "answer": "こと",
+        "distractors": [
+          "もの",
+          "わけ",
+          "はず"
+        ],
+        "meaning": {
+          "en": "I was just curious, so I asked – that's all.",
+          "vi": "Thấy tò mò nên hỏi thử vậy thôi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-to-aimatte",
+    "level": "n1",
+    "pattern": "N と 相まって",
+    "meaning": {
+      "en": "combined with; coupled with",
+      "vi": "cộng hưởng với; kết hợp với"
+    },
+    "connection": {
+      "en": "Noun + と あいまって / も あいまって",
+      "vi": "Danh từ + と あいまって / も あいまって"
+    },
+    "explanation": {
+      "short": {
+        "en": "Two factors combine to produce a stronger effect: うつくしい けしきと あいまって、りょうりが いっそう おいしく かんじた.",
+        "vi": "Hai yếu tố kết hợp tạo ra hiệu quả mạnh hơn: うつくしい けしきと あいまって、りょうりが いっそう おいしく かんじた."
+      },
+      "long": {
+        "en": "A も あいまって B: “A, together with other factors, leads to B”. It is written and descriptive.\n\nThe result is usually a heightened effect.",
+        "vi": "A も あいまって B: “A cùng với các yếu tố khác dẫn đến B”. Mang tính văn viết, miêu tả.\n\nKết quả thường là hiệu quả được nâng cao."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{彼|かれ}の {才能|さいのう}は {努力|どりょく}と {相|あい}まって、{大|おお}きく {花開|はなひら}いた。",
+        "meaning": {
+          "en": "Combined with hard work, his talent blossomed.",
+          "vi": "Tài năng cộng hưởng với nỗ lực, anh ấy đã tỏa sáng rực rỡ."
+        }
+      },
+      {
+        "ja": "{連休|れんきゅう}も {相|あい}まって、{観光地|かんこうち}は {大変|たいへん} {混雑|こんざつ}した。",
+        "meaning": {
+          "en": "Coupled with the long weekend, tourist spots were very crowded.",
+          "vi": "Cộng thêm kỳ nghỉ dài, các điểm du lịch rất đông đúc."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{好天|こうてん}と ＿＿、{祭|まつ}りは {大|おお}いに {盛|も}り{上|あ}がった。",
+        "answer": "相まって",
+        "distractors": [
+          "引き換え",
+          "かこつけて",
+          "即して"
+        ],
+        "meaning": {
+          "en": "Combined with fine weather, the festival was a huge success.",
+          "vi": "Cộng hưởng với thời tiết đẹp, lễ hội vô cùng náo nhiệt."
+        }
+      },
+      {
+        "ja": "{円安|えんやす}＿＿ {相|あい}まって、{外国人|がいこくじん}{観光客|かんこうきゃく}が {増|ふ}えた。",
+        "answer": "も",
+        "distractors": [
+          "を",
+          "に",
+          "で"
+        ],
+        "meaning": {
+          "en": "Coupled with the weak yen, foreign tourists increased.",
+          "vi": "Cộng thêm đồng yên yếu, khách du lịch nước ngoài đã tăng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ni-mo-mashite",
+    "level": "n1",
+    "pattern": "N にも 増して",
+    "meaning": {
+      "en": "even more than",
+      "vi": "còn hơn cả"
+    },
+    "connection": {
+      "en": "Noun + にも まして",
+      "vi": "Danh từ + にも まして"
+    },
+    "explanation": {
+      "short": {
+        "en": "Something exceeds an already high standard: きょねんにも まして、ことしは あつい.",
+        "vi": "Điều gì đó vượt cả một mức vốn đã cao: きょねんにも まして、ことしは あつい."
+      },
+      "long": {
+        "en": "With question words it means “more than anything”: なにより にも まして, だれにも まして.\n\nIt is formal and written.",
+        "vi": "Với từ để hỏi nghĩa là “hơn tất cả”: なにより にも まして, だれにも まして.\n\nMang tính trang trọng, văn viết."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{今年|ことし}の {夏|なつ}は {例年|れいねん}にも {増|ま}して {暑|あつ}い。",
+        "meaning": {
+          "en": "This summer is even hotter than usual.",
+          "vi": "Mùa hè năm nay còn nóng hơn mọi năm."
+        }
+      },
+      {
+        "ja": "{何|なに}にも {増|ま}して {大切|たいせつ}なのは {家族|かぞく}の {健康|けんこう}だ。",
+        "meaning": {
+          "en": "More important than anything is my family's health.",
+          "vi": "Quan trọng hơn tất cả là sức khỏe gia đình."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼女|かのじょ}は {以前|いぜん}にも ＿＿ {美|うつく}しく なった。",
+        "answer": "増して",
+        "distractors": [
+          "相まって",
+          "即して",
+          "かこつけて"
+        ],
+        "meaning": {
+          "en": "She's become even more beautiful than before.",
+          "vi": "Cô ấy còn đẹp hơn cả trước đây."
+        }
+      },
+      {
+        "ja": "{誰|だれ}＿＿ {増|ま}して {努力|どりょく}した のは {彼|かれ}だ。",
+        "answer": "にも",
+        "distractors": [
+          "をも",
+          "がも",
+          "でも"
+        ],
+        "meaning": {
+          "en": "He's the one who worked harder than anyone.",
+          "vi": "Người nỗ lực hơn ai hết chính là anh ấy."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-de-are",
+    "level": "n1",
+    "pattern": "N で あれ／で あろうと",
+    "meaning": {
+      "en": "whatever; even if it is",
+      "vi": "dù là"
+    },
+    "connection": {
+      "en": "Noun / question word + で あれ / で あろうと",
+      "vi": "Danh từ / từ để hỏi + で あれ / で あろうと"
+    },
+    "explanation": {
+      "short": {
+        "en": "A formal “even if it's …”: だれで あれ、ルールは まもらなければ ならない.",
+        "vi": "“Dù là …” trang trọng: だれで あれ、ルールは まもらなければ ならない."
+      },
+      "long": {
+        "en": "Paired form: A で あれ B で あれ (whether A or B). It is the written equivalent of で あっても / でも.\n\nThe second part states something that holds in every case.",
+        "vi": "Dạng cặp: A で あれ B で あれ (dù A hay B). Tương đương văn viết của で あっても / でも.\n\nVế sau nêu điều đúng trong mọi trường hợp."
+      }
+    },
+    "examples": [
+      {
+        "ja": "どんな {理由|りゆう}で あれ、{遅刻|ちこく}は {認|みと}められない。",
+        "meaning": {
+          "en": "Whatever the reason, lateness isn't accepted.",
+          "vi": "Dù lý do là gì, việc đi muộn cũng không được chấp nhận."
+        }
+      },
+      {
+        "ja": "{子|こ}どもで あれ {大人|おとな}で あれ、{命|いのち}の {重|おも}さは {同|おな}じだ。",
+        "meaning": {
+          "en": "Child or adult, every life is equally precious.",
+          "vi": "Dù trẻ em hay người lớn, sinh mạng đều quý như nhau."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{相手|あいて}が {社長|しゃちょう}で ＿＿、{間違|まちが}いは {指摘|してき}すべきだ。",
+        "answer": "あれ",
+        "distractors": [
+          "あり",
+          "あっては",
+          "あるに"
+        ],
+        "meaning": {
+          "en": "Even if it's the president, mistakes should be pointed out.",
+          "vi": "Dù đối phương là giám đốc, sai thì cũng nên chỉ ra."
+        }
+      },
+      {
+        "ja": "{晴|は}れ＿＿ あれ {雨|あめ}で あれ、{試合|しあい}は {行|おこな}われる。",
+        "answer": "で",
+        "distractors": [
+          "に",
+          "が",
+          "を"
+        ],
+        "meaning": {
+          "en": "Rain or shine, the match will go ahead.",
+          "vi": "Dù nắng hay mưa, trận đấu vẫn diễn ra."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-tomo-naku",
+    "level": "n1",
+    "pattern": "〜とも なく／とも なしに",
+    "meaning": {
+      "en": "without meaning to; casually",
+      "vi": "chẳng chủ ý; vu vơ"
+    },
+    "connection": {
+      "en": "Verb dictionary form + とも なく / とも なしに; question word + (からとも) なく",
+      "vi": "Động từ thể từ điển + とも なく / とも なしに; từ để hỏi + (からとも) なく"
+    },
+    "explanation": {
+      "short": {
+        "en": "An action done without clear intent: みる とも なく テレビを みて いた. With question words: どこからとも なく (from nowhere).",
+        "vi": "Hành động không có chủ ý rõ ràng: みる とも なく テレビを みて いた. Với từ để hỏi: どこからとも なく (từ đâu không rõ)."
+      },
+      "long": {
+        "en": "The same verb usually repeats: きく とも なく きいて いた. With question words it means the origin is unclear: だれからとも なく はくしゅが おこった.\n\nIt is literary.",
+        "vi": "Thường lặp lại cùng một động từ: きく とも なく きいて いた. Với từ để hỏi nghĩa là không rõ nguồn gốc: だれからとも なく はくしゅが おこった.\n\nMang tính văn chương."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{電車|でんしゃ}の {中|なか}で、{聞|き}く とも なく {隣|となり}の {人|ひと}の {話|はなし}を {聞|き}いて いた。",
+        "meaning": {
+          "en": "On the train, I half-listened to the people next to me without meaning to.",
+          "vi": "Trên tàu, tôi vô tình nghe chuyện của người bên cạnh."
+        }
+      },
+      {
+        "ja": "どこからとも なく、いい {香|かお}りが {漂|ただよ}って きた。",
+        "meaning": {
+          "en": "A lovely scent drifted in from somewhere.",
+          "vi": "Không biết từ đâu, một mùi hương dễ chịu thoang thoảng bay đến."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{窓|まど}の {外|そと}を {見|み}る ＿＿ なく {見|み}て いた。",
+        "answer": "とも",
+        "distractors": [
+          "ほど",
+          "こそ",
+          "さえ"
+        ],
+        "meaning": {
+          "en": "I was idly gazing out of the window.",
+          "vi": "Tôi nhìn vu vơ ra ngoài cửa sổ."
+        }
+      },
+      {
+        "ja": "{誰|だれ}から＿＿ なく、{拍手|はくしゅ}が {起|お}こった。",
+        "answer": "とも",
+        "distractors": [
+          "こそ",
+          "さえ",
+          "でも"
+        ],
+        "meaning": {
+          "en": "Applause broke out, started by no one in particular.",
+          "vi": "Chẳng biết ai bắt đầu, tiếng vỗ tay vang lên."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-nagara-ni-shite",
+    "level": "n1",
+    "pattern": "N ながらに（して）",
+    "meaning": {
+      "en": "while still; just as (since birth etc.)",
+      "vi": "ngay từ khi; vẫn trong trạng thái"
+    },
+    "connection": {
+      "en": "Noun / verb ます-stem + ながらに(して) / ながらの + noun",
+      "vi": "Danh từ / gốc ます + ながらに(して) / ながらの + danh từ"
+    },
+    "explanation": {
+      "short": {
+        "en": "A state that continues unchanged: うまれながらに して さいのうが ある; いながらに して せかいの ニュースが わかる.",
+        "vi": "Trạng thái kéo dài không đổi: うまれながらに して さいのうが ある; いながらに して せかいの ニュースが わかる."
+      },
+      "long": {
+        "en": "It's used with a limited set of words: うまれながら, いながら, なみだながら (in tears), むかしながらの (traditional).\n\nIt is literary.",
+        "vi": "Chỉ dùng với một số từ nhất định: うまれながら, いながら, なみだながら (trong nước mắt), むかしながらの (truyền thống).\n\nMang tính văn chương."
+      }
+    },
+    "examples": [
+      {
+        "ja": "インターネットで、{家|いえ}に いながらに して {買|か}い{物|もの}が できる。",
+        "meaning": {
+          "en": "With the internet, you can shop without leaving home.",
+          "vi": "Nhờ internet, có thể mua sắm ngay tại nhà."
+        }
+      },
+      {
+        "ja": "この {町|まち}には {昔|むかし}ながらの {町並|まちな}みが {残|のこ}って いる。",
+        "meaning": {
+          "en": "This town still has its traditional streetscape.",
+          "vi": "Thị trấn này vẫn giữ được dáng phố cổ xưa."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼女|かのじょ}は {涙|なみだ}＿＿に {事故|じこ}の {様子|ようす}を {語|かた}った。",
+        "answer": "ながら",
+        "distractors": [
+          "つつ",
+          "ばかり",
+          "ごと"
+        ],
+        "meaning": {
+          "en": "In tears, she described the accident.",
+          "vi": "Cô ấy vừa khóc vừa kể lại vụ tai nạn."
+        }
+      },
+      {
+        "ja": "{生|う}まれ＿＿に して、{彼|かれ}は {音楽|おんがく}の {才能|さいのう}を {持|も}って いた。",
+        "answer": "ながら",
+        "distractors": [
+          "つつ",
+          "たて",
+          "がち"
+        ],
+        "meaning": {
+          "en": "He was born with a talent for music.",
+          "vi": "Ngay từ khi sinh ra, anh ấy đã có năng khiếu âm nhạc."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-kara-aru",
+    "level": "n1",
+    "pattern": "N から ある／から する",
+    "meaning": {
+      "en": "as much as; no less than (large amount)",
+      "vi": "tới tận; có đến"
+    },
+    "connection": {
+      "en": "Number + から ある (size, weight) / から する (price) / からの (number of people)",
+      "vi": "Số lượng + から ある (kích thước, cân nặng) / から する (giá) / からの (số người)"
+    },
+    "explanation": {
+      "short": {
+        "en": "Stresses that a quantity is surprisingly large: 10キロから ある にもつ; 100まんえんから する とけい.",
+        "vi": "Nhấn mạnh số lượng lớn đáng ngạc nhiên: 10キロから ある にもつ; 100まんえんから する とけい."
+      },
+      "long": {
+        "en": "Use から ある for size/weight/distance, から する for price, からの for people: 1まんにんからの かんきゃく.\n\nIt is used in descriptions and news.",
+        "vi": "Dùng から ある cho kích thước/cân nặng/khoảng cách, から する cho giá, からの cho số người: 1まんにんからの かんきゃく.\n\nDùng trong miêu tả và tin tức."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{彼|かれ}は 30キロから ある {荷物|にもつ}を {一人|ひとり}で {運|はこ}んだ。",
+        "meaning": {
+          "en": "He carried a load weighing a good 30 kilos on his own.",
+          "vi": "Anh ấy một mình khiêng đống hành lý nặng tới 30 cân."
+        }
+      },
+      {
+        "ja": "{会場|かいじょう}には 5{万人|まんにん}からの ファンが {集|あつ}まった。",
+        "meaning": {
+          "en": "As many as 50,000 fans gathered at the venue.",
+          "vi": "Có tới 5 vạn người hâm mộ tập trung tại hội trường."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{百万円|ひゃくまんえん}から ＿＿ {時計|とけい}を {買|か}った。",
+        "answer": "する",
+        "distractors": [
+          "ある",
+          "いる",
+          "なる"
+        ],
+        "meaning": {
+          "en": "I bought a watch costing a good million yen.",
+          "vi": "Tôi đã mua chiếc đồng hồ giá tới một triệu yên."
+        }
+      },
+      {
+        "ja": "{高|たか}さ 10メートルから ＿＿ {波|なみ}が {町|まち}を {襲|おそ}った。",
+        "answer": "ある",
+        "distractors": [
+          "する",
+          "いる",
+          "なる"
+        ],
+        "meaning": {
+          "en": "Waves as high as ten metres hit the town.",
+          "vi": "Những con sóng cao tới 10 mét ập vào thị trấn."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-tari-tomo",
+    "level": "n1",
+    "pattern": "〜たりとも",
+    "meaning": {
+      "en": "not even (one)",
+      "vi": "dù chỉ một … cũng không"
+    },
+    "connection": {
+      "en": "One + counter (いちにち, ひとり, いっぷん) + たりとも + negative",
+      "vi": "Một + lượng từ (いちにち, ひとり, いっぷん) + たりとも + phủ định"
+    },
+    "explanation": {
+      "short": {
+        "en": "Strong negation of even the smallest unit: いちえん たりとも むだに できない.",
+        "vi": "Phủ định mạnh ngay cả đơn vị nhỏ nhất: いちえん たりとも むだに できない."
+      },
+      "long": {
+        "en": "It always follows “one + counter” and ends in a negative or prohibition. It's formal and emphatic.\n\nCompare 一 + counter + も (neutral).",
+        "vi": "Luôn đi sau “một + lượng từ” và kết thúc bằng phủ định hoặc cấm đoán. Mang tính trang trọng, nhấn mạnh.\n\nSo sánh với 一 + lượng từ + も (trung lập)."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{試験|しけん}まで、{一日|いちにち}たりとも {無駄|むだ}に できない。",
+        "meaning": {
+          "en": "Until the exam, I can't waste even a single day.",
+          "vi": "Cho đến kỳ thi, không thể lãng phí dù chỉ một ngày."
+        }
+      },
+      {
+        "ja": "{一人|ひとり}たりとも {中|なか}に {入|い}れては ならない。",
+        "meaning": {
+          "en": "Not a single person may be let in.",
+          "vi": "Không được cho dù chỉ một người vào trong."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼|かれ}は {一分|いっぷん}＿＿ {遅|おく}れた ことが ない。",
+        "answer": "たりとも",
+        "distractors": [
+          "ばかりも",
+          "だけとも",
+          "ほども"
+        ],
+        "meaning": {
+          "en": "He has never been even a minute late.",
+          "vi": "Anh ấy chưa từng muộn dù chỉ một phút."
+        }
+      },
+      {
+        "ja": "{国民|こくみん}の {税金|ぜいきん}は {一円|いちえん}たりとも {無駄|むだ}に して＿＿ ならない。",
+        "answer": "は",
+        "distractors": [
+          "を",
+          "が",
+          "に"
+        ],
+        "meaning": {
+          "en": "Not one yen of taxpayers' money may be wasted.",
+          "vi": "Không được lãng phí dù chỉ một yên tiền thuế của dân."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-de-wa-arumaishi",
+    "level": "n1",
+    "pattern": "N じゃ あるまいし",
+    "meaning": {
+      "en": "it's not as if (I'm) …",
+      "vi": "có phải là … đâu mà"
+    },
+    "connection": {
+      "en": "Noun + じゃ あるまいし / では あるまいし",
+      "vi": "Danh từ + じゃ あるまいし / では あるまいし"
+    },
+    "explanation": {
+      "short": {
+        "en": "Rejects behaviour by pointing out who you are not: こどもじゃ あるまいし、ひとりで できるよ.",
+        "vi": "Bác bỏ hành vi bằng cách chỉ ra mình không phải là ai: こどもじゃ あるまいし、ひとりで できるよ."
+      },
+      "long": {
+        "en": "The second part is a judgement, criticism or advice. It is conversational despite the old form.\n\nIt often follows nouns like こども, かみさま, ロボット.",
+        "vi": "Vế sau là nhận định, phê phán hoặc lời khuyên. Dù là dạng cổ nhưng mang tính hội thoại.\n\nThường đi sau danh từ như こども, かみさま, ロボット."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{子|こ}どもじゃ あるまいし、そんな ことで {泣|な}かないで。",
+        "meaning": {
+          "en": "You're not a child – don't cry over something like that.",
+          "vi": "Có phải trẻ con đâu mà khóc vì chuyện đó."
+        }
+      },
+      {
+        "ja": "{神様|かみさま}じゃ あるまいし、{未来|みらい}の ことなんて わからないよ。",
+        "meaning": {
+          "en": "I'm not God – how would I know the future?",
+          "vi": "Có phải thần thánh đâu mà biết được tương lai."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{新人|しんじん}じゃ ＿＿、こんな ミスを しては いけない。",
+        "answer": "あるまいし",
+        "distractors": [
+          "あるまいか",
+          "あるべく",
+          "あろうと"
+        ],
+        "meaning": {
+          "en": "You're no rookie – you shouldn't make mistakes like this.",
+          "vi": "Có phải người mới đâu mà mắc lỗi thế này."
+        }
+      },
+      {
+        "ja": "{一生|いっしょう}の {別|わか}れ＿＿ あるまいし、そんなに {悲|かな}しまないで。",
+        "answer": "じゃ",
+        "distractors": [
+          "に",
+          "を",
+          "が"
+        ],
+        "meaning": {
+          "en": "It's not as if we're parting forever – don't be so sad.",
+          "vi": "Có phải chia tay mãi mãi đâu mà buồn thế."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-mono-wo",
+    "level": "n1",
+    "pattern": "〜ものを",
+    "meaning": {
+      "en": "if only …; but (regret / complaint)",
+      "vi": "vậy mà; giá mà … thì đã"
+    },
+    "connection": {
+      "en": "Plain form (な-adj + な) + ものを",
+      "vi": "Thể thông thường (tính từ な + な) + ものを"
+    },
+    "explanation": {
+      "short": {
+        "en": "Expresses regret or reproach that something wasn't done: いって くれれば てつだった ものを.",
+        "vi": "Thể hiện sự tiếc nuối hoặc trách móc vì việc gì đó không được làm: いって くれれば てつだった ものを."
+      },
+      "long": {
+        "en": "It often follows a conditional (〜ば / 〜たら) and ends the sentence. The nuance is dissatisfaction: it would have been fine if only…\n\nCompare のに (similar, more common).",
+        "vi": "Thường đi sau điều kiện (〜ば / 〜たら) và kết thúc câu. Sắc thái là không hài lòng: giá mà … thì đã ổn.\n\nSo sánh với のに (tương tự, phổ biến hơn)."
+      }
+    },
+    "related": [
+      "grammar-noni-regret"
+    ],
+    "examples": [
+      {
+        "ja": "{早|はや}く {病院|びょういん}に {行|い}けば すぐ {治|なお}った ものを。",
+        "meaning": {
+          "en": "If only you'd gone to hospital sooner, you'd have recovered quickly.",
+          "vi": "Giá mà đi viện sớm thì đã khỏi nhanh rồi."
+        }
+      },
+      {
+        "ja": "{黙|だま}って いれば いい ものを、{余計|よけい}な ことを {言|い}って しまった。",
+        "meaning": {
+          "en": "I should have just kept quiet, but I said something unnecessary.",
+          "vi": "Cứ im lặng là được, vậy mà lại nói thừa."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{一言|ひとこと} {相談|そうだん}して くれれば {手伝|てつだ}った ＿＿。",
+        "answer": "ものを",
+        "distractors": [
+          "ものか",
+          "ものの",
+          "ものなら"
+        ],
+        "meaning": {
+          "en": "If only you'd asked, I would have helped.",
+          "vi": "Giá mà hỏi một câu thì tôi đã giúp rồi."
+        }
+      },
+      {
+        "ja": "{素直|すなお}に {謝|あやま}れば {許|ゆる}して あげた もの＿＿。",
+        "answer": "を",
+        "distractors": [
+          "に",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "If you'd just apologised honestly, I'd have forgiven you.",
+          "vi": "Thành thật xin lỗi thì đã được tha rồi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-tote",
+    "level": "n1",
+    "pattern": "N とて",
+    "meaning": {
+      "en": "even; too (formal)",
+      "vi": "ngay cả; dù là"
+    },
+    "connection": {
+      "en": "Noun + とて; verb た-form + から とて / たとて",
+      "vi": "Danh từ + とて; động từ thể た + から とて / たとて"
+    },
+    "explanation": {
+      "short": {
+        "en": "A formal でも / も: わたしとて、かなしくない わけでは ない.",
+        "vi": "Dạng trang trọng của でも / も: わたしとて、かなしくない わけでは ない."
+      },
+      "long": {
+        "en": "With nouns it means “even X (is no exception)”. With たとて it means “even if”: いま いったとて まにあわない.\n\nIt is literary.",
+        "vi": "Với danh từ nghĩa là “ngay cả X (cũng không ngoại lệ)”. Với たとて nghĩa là “dù có”: いま いったとて まにあわない.\n\nMang tính văn chương."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{専門家|せんもんか}とて、すべてを {知|し}って いる わけでは ない。",
+        "meaning": {
+          "en": "Even experts don't know everything.",
+          "vi": "Ngay cả chuyên gia cũng không biết hết mọi thứ."
+        }
+      },
+      {
+        "ja": "{今|いま}から {急|いそ}いだ とて、{間|ま}に{合|あ}わないだろう。",
+        "meaning": {
+          "en": "Even if we hurry now, we probably won't make it.",
+          "vi": "Dù có vội từ bây giờ thì chắc cũng không kịp."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{私|わたし}＿＿、{彼|かれ}の {気持|きも}ちが わからない わけでは ない。",
+        "answer": "とて",
+        "distractors": [
+          "ほど",
+          "なり",
+          "ずつ"
+        ],
+        "meaning": {
+          "en": "Even I am not unable to understand how he feels.",
+          "vi": "Ngay cả tôi cũng không phải là không hiểu cảm giác của anh ấy."
+        }
+      },
+      {
+        "ja": "{泣|な}いた ＿＿、{結果|けっか}は {変|か}わらない。",
+        "answer": "とて",
+        "distractors": [
+          "ほど",
+          "まで",
+          "しだい"
+        ],
+        "meaning": {
+          "en": "Even if you cry, the result won't change.",
+          "vi": "Dù có khóc thì kết quả cũng không thay đổi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-to-atte",
+    "level": "n1",
+    "pattern": "〜と あって",
+    "meaning": {
+      "en": "since it's (a special situation)",
+      "vi": "vì là (tình huống đặc biệt) nên"
+    },
+    "connection": {
+      "en": "Plain form / noun + と あって",
+      "vi": "Thể thông thường / danh từ + と あって"
+    },
+    "explanation": {
+      "short": {
+        "en": "Because of a special circumstance, a natural result follows: れんきゅうと あって、こうえんは にぎわって いた.",
+        "vi": "Vì hoàn cảnh đặc biệt nên dẫn đến kết quả tự nhiên: れんきゅうと あって、こうえんは にぎわって いた."
+      },
+      "long": {
+        "en": "It describes observed situations (often in news), not the speaker's will. The reason is something special or noteworthy.\n\nと あれば means “if it's for …”: こどもの ためと あれば.",
+        "vi": "Mô tả tình huống quan sát được (thường trong tin tức), không phải ý chí người nói. Lý do là điều đặc biệt, đáng chú ý.\n\nと あれば nghĩa là “nếu là vì …”: こどもの ためと あれば."
+      }
+    },
+    "related": [
+      "grammar-to-areba"
+    ],
+    "examples": [
+      {
+        "ja": "{人気|にんき}{歌手|かしゅ}が {来|く}ると あって、{会場|かいじょう}は {若者|わかもの}で いっぱいだった。",
+        "meaning": {
+          "en": "Since a popular singer was coming, the venue was packed with young people.",
+          "vi": "Vì ca sĩ nổi tiếng đến nên hội trường chật kín người trẻ."
+        }
+      },
+      {
+        "ja": "{久|ひさ}しぶりの {晴天|せいてん}と あって、{洗濯物|せんたくもの}を {干|ほ}す {家|いえ}が {多|おお}い。",
+        "meaning": {
+          "en": "With the first clear day in a while, many homes are hanging out laundry.",
+          "vi": "Vì lâu lắm mới có ngày nắng nên nhiều nhà phơi quần áo."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{年末|ねんまつ}＿＿、{商店街|しょうてんがい}は {買|か}い{物客|ものきゃく}で {込|こ}み{合|あ}って いる。",
+        "answer": "とあって",
+        "distractors": [
+          "とあれば",
+          "とはいえ",
+          "ともなく"
+        ],
+        "meaning": {
+          "en": "Being the end of the year, the shopping street is crowded.",
+          "vi": "Vì là cuối năm nên khu phố mua sắm đông nghịt khách."
+        }
+      },
+      {
+        "ja": "{初|はじ}めての {海外|かいがい}{旅行|りょこう}と ＿＿、{娘|むすめ}は {興奮|こうふん}して いた。",
+        "answer": "あって",
+        "distractors": [
+          "あれば",
+          "あろう",
+          "あるまい"
+        ],
+        "meaning": {
+          "en": "Since it was her first trip abroad, my daughter was excited.",
+          "vi": "Vì là chuyến du lịch nước ngoài đầu tiên nên con gái tôi rất háo hức."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-to-areba",
+    "level": "n1",
+    "pattern": "〜と あれば",
+    "meaning": {
+      "en": "if it's (for) …, then",
+      "vi": "nếu là … thì"
+    },
+    "connection": {
+      "en": "Plain form / noun + と あれば",
+      "vi": "Thể thông thường / danh từ + と あれば"
+    },
+    "explanation": {
+      "short": {
+        "en": "If the situation is special, one will do even something hard: こどもの ためと あれば、なんでも する.",
+        "vi": "Nếu là tình huống đặc biệt thì sẵn sàng làm cả việc khó: こどもの ためと あれば、なんでも する."
+      },
+      "long": {
+        "en": "The second part shows willingness or what will happen in that case. It's common with 〜の ためと あれば and ひつようと あれば.\n\nIt is formal.",
+        "vi": "Vế sau thể hiện sự sẵn lòng hoặc điều sẽ xảy ra trong trường hợp đó. Hay gặp với 〜の ためと あれば và ひつようと あれば.\n\nMang tính trang trọng."
+      }
+    },
+    "related": [
+      "grammar-to-atte"
+    ],
+    "examples": [
+      {
+        "ja": "{家族|かぞく}の ためと あれば、どんな {苦労|くろう}も {惜|お}しまない。",
+        "meaning": {
+          "en": "If it's for my family, I'll spare no effort.",
+          "vi": "Nếu là vì gia đình thì vất vả mấy cũng không tiếc."
+        }
+      },
+      {
+        "ja": "{必要|ひつよう}と あれば、いつでも ご{連絡|れんらく}ください。",
+        "meaning": {
+          "en": "If necessary, please contact me any time.",
+          "vi": "Nếu cần, xin cứ liên lạc bất cứ lúc nào."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{社長|しゃちょう}の {命令|めいれい}＿＿、{断|ことわ}れない。",
+        "answer": "とあれば",
+        "distractors": [
+          "とあって",
+          "ともなく",
+          "とはいえ"
+        ],
+        "meaning": {
+          "en": "If it's the president's order, I can't refuse.",
+          "vi": "Nếu là lệnh của giám đốc thì không thể từ chối."
+        }
+      },
+      {
+        "ja": "{大好|だいす}きな {歌手|かしゅ}の コンサートと ＿＿、{遠|とお}くても {行|い}く。",
+        "answer": "あれば",
+        "distractors": [
+          "あって",
+          "あろう",
+          "あるまい"
+        ],
+        "meaning": {
+          "en": "If it's my favourite singer's concert, I'll go however far it is.",
+          "vi": "Nếu là buổi hòa nhạc của ca sĩ yêu thích thì xa mấy cũng đi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-kai-mo-naku",
+    "level": "n1",
+    "pattern": "〜甲斐（が）ある／甲斐も なく",
+    "meaning": {
+      "en": "worth it / in vain",
+      "vi": "đáng công / uổng công"
+    },
+    "connection": {
+      "en": "Verb た-form / noun + の + かいが ある / かいも なく; verb ます-stem + がい (いきがい)",
+      "vi": "Động từ thể た / danh từ + の + かいが ある / かいも なく; gốc ます + がい (いきがい)"
+    },
+    "explanation": {
+      "short": {
+        "en": "Whether an effort paid off: がんばった かいが あった; どりょくの かいも なく まけた.",
+        "vi": "Nỗ lực có được đền đáp hay không: がんばった かいが あった; どりょくの かいも なく まけた."
+      },
+      "long": {
+        "en": "かい means the worth or result of an effort. As a suffix: いきがい (a reason for living), やりがい (sense of fulfilment).\n\nかいも なく expresses disappointment.",
+        "vi": "かい nghĩa là giá trị hoặc kết quả của nỗ lực. Làm hậu tố: いきがい (lẽ sống), やりがい (cảm giác có ý nghĩa).\n\nかいも なく thể hiện sự thất vọng."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{毎日|まいにち} {練習|れんしゅう}した {甲斐|かい}が あって、{優勝|ゆうしょう}できた。",
+        "meaning": {
+          "en": "My daily practice paid off – I won.",
+          "vi": "Không uổng công luyện tập mỗi ngày, tôi đã vô địch."
+        }
+      },
+      {
+        "ja": "{医師|いし}たちの {努力|どりょく}の {甲斐|かい}も なく、{患者|かんじゃ}は {亡|な}くなった。",
+        "meaning": {
+          "en": "Despite the doctors' efforts, the patient died.",
+          "vi": "Bất chấp nỗ lực của các bác sĩ, bệnh nhân đã qua đời."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{徹夜|てつや}で {勉強|べんきょう}した ＿＿も なく、{試験|しけん}に {落|お}ちた。",
+        "answer": "甲斐",
+        "distractors": [
+          "せい",
+          "おかげ",
+          "わけ"
+        ],
+        "meaning": {
+          "en": "Despite studying all night, I failed the exam.",
+          "vi": "Thức trắng đêm học mà vẫn trượt, thật uổng công."
+        }
+      },
+      {
+        "ja": "この {仕事|しごと}は {大変|たいへん}だが、やり＿＿が ある。",
+        "answer": "がい",
+        "distractors": [
+          "ぎみ",
+          "がち",
+          "ぶり"
+        ],
+        "meaning": {
+          "en": "This job is tough, but rewarding.",
+          "vi": "Công việc này vất vả nhưng đáng làm."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-beku",
+    "level": "n1",
+    "pattern": "V る べく",
+    "meaning": {
+      "en": "in order to (formal)",
+      "vi": "để (trang trọng)"
+    },
+    "connection": {
+      "en": "Verb dictionary form + べく (する → すべく / するべく)",
+      "vi": "Động từ thể từ điển + べく (する → すべく / するべく)"
+    },
+    "explanation": {
+      "short": {
+        "en": "A formal ために expressing purpose: しかくを とる べく、まいにち べんきょうして いる.",
+        "vi": "Dạng trang trọng của ために chỉ mục đích: しかくを とる べく、まいにち べんきょうして いる."
+      },
+      "long": {
+        "en": "It is written and suits strong intentions. The second part isn't a request or command.\n\nべくして means “as was bound to”: おこる べくして おこった じこ.",
+        "vi": "Mang tính văn viết, hợp với ý định mạnh mẽ. Vế sau không dùng lời nhờ hay mệnh lệnh.\n\nべくして nghĩa là “tất yếu sẽ”: おこる べくして おこった じこ."
+      }
+    },
+    "related": [
+      "grammar-beki",
+      "grammar-bekarazu"
+    ],
+    "examples": [
+      {
+        "ja": "{夢|ゆめ}を {実現|じつげん}す べく、{彼|かれ}は {海外|かいがい}へ {渡|わた}った。",
+        "meaning": {
+          "en": "To realise his dream, he went abroad.",
+          "vi": "Để thực hiện ước mơ, anh ấy đã ra nước ngoài."
+        }
+      },
+      {
+        "ja": "{事故|じこ}の {原因|げんいん}を {調|しら}べる べく、{調査|ちょうさ}が {始|はじ}まった。",
+        "meaning": {
+          "en": "An investigation began to find the cause of the accident.",
+          "vi": "Cuộc điều tra đã bắt đầu để tìm ra nguyên nhân tai nạn."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{期待|きたい}に こたえる ＿＿、{全力|ぜんりょく}を {尽|つ}くした。",
+        "answer": "べく",
+        "distractors": [
+          "べき",
+          "べからず",
+          "べし"
+        ],
+        "meaning": {
+          "en": "I did my utmost to meet expectations.",
+          "vi": "Để đáp lại kỳ vọng, tôi đã dốc hết sức."
+        }
+      },
+      {
+        "ja": "{問題|もんだい}を {解決|かいけつ}す＿＿、{会議|かいぎ}が {開|ひら}かれた。",
+        "answer": "べく",
+        "distractors": [
+          "べき",
+          "べし",
+          "べからず"
+        ],
+        "meaning": {
+          "en": "A meeting was held to solve the problem.",
+          "vi": "Cuộc họp được tổ chức để giải quyết vấn đề."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-bekarazu",
+    "level": "n1",
+    "pattern": "V る べからず／べからざる",
+    "meaning": {
+      "en": "must not; do not (notices)",
+      "vi": "không được; cấm (biển báo)"
+    },
+    "connection": {
+      "en": "Verb dictionary form + べからず (する → すべからず); べからざる + noun",
+      "vi": "Động từ thể từ điển + べからず (する → すべからず); べからざる + danh từ"
+    },
+    "explanation": {
+      "short": {
+        "en": "A strong, old-fashioned prohibition seen on signs: しばふに はいる べからず (Keep off the grass).",
+        "vi": "Lệnh cấm mạnh, kiểu cổ, thấy trên biển báo: しばふに はいる べからず (Cấm giẫm lên cỏ)."
+      },
+      "long": {
+        "en": "べからざる + noun means “indispensable / unforgivable”: かく べからざる そんざい (an indispensable presence), ゆるす べからざる こうい.\n\nBoth are very formal.",
+        "vi": "べからざる + danh từ nghĩa là “không thể thiếu / không thể tha thứ”: かく べからざる そんざい (sự tồn tại không thể thiếu), ゆるす べからざる こうい.\n\nCả hai đều rất trang trọng."
+      }
+    },
+    "related": [
+      "grammar-beku"
+    ],
+    "examples": [
+      {
+        "ja": "ここに ごみを {捨|す}てる べからず。",
+        "meaning": {
+          "en": "Do not dump rubbish here.",
+          "vi": "Cấm vứt rác ở đây."
+        }
+      },
+      {
+        "ja": "{水|みず}は {生活|せいかつ}に {欠|か}く べからざる ものだ。",
+        "meaning": {
+          "en": "Water is indispensable to life.",
+          "vi": "Nước là thứ không thể thiếu trong cuộc sống."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{関係者|かんけいしゃ}{以外|いがい}、{立|た}ち{入|い}る ＿＿。",
+        "answer": "べからず",
+        "distractors": [
+          "べく",
+          "べくして",
+          "べからざる"
+        ],
+        "meaning": {
+          "en": "No entry except for authorised personnel.",
+          "vi": "Ngoài người phận sự, cấm vào."
+        }
+      },
+      {
+        "ja": "それは {許|ゆる}す べから＿＿ {行為|こうい}だ。",
+        "answer": "ざる",
+        "distractors": [
+          "ず",
+          "ずに",
+          "れる"
+        ],
+        "meaning": {
+          "en": "That is an unforgivable act.",
+          "vi": "Đó là hành vi không thể tha thứ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ga-saigo",
+    "level": "n1",
+    "pattern": "V た が 最後",
+    "meaning": {
+      "en": "once … (then it's hopeless)",
+      "vi": "một khi đã … thì (không cứu vãn được)"
+    },
+    "connection": {
+      "en": "Verb た-form + が さいご / ら さいご",
+      "vi": "Động từ thể た + が さいご / ら さいご"
+    },
+    "explanation": {
+      "short": {
+        "en": "Once something happens, a bad, irreversible result follows: かれは ねむったが さいご、なにが あっても おきない.",
+        "vi": "Một khi việc gì đó xảy ra, kết quả xấu không thể đảo ngược sẽ đến: かれは ねむったが さいご、なにが あっても おきない."
+      },
+      "long": {
+        "en": "The second part is negative and decisive. たら さいご is the conversational version.\n\nIt often describes habits or warnings.",
+        "vi": "Vế sau mang tính tiêu cực và dứt khoát. たら さいご là dạng hội thoại.\n\nThường mô tả thói quen hoặc lời cảnh báo."
+      }
+    },
+    "examples": [
+      {
+        "ja": "この {秘密|ひみつ}を {知|し}られたが {最後|さいご}、もう ここには いられない。",
+        "meaning": {
+          "en": "Once this secret gets out, I can't stay here any longer.",
+          "vi": "Một khi bí mật này bị lộ thì tôi không thể ở đây được nữa."
+        }
+      },
+      {
+        "ja": "{兄|あに}は ゲームを {始|はじ}めたら {最後|さいご}、{呼|よ}んでも {返事|へんじ}しない。",
+        "meaning": {
+          "en": "Once my brother starts a game, he won't answer even when called.",
+          "vi": "Anh tôi một khi đã chơi game thì gọi cũng không thưa."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "あの {人|ひと}に お{金|かね}を {貸|か}した ＿＿、{二度|にど}と {返|かえ}って こない。",
+        "answer": "が最後",
+        "distractors": [
+          "が早いか",
+          "や否や",
+          "そばから"
+        ],
+        "meaning": {
+          "en": "Once you lend that person money, you'll never see it again.",
+          "vi": "Một khi đã cho người đó vay tiền thì đừng mong lấy lại."
+        }
+      },
+      {
+        "ja": "{彼女|かのじょ}は {話|はな}し{始|はじ}めた＿＿ {最後|さいご}、{一時間|いちじかん}は {止|と}まらない。",
+        "answer": "が",
+        "distractors": [
+          "を",
+          "に",
+          "で"
+        ],
+        "meaning": {
+          "en": "Once she starts talking, she won't stop for an hour.",
+          "vi": "Một khi cô ấy đã bắt đầu nói thì phải một tiếng mới dừng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-taru",
+    "level": "n1",
+    "pattern": "N たる もの",
+    "meaning": {
+      "en": "anyone who is (a …) should",
+      "vi": "đã là … thì phải"
+    },
+    "connection": {
+      "en": "Noun + たる もの(は) / たる + noun",
+      "vi": "Danh từ + たる もの(は) / たる + danh từ"
+    },
+    "explanation": {
+      "short": {
+        "en": "States what someone in a role ought to be: きょうしたる ものは、せいとの もはんで あるべきだ.",
+        "vi": "Nêu điều một người ở vai trò nào đó cần phải như thế: きょうしたる ものは、せいとの もはんで あるべきだ."
+      },
+      "long": {
+        "en": "The noun is a respected role (おや, リーダー, しゃかいじん, プロ). The second part is べきだ / なければ ならない.\n\nIt is very formal and moralising.",
+        "vi": "Danh từ là vai trò được tôn trọng (おや, リーダー, しゃかいじん, プロ). Vế sau là べきだ / なければ ならない.\n\nRất trang trọng, mang tính răn dạy."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{政治家|せいじか}たる もの、{国民|こくみん}の {声|こえ}に {耳|みみ}を {傾|かたむ}けるべきだ。",
+        "meaning": {
+          "en": "A politician ought to listen to the people.",
+          "vi": "Đã là chính trị gia thì phải lắng nghe tiếng nói của người dân."
+        }
+      },
+      {
+        "ja": "プロたる もの、{言|い}い{訳|わけ}を しては ならない。",
+        "meaning": {
+          "en": "A professional must never make excuses.",
+          "vi": "Đã là chuyên nghiệp thì không được biện minh."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{親|おや}＿＿ ものは、{子|こ}どもを {守|まも}る {責任|せきにん}が ある。",
+        "answer": "たる",
+        "distractors": [
+          "っぽい",
+          "ぶる",
+          "めく"
+        ],
+        "meaning": {
+          "en": "Parents have a duty to protect their children.",
+          "vi": "Đã là cha mẹ thì có trách nhiệm bảo vệ con cái."
+        }
+      },
+      {
+        "ja": "{社会人|しゃかいじん}たる ＿＿、{時間|じかん}は {守|まも}るべきだ。",
+        "answer": "もの",
+        "distractors": [
+          "こと",
+          "わけ",
+          "はず"
+        ],
+        "meaning": {
+          "en": "A working adult should be punctual.",
+          "vi": "Đã là người đi làm thì phải đúng giờ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-nari-ni",
+    "level": "n1",
+    "pattern": "〜なりに／なりの",
+    "meaning": {
+      "en": "in one's own way; as best one can",
+      "vi": "theo cách riêng của; tùy theo khả năng"
+    },
+    "connection": {
+      "en": "Noun / plain form + なりに / なりの + noun",
+      "vi": "Danh từ / thể thông thường + なりに / なりの + danh từ"
+    },
+    "explanation": {
+      "short": {
+        "en": "Within someone's limits or position, they do their best: わたしなりに がんばった.",
+        "vi": "Trong giới hạn hoặc vị trí của mình, ai đó cố hết sức: わたしなりに がんばった."
+      },
+      "long": {
+        "en": "It acknowledges limitations while showing effort: こどもなりに かんがえて いる. それなりに means “in its own way, reasonably”.\n\nIt is common in everyday speech.",
+        "vi": "Thừa nhận giới hạn nhưng vẫn cho thấy sự nỗ lực: こどもなりに かんがえて いる. それなりに nghĩa là “ở mức tương xứng, tạm được”.\n\nPhổ biến trong văn nói hằng ngày."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{結果|けっか}は ともかく、{自分|じぶん}なりに {精一杯|せいいっぱい} やった。",
+        "meaning": {
+          "en": "Whatever the result, I did my very best in my own way.",
+          "vi": "Kết quả thế nào chưa bàn, tôi đã cố hết sức theo cách của mình."
+        }
+      },
+      {
+        "ja": "{子|こ}どもには {子|こ}どもなりの {悩|なや}みが ある。",
+        "meaning": {
+          "en": "Children have their own worries too.",
+          "vi": "Trẻ con cũng có nỗi lo của trẻ con."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼|かれ}は {彼|かれ}＿＿に {一生懸命|いっしょうけんめい} {考|かんが}えた。",
+        "answer": "なり",
+        "distractors": [
+          "ごと",
+          "ずつ",
+          "きり"
+        ],
+        "meaning": {
+          "en": "He thought hard about it in his own way.",
+          "vi": "Anh ấy đã suy nghĩ hết sức theo cách của mình."
+        }
+      },
+      {
+        "ja": "{安|やす}い {店|みせ}でも、それ＿＿の {良|よ}さが ある。",
+        "answer": "なり",
+        "distractors": [
+          "ごと",
+          "ずつ",
+          "きり"
+        ],
+        "meaning": {
+          "en": "Even a cheap shop has its own good points.",
+          "vi": "Dù là quán rẻ cũng có cái hay riêng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-kirai-ga-aru",
+    "level": "n1",
+    "pattern": "〜きらいが ある",
+    "meaning": {
+      "en": "have a (bad) tendency to",
+      "vi": "có khuynh hướng (xấu)"
+    },
+    "connection": {
+      "en": "Verb dictionary / ない-form / noun + の + きらいが ある",
+      "vi": "Động từ thể từ điển / thể ない / danh từ + の + きらいが ある"
+    },
+    "explanation": {
+      "short": {
+        "en": "Someone tends to do something undesirable: かれは ものごとを おおげさに いう きらいが ある.",
+        "vi": "Ai đó có xu hướng làm điều không hay: かれは ものごとを おおげさに いう きらいが ある."
+      },
+      "long": {
+        "en": "It's a critical, formal observation about character or habits. It's often softened with ややもすれば or とかく.\n\nCompare がちだ (more neutral, about frequency).",
+        "vi": "Là nhận xét mang tính phê phán, trang trọng về tính cách hoặc thói quen. Thường được làm mềm bằng ややもすれば hoặc とかく.\n\nSo sánh với がちだ (trung lập hơn, về tần suất)."
+      }
+    },
+    "related": [
+      "grammar-gachi"
+    ],
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {人|ひと}の {意見|いけん}を {聞|き}かない きらいが ある。",
+        "meaning": {
+          "en": "He has a tendency not to listen to others.",
+          "vi": "Anh ta có khuynh hướng không nghe ý kiến người khác."
+        }
+      },
+      {
+        "ja": "{最近|さいきん}の {若者|わかもの}は {何|なん}でも ネットに {頼|たよ}る きらいが ある。",
+        "meaning": {
+          "en": "Young people these days tend to rely on the internet for everything.",
+          "vi": "Giới trẻ gần đây có xu hướng việc gì cũng dựa vào mạng."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{部長|ぶちょう}は {物事|ものごと}を {悲観的|ひかんてき}に {考|かんが}える ＿＿が ある。",
+        "answer": "きらい",
+        "distractors": [
+          "せい",
+          "おかげ",
+          "ため"
+        ],
+        "meaning": {
+          "en": "The manager tends to think pessimistically.",
+          "vi": "Trưởng phòng có khuynh hướng suy nghĩ bi quan."
+        }
+      },
+      {
+        "ja": "{彼女|かのじょ}は {何事|なにごと}も {一人|ひとり}で {抱|かか}え{込|こ}む きらい＿＿ ある。",
+        "answer": "が",
+        "distractors": [
+          "を",
+          "に",
+          "で"
+        ],
+        "meaning": {
+          "en": "She tends to keep everything to herself.",
+          "vi": "Cô ấy có khuynh hướng ôm đồm mọi việc một mình."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-shimatsu-da",
+    "level": "n1",
+    "pattern": "〜始末だ",
+    "meaning": {
+      "en": "end up (in a bad state); to cap it all",
+      "vi": "rốt cuộc đến mức; đến nỗi"
+    },
+    "connection": {
+      "en": "Verb dictionary form + しまつだ; この / あの + しまつだ",
+      "vi": "Động từ thể từ điển + しまつだ; この / あの + しまつだ"
+    },
+    "explanation": {
+      "short": {
+        "en": "After a series of problems, the situation ends badly: さいごには けいさつまで よばれる しまつだ.",
+        "vi": "Sau một loạt rắc rối, tình hình kết thúc tồi tệ: さいごには けいさつまで よばれる しまつだ."
+      },
+      "long": {
+        "en": "It shows the speaker's exasperation. It often comes with とうとう, ついには, あげくの はてに.\n\nこの しまつだ = “and this is how it turned out”.",
+        "vi": "Thể hiện sự bực bội của người nói. Thường đi với とうとう, ついには, あげくの はてに.\n\nこの しまつだ = “và rốt cuộc ra nông nỗi này”."
+      }
+    },
+    "related": [
+      "grammar-ageku"
+    ],
+    "examples": [
+      {
+        "ja": "{弟|おとうと}は {遊|あそ}んで ばかりで、とうとう {留年|りゅうねん}する {始末|しまつ}だ。",
+        "meaning": {
+          "en": "My brother did nothing but play and ended up repeating a year.",
+          "vi": "Em trai chỉ lo chơi, rốt cuộc đến mức phải lưu ban."
+        }
+      },
+      {
+        "ja": "{何度|なんど} {注意|ちゅうい}しても {直|なお}らず、この {始末|しまつ}だ。",
+        "meaning": {
+          "en": "However many times I warned him, he didn't change – and look how it ended.",
+          "vi": "Nhắc bao lần cũng không sửa, giờ ra nông nỗi này."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼|かれ}は {借金|しゃっきん}を {重|かさ}ね、ついには {家|いえ}まで {売|う}る ＿＿だ。",
+        "answer": "始末",
+        "distractors": [
+          "次第",
+          "以上",
+          "限り"
+        ],
+        "meaning": {
+          "en": "He kept borrowing and ended up even selling his house.",
+          "vi": "Anh ta nợ chồng chất, rốt cuộc đến mức phải bán cả nhà."
+        }
+      },
+      {
+        "ja": "{夫|おっと}は {家事|かじ}を {手伝|てつだ}わない ばかりか、{文句|もんく}まで {言|い}う {始末|しまつ}＿＿。",
+        "answer": "だ",
+        "distractors": [
+          "に",
+          "を",
+          "が"
+        ],
+        "meaning": {
+          "en": "My husband not only doesn't help with chores – he even complains.",
+          "vi": "Chồng tôi không những không phụ việc nhà mà còn đến mức than phiền."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-zukume",
+    "level": "n1",
+    "pattern": "N ずくめ",
+    "meaning": {
+      "en": "full of; nothing but",
+      "vi": "toàn là; ngập tràn"
+    },
+    "connection": {
+      "en": "Noun + ずくめ",
+      "vi": "Danh từ + ずくめ"
+    },
+    "explanation": {
+      "short": {
+        "en": "Surrounded entirely by one thing: いい ことずくめの いちねん; くろずくめの ふく.",
+        "vi": "Bao quanh hoàn toàn bởi một thứ: いい ことずくめの いちねん; くろずくめの ふく."
+      },
+      "long": {
+        "en": "Common: いい ことずくめ, ごちそうずくめ, くろずくめ, きそくずくめ. Unlike だらけ, it is often positive.\n\nIt's used with a limited set of nouns.",
+        "vi": "Thường gặp: いい ことずくめ, ごちそうずくめ, くろずくめ, きそくずくめ. Khác với だらけ, thường mang nghĩa tích cực.\n\nChỉ dùng với một số danh từ nhất định."
+      }
+    },
+    "related": [
+      "grammar-darake",
+      "grammar-mamire"
+    ],
+    "examples": [
+      {
+        "ja": "{今年|ことし}は {結婚|けっこん}に {昇進|しょうしん}に、いい ことずくめだった。",
+        "meaning": {
+          "en": "This year was full of good things – marriage and a promotion.",
+          "vi": "Năm nay toàn chuyện vui, nào kết hôn, nào thăng chức."
+        }
+      },
+      {
+        "ja": "{彼|かれ}は いつも {黒|くろ}ずくめの {服装|ふくそう}を して いる。",
+        "meaning": {
+          "en": "He's always dressed entirely in black.",
+          "vi": "Anh ấy lúc nào cũng mặc toàn đồ đen."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{旅館|りょかん}の {夕食|ゆうしょく}は ごちそう＿＿だった。",
+        "answer": "ずくめ",
+        "distractors": [
+          "まみれ",
+          "っぽい",
+          "ぎみ"
+        ],
+        "meaning": {
+          "en": "Dinner at the inn was one feast after another.",
+          "vi": "Bữa tối ở lữ quán toàn là cao lương mỹ vị."
+        }
+      },
+      {
+        "ja": "この {学校|がっこう}は {規則|きそく}＿＿で、{生徒|せいと}は {窮屈|きゅうくつ}だ。",
+        "answer": "ずくめ",
+        "distractors": [
+          "まみれ",
+          "めく",
+          "ぶる"
+        ],
+        "meaning": {
+          "en": "This school is all rules, so students feel stifled.",
+          "vi": "Trường này toàn là nội quy nên học sinh thấy gò bó."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-mamire",
+    "level": "n1",
+    "pattern": "N まみれ",
+    "meaning": {
+      "en": "covered in (dirt, blood, sweat)",
+      "vi": "bê bết; lấm lem"
+    },
+    "connection": {
+      "en": "Noun (liquid or dirt) + まみれ",
+      "vi": "Danh từ (chất lỏng hoặc bụi bẩn) + まみれ"
+    },
+    "explanation": {
+      "short": {
+        "en": "The whole surface is covered with something unpleasant: あせまみれに なって はたらいた.",
+        "vi": "Toàn bộ bề mặt bị phủ bởi thứ khó chịu: あせまみれに なって はたらいた."
+      },
+      "long": {
+        "en": "Common: どろ, あせ, ち, ほこり, あぶら. Unlike だらけ, it is used only for things stuck all over a surface.\n\nAbstract: しゃっきんまみれ (buried in debt).",
+        "vi": "Thường gặp: どろ, あせ, ち, ほこり, あぶら. Khác với だらけ, chỉ dùng cho thứ bám khắp bề mặt.\n\nTrừu tượng: しゃっきんまみれ (ngập trong nợ nần)."
+      }
+    },
+    "related": [
+      "grammar-darake",
+      "grammar-zukume"
+    ],
+    "examples": [
+      {
+        "ja": "{子|こ}どもたちは {泥|どろ}まみれに なって {遊|あそ}んで いた。",
+        "meaning": {
+          "en": "The children were playing, covered in mud.",
+          "vi": "Bọn trẻ chơi đùa người lấm lem bùn đất."
+        }
+      },
+      {
+        "ja": "{倉庫|そうこ}の {奥|おく}から ほこりまみれの {箱|はこ}が {出|で}て きた。",
+        "meaning": {
+          "en": "A dust-covered box turned up at the back of the storeroom.",
+          "vi": "Từ trong góc kho lôi ra một chiếc hộp phủ đầy bụi."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{夏|なつ}の {工事|こうじ}{現場|げんば}で {汗|あせ}＿＿に なって {働|はたら}いた。",
+        "answer": "まみれ",
+        "distractors": [
+          "ずくめ",
+          "めく",
+          "ぶり"
+        ],
+        "meaning": {
+          "en": "I worked at a summer construction site, drenched in sweat.",
+          "vi": "Tôi làm việc ở công trường mùa hè, mồ hôi nhễ nhại."
+        }
+      },
+      {
+        "ja": "{事故|じこ}の {後|あと}、{彼|かれ}は {血|ち}＿＿で {倒|たお}れて いた。",
+        "answer": "まみれ",
+        "distractors": [
+          "ずくめ",
+          "ぶる",
+          "がてら"
+        ],
+        "meaning": {
+          "en": "After the accident, he lay covered in blood.",
+          "vi": "Sau tai nạn, anh ấy nằm gục, người bê bết máu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-meku",
+    "level": "n1",
+    "pattern": "N めく",
+    "meaning": {
+      "en": "show signs of; -ish",
+      "vi": "có dáng dấp; mang vẻ"
+    },
+    "connection": {
+      "en": "Noun + めく / めいた + noun",
+      "vi": "Danh từ + めく / めいた + danh từ"
+    },
+    "explanation": {
+      "short": {
+        "en": "Something starts to feel like or resemble something: はるめいて きた (it's becoming spring-like).",
+        "vi": "Điều gì đó bắt đầu có cảm giác hoặc dáng vẻ giống: はるめいて きた (đã có dáng xuân)."
+      },
+      "long": {
+        "en": "Common: はるめく, ときめく, ひにくめいた (sarcastic), なぞめいた (mysterious), じょうだんめかして. Used with limited nouns.\n\nCompare らしい and っぽい.",
+        "vi": "Thường gặp: はるめく, ときめく, ひにくめいた (mỉa mai), なぞめいた (bí ẩn), じょうだんめかして. Chỉ dùng với một số danh từ.\n\nSo sánh với らしい và っぽい."
+      }
+    },
+    "related": [
+      "grammar-ppoi"
+    ],
+    "examples": [
+      {
+        "ja": "{日差|ひざ}しが {暖|あたた}かく なり、すっかり {春|はる}めいて きた。",
+        "meaning": {
+          "en": "The sunshine has grown warm; it feels quite spring-like now.",
+          "vi": "Nắng đã ấm lên, trời đã mang đậm dáng xuân."
+        }
+      },
+      {
+        "ja": "{彼|かれ}は {皮肉|ひにく}めいた {笑|わら}いを {浮|う}かべた。",
+        "meaning": {
+          "en": "He gave a slightly sarcastic smile.",
+          "vi": "Anh ta nở một nụ cười có vẻ mỉa mai."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼女|かのじょ}は {謎|なぞ}＿＿ {言葉|ことば}を {残|のこ}して {去|さ}った。",
+        "answer": "めいた",
+        "distractors": [
+          "まみれの",
+          "ずくめの",
+          "ぶった"
+        ],
+        "meaning": {
+          "en": "She left with some mysterious words.",
+          "vi": "Cô ấy rời đi, để lại những lời đầy bí ẩn."
+        }
+      },
+      {
+        "ja": "{風|かぜ}に {秋|あき}＿＿ {気配|けはい}が {感|かん}じられる。",
+        "answer": "めいた",
+        "distractors": [
+          "まみれた",
+          "ずくめた",
+          "ぶった"
+        ],
+        "meaning": {
+          "en": "There's an autumnal feel in the wind.",
+          "vi": "Trong gió đã cảm nhận được hơi thu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-buru",
+    "level": "n1",
+    "pattern": "〜ぶる",
+    "meaning": {
+      "en": "act as if; pretend to be (affected)",
+      "vi": "làm ra vẻ; ra vẻ"
+    },
+    "connection": {
+      "en": "Noun / い-adj stem / な-adj stem + ぶる",
+      "vi": "Danh từ / gốc tính từ い / gốc tính từ な + ぶる"
+    },
+    "explanation": {
+      "short": {
+        "en": "Someone puts on airs, behaving as if they had a quality: えらぶる (act important), いいこぶる.",
+        "vi": "Ai đó làm ra vẻ như mình có phẩm chất nào đó: えらぶる (ra vẻ ta đây), いいこぶる."
+      },
+      "long": {
+        "en": "It is critical and implies the behaviour is fake. Common: えらぶる, がくしゃぶる, じょうひんぶる, もったいぶる (be self-important).\n\nCompare ふりを する (neutral pretending).",
+        "vi": "Mang tính phê phán, hàm ý hành vi là giả tạo. Thường gặp: えらぶる, がくしゃぶる, じょうひんぶる, もったいぶる (làm bộ quan trọng).\n\nSo sánh với ふりを する (giả vờ trung lập)."
+      }
+    },
+    "related": [
+      "grammar-furi-wo-suru"
+    ],
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {少|すこ}し {出世|しゅっせ}した だけで {偉|えら}ぶって いる。",
+        "meaning": {
+          "en": "He's acting important after just a small promotion.",
+          "vi": "Mới thăng tiến chút xíu mà anh ta đã ra vẻ ta đây."
+        }
+      },
+      {
+        "ja": "もったいぶらないで、{早|はや}く {教|おし}えて よ。",
+        "meaning": {
+          "en": "Stop being coy and just tell me.",
+          "vi": "Đừng làm bộ nữa, nói nhanh đi."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼女|かのじょ}は {人前|ひとまえ}では {上品|じょうひん}＿＿ いる。",
+        "answer": "ぶって",
+        "distractors": [
+          "めいて",
+          "まみれて",
+          "ずくめて"
+        ],
+        "meaning": {
+          "en": "In front of others, she puts on refined airs.",
+          "vi": "Trước mặt người khác, cô ấy làm ra vẻ thanh lịch."
+        }
+      },
+      {
+        "ja": "{学者|がくしゃ}＿＿ {話|はな}し{方|かた}が {鼻|はな}に つく。",
+        "answer": "ぶった",
+        "distractors": [
+          "まみれの",
+          "ずくめの",
+          "がてらの"
+        ],
+        "meaning": {
+          "en": "His scholarly, pompous way of talking is irritating.",
+          "vi": "Cách nói chuyện làm ra vẻ học giả thật khó chịu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-kagiri-da",
+    "level": "n1",
+    "pattern": "〜限りだ",
+    "meaning": {
+      "en": "extremely; I feel so …",
+      "vi": "… vô cùng; thật là …"
+    },
+    "connection": {
+      "en": "い-adj / な-adj + な / noun + の + かぎりだ",
+      "vi": "Tính từ い / tính từ な + な / danh từ + の + かぎりだ"
+    },
+    "explanation": {
+      "short": {
+        "en": "The speaker's feeling is at its peak: みなさんに あえて、うれしい かぎりです.",
+        "vi": "Cảm xúc của người nói ở mức cao nhất: みなさんに あえて、うれしい かぎりです."
+      },
+      "long": {
+        "en": "It's used with emotion adjectives about the speaker's own feelings: うれしい, さびしい, こころぼそい, うらやましい, ざんねんな.\n\nIt is formal and somewhat literary.",
+        "vi": "Dùng với tính từ cảm xúc về cảm xúc của chính người nói: うれしい, さびしい, こころぼそい, うらやましい, ざんねんな.\n\nMang tính trang trọng, hơi văn chương."
+      }
+    },
+    "related": [
+      "grammar-kagiri"
+    ],
+    "examples": [
+      {
+        "ja": "{長年|ながねん}の {友人|ゆうじん}が {遠|とお}くへ {行|い}って しまい、{寂|さび}しい {限|かぎ}りだ。",
+        "meaning": {
+          "en": "My old friend has moved far away, and I feel so lonely.",
+          "vi": "Người bạn lâu năm đã đi xa, tôi thấy cô đơn vô cùng."
+        }
+      },
+      {
+        "ja": "{皆様|みなさま}に {応援|おうえん}して いただき、{心強|こころづよ}い {限|かぎ}りです。",
+        "meaning": {
+          "en": "Your support is truly reassuring.",
+          "vi": "Được mọi người ủng hộ, tôi thấy vô cùng vững dạ."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{一人|ひとり}で {海外|かいがい}に {住|す}める なんて、{羨|うらや}ましい ＿＿だ。",
+        "answer": "限り",
+        "distractors": [
+          "極み",
+          "まで",
+          "しまつ"
+        ],
+        "meaning": {
+          "en": "Living abroad on your own – I'm so envious.",
+          "vi": "Được một mình sống ở nước ngoài, thật đáng ghen tị vô cùng."
+        }
+      },
+      {
+        "ja": "{試合|しあい}に {負|ま}けて、{残念|ざんねん}＿＿ {限|かぎ}りだ。",
+        "answer": "な",
+        "distractors": [
+          "の",
+          "だ",
+          "に"
+        ],
+        "meaning": {
+          "en": "We lost the match – it's such a shame.",
+          "vi": "Thua trận, thật đáng tiếc vô cùng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-te-yamanai",
+    "level": "n1",
+    "pattern": "V て やまない",
+    "meaning": {
+      "en": "never cease to; sincerely (hope)",
+      "vi": "không ngừng; luôn luôn (mong)"
+    },
+    "connection": {
+      "en": "Verb て-form + やまない",
+      "vi": "Động từ thể て + やまない"
+    },
+    "explanation": {
+      "short": {
+        "en": "A strong, lasting feeling: みなさまの ごけんこうを ねがって やみません.",
+        "vi": "Một cảm xúc mạnh mẽ, bền bỉ: みなさまの ごけんこうを ねがって やみません."
+      },
+      "long": {
+        "en": "Used with verbs of wishing and feeling: ねがう, いのる, あいする, きたいする, そんけいする. It's formal and common in speeches and letters.\n\nIt's not used for physical actions.",
+        "vi": "Dùng với động từ chỉ mong ước, cảm xúc: ねがう, いのる, あいする, きたいする, そんけいする. Trang trọng, phổ biến trong phát biểu và thư từ.\n\nKhông dùng cho hành động vật lý."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{皆様|みなさま}の ご{活躍|かつやく}を {願|ねが}って やみません。",
+        "meaning": {
+          "en": "I sincerely wish you all every success.",
+          "vi": "Tôi luôn mong mọi người thành công."
+        }
+      },
+      {
+        "ja": "{彼|かれ}は {生涯|しょうがい}、{故郷|こきょう}を {愛|あい}して やまなかった。",
+        "meaning": {
+          "en": "He loved his hometown all his life.",
+          "vi": "Suốt đời, ông ấy không ngừng yêu quê hương."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{二人|ふたり}の {幸|しあわ}せを {祈|いの}って ＿＿。",
+        "answer": "やみません",
+        "distractors": [
+          "やめません",
+          "とまりません",
+          "いられません"
+        ],
+        "meaning": {
+          "en": "I sincerely pray for your happiness together.",
+          "vi": "Tôi luôn cầu chúc hạnh phúc cho hai bạn."
+        }
+      },
+      {
+        "ja": "{若|わか}い {選手|せんしゅ}たちの {成長|せいちょう}を {期待|きたい}し＿＿ やまない。",
+        "answer": "て",
+        "distractors": [
+          "に",
+          "で",
+          "も"
+        ],
+        "meaning": {
+          "en": "I have high hopes for the young athletes' growth.",
+          "vi": "Tôi luôn kỳ vọng vào sự trưởng thành của các vận động viên trẻ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-te-kara-to-iu-mono",
+    "level": "n1",
+    "pattern": "V て から と いう もの",
+    "meaning": {
+      "en": "ever since (with a big change)",
+      "vi": "kể từ khi … (thay đổi hẳn)"
+    },
+    "connection": {
+      "en": "Verb て-form + から と いう もの",
+      "vi": "Động từ thể て + から と いう もの"
+    },
+    "explanation": {
+      "short": {
+        "en": "A significant event caused a lasting change: こどもが うまれて から と いう もの、せいかつが いっぺんした.",
+        "vi": "Một sự kiện quan trọng gây ra thay đổi lâu dài: こどもが うまれて から と いう もの、せいかつが いっぺんした."
+      },
+      "long": {
+        "en": "It's stronger and more emotional than て いらい. The second part describes a continuing new state.\n\nIt is written and narrative.",
+        "vi": "Mạnh và cảm xúc hơn て いらい. Vế sau mô tả trạng thái mới kéo dài.\n\nMang tính văn viết, tự sự."
+      }
+    },
+    "related": [
+      "grammar-te-irai"
+    ],
+    "examples": [
+      {
+        "ja": "{犬|いぬ}を {飼|か}い{始|はじ}めて から と いう もの、{毎朝|まいあさ} {散歩|さんぽ}する ように なった。",
+        "meaning": {
+          "en": "Ever since I got a dog, I go for a walk every morning.",
+          "vi": "Kể từ khi nuôi chó, sáng nào tôi cũng đi dạo."
+        }
+      },
+      {
+        "ja": "{彼女|かのじょ}に {出会|であ}って から と いう もの、{彼|かれ}は すっかり {明|あか}るく なった。",
+        "meaning": {
+          "en": "Ever since meeting her, he's become a completely cheerful person.",
+          "vi": "Kể từ khi gặp cô ấy, anh ấy trở nên vui vẻ hẳn."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{田舎|いなか}に {引|ひ}っ{越|こ}して から と いう ＿＿、{体|からだ}の {調子|ちょうし}が いい。",
+        "answer": "もの",
+        "distractors": [
+          "こと",
+          "わけ",
+          "ところ"
+        ],
+        "meaning": {
+          "en": "Ever since moving to the countryside, I've felt in great shape.",
+          "vi": "Kể từ khi chuyển về quê, sức khỏe tôi tốt hẳn."
+        }
+      },
+      {
+        "ja": "{禁煙|きんえん}して ＿＿と いう もの、{食事|しょくじ}が おいしく なった。",
+        "answer": "から",
+        "distractors": [
+          "まで",
+          "ので",
+          "ほど"
+        ],
+        "meaning": {
+          "en": "Ever since I quit smoking, food has tasted better.",
+          "vi": "Kể từ khi bỏ thuốc, đồ ăn ngon hẳn lên."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ikan-de",
+    "level": "n1",
+    "pattern": "N いかんで／いかんに よって／いかんに かかわらず",
+    "meaning": {
+      "en": "depending on / regardless of",
+      "vi": "tùy thuộc vào / bất kể"
+    },
+    "connection": {
+      "en": "Noun + (の) いかんで / いかんに よって / いかんに かかわらず / いかんを とわず",
+      "vi": "Danh từ + (の) いかんで / いかんに よって / いかんに かかわらず / いかんを とわず"
+    },
+    "explanation": {
+      "short": {
+        "en": "A formal 次第: けっかの いかんで、けいかくを かえる. With かかわらず / とわず: regardless of.",
+        "vi": "Dạng trang trọng của 次第: けっかの いかんで、けいかくを かえる. Với かかわらず / とわず: bất kể."
+      },
+      "long": {
+        "en": "It is used in official documents and notices: りゆうの いかんを とわず、へんきん できません (no refunds for any reason).\n\nThe noun is something whose content can vary: せいせき, けっか, りゆう, たいど.",
+        "vi": "Dùng trong văn bản chính thức và thông báo: りゆうの いかんを とわず、へんきん できません (không hoàn tiền với bất kỳ lý do nào).\n\nDanh từ là thứ có nội dung thay đổi: せいせき, けっか, りゆう, たいど."
+      }
+    },
+    "related": [
+      "grammar-shidai-de",
+      "grammar-wo-towazu"
+    ],
+    "examples": [
+      {
+        "ja": "{試験|しけん}の {結果|けっか}いかんで、{進学|しんがく}できるか どうかが {決|き}まる。",
+        "meaning": {
+          "en": "Whether you can advance depends on the exam results.",
+          "vi": "Có được học lên hay không tùy thuộc vào kết quả thi."
+        }
+      },
+      {
+        "ja": "{理由|りゆう}の いかんを {問|と}わず、{返品|へんぴん}は お{受|う}けできません。",
+        "meaning": {
+          "en": "Returns are not accepted for any reason.",
+          "vi": "Bất kể lý do gì, chúng tôi không nhận trả hàng."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{本人|ほんにん}の {態度|たいど} ＿＿で、{処分|しょぶん}が {変|か}わる。",
+        "answer": "いかん",
+        "distractors": [
+          "ごとき",
+          "なり",
+          "たる"
+        ],
+        "meaning": {
+          "en": "The penalty will depend on the person's attitude.",
+          "vi": "Hình thức xử lý thay đổi tùy theo thái độ của người đó."
+        }
+      },
+      {
+        "ja": "{国籍|こくせき}の いかん＿＿ かかわらず、{応募|おうぼ}できます。",
+        "answer": "に",
+        "distractors": [
+          "を",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "You may apply regardless of nationality.",
+          "vi": "Bất kể quốc tịch nào cũng có thể ứng tuyển."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-nai-made-mo",
+    "level": "n1",
+    "pattern": "V ない までも",
+    "meaning": {
+      "en": "even if not …, at least",
+      "vi": "dù không đến mức … thì ít nhất"
+    },
+    "connection": {
+      "en": "Verb ない-form + までも",
+      "vi": "Động từ thể ない + までも"
+    },
+    "explanation": {
+      "short": {
+        "en": "Lowers the bar: not the ideal, but at least something: まいにち とは いわない までも、しゅうに いちどは れんらくして.",
+        "vi": "Hạ thấp yêu cầu: không phải lý tưởng nhưng ít nhất là: まいにち とは いわない までも、しゅうに いちどは れんらくして."
+      },
+      "long": {
+        "en": "The second part often contains せめて, 〜ぐらいは, or a request/obligation.\n\nA common chunk is 〜とは いわない までも.",
+        "vi": "Vế sau thường có せめて, 〜ぐらいは, hoặc lời nhờ/nghĩa vụ.\n\nCụm hay gặp là 〜とは いわない までも."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{優勝|ゆうしょう}は できない までも、{決勝|けっしょう}には {進|すす}みたい。",
+        "meaning": {
+          "en": "Even if we can't win, I at least want to reach the final.",
+          "vi": "Dù không vô địch được thì ít nhất cũng muốn vào chung kết."
+        }
+      },
+      {
+        "ja": "{毎日|まいにち}とは {言|い}わない までも、{週|しゅう}に {一度|いちど}は {運動|うんどう}した {方|ほう}が いい。",
+        "meaning": {
+          "en": "Not necessarily every day, but you should exercise at least once a week.",
+          "vi": "Không nói là mỗi ngày, nhưng ít nhất mỗi tuần nên vận động một lần."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{満点|まんてん}は {取|と}れない ＿＿、{合格点|ごうかくてん}は {取|と}りたい。",
+        "answer": "までも",
+        "distractors": [
+          "ばかりか",
+          "どころか",
+          "だけに"
+        ],
+        "meaning": {
+          "en": "Even if I can't get full marks, I want at least a passing score.",
+          "vi": "Dù không được điểm tuyệt đối thì ít nhất cũng muốn đủ điểm đỗ."
+        }
+      },
+      {
+        "ja": "{手伝|てつだ}わ＿＿ までも、{邪魔|じゃま}は しないで ほしい。",
+        "answer": "ない",
+        "distractors": [
+          "ず",
+          "ないで",
+          "なく"
+        ],
+        "meaning": {
+          "en": "Even if you won't help, at least don't get in the way.",
+          "vi": "Dù không giúp thì ít nhất cũng đừng cản trở."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-you-ga",
+    "level": "n1",
+    "pattern": "〜（よ）う が／（よ）う と",
+    "meaning": {
+      "en": "no matter (what / how)",
+      "vi": "cho dù … thế nào đi nữa"
+    },
+    "connection": {
+      "en": "Verb volitional form + が / と; い-adj 〜かろう + が; noun / な-adj + だろう + が",
+      "vi": "Động từ thể ý chí + が / と; tính từ い 〜かろう + が; danh từ / tính từ な + だろう + が"
+    },
+    "explanation": {
+      "short": {
+        "en": "Whatever happens, the conclusion stays the same: だれが なんと いおうと、わたしは いく.",
+        "vi": "Dù chuyện gì xảy ra, kết luận vẫn không đổi: だれが なんと いおうと、わたしは いく."
+      },
+      "long": {
+        "en": "Often with question words (どんなに, だれが, なにを). Paired form: 〜ようが 〜まいが (whether or not): いこうが いくまいが.\n\nIt is emphatic and slightly formal.",
+        "vi": "Thường đi với từ để hỏi (どんなに, だれが, なにを). Dạng cặp: 〜ようが 〜まいが (dù có hay không): いこうが いくまいが.\n\nMang tính nhấn mạnh, hơi trang trọng."
+      }
+    },
+    "related": [
+      "grammar-mai"
+    ],
+    "examples": [
+      {
+        "ja": "{誰|だれ}に {反対|はんたい}されようと、{自分|じぶん}の {道|みち}を {進|すす}む。",
+        "meaning": {
+          "en": "No matter who opposes me, I'll follow my own path.",
+          "vi": "Dù bị ai phản đối, tôi vẫn đi con đường của mình."
+        }
+      },
+      {
+        "ja": "{君|きみ}が {行|い}こうが {行|い}くまいが、{私|わたし}には {関係|かんけい}ない。",
+        "meaning": {
+          "en": "Whether you go or not has nothing to do with me.",
+          "vi": "Cậu đi hay không chẳng liên quan đến tôi."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "どんなに {苦|くる}しかろう＿＿、{最後|さいご}まで やり{抜|ぬ}く。",
+        "answer": "が",
+        "distractors": [
+          "を",
+          "に",
+          "で"
+        ],
+        "meaning": {
+          "en": "However hard it is, I'll see it through.",
+          "vi": "Dù khổ cực thế nào, tôi cũng làm đến cùng."
+        }
+      },
+      {
+        "ja": "{雨|あめ}が {降|ふ}ろうが {降|ふ}る＿＿が、{試合|しあい}は {行|おこな}う。",
+        "answer": "まい",
+        "distractors": [
+          "ない",
+          "べき",
+          "よう"
+        ],
+        "meaning": {
+          "en": "Rain or no rain, the match will go ahead.",
+          "vi": "Dù mưa hay không, trận đấu vẫn diễn ra."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-gatera",
+    "level": "n1",
+    "pattern": "N がてら",
+    "meaning": {
+      "en": "while; on the way; combining with",
+      "vi": "nhân tiện; kết hợp"
+    },
+    "connection": {
+      "en": "Noun (する-noun) / verb ます-stem + がてら",
+      "vi": "Danh từ (danh từ する) / gốc ます + がてら"
+    },
+    "explanation": {
+      "short": {
+        "en": "Doing one thing while also doing another: さんぽがてら、パンを かいに いった.",
+        "vi": "Làm một việc đồng thời kết hợp làm việc khác: さんぽがてら、パンを かいに いった."
+      },
+      "long": {
+        "en": "The second verb is usually movement (いく, くる, あるく). The first action is the main purpose.\n\nCompare ついでに (more casual) and かたがた (more formal).",
+        "vi": "Động từ thứ hai thường là di chuyển (いく, くる, あるく). Hành động đầu là mục đích chính.\n\nSo sánh với ついでに (thân mật hơn) và かたがた (trang trọng hơn)."
+      }
+    },
+    "related": [
+      "grammar-tsuide-ni"
+    ],
+    "examples": [
+      {
+        "ja": "{散歩|さんぽ}がてら、{郵便局|ゆうびんきょく}に {寄|よ}った。",
+        "meaning": {
+          "en": "I dropped by the post office while out for a walk.",
+          "vi": "Nhân tiện đi dạo, tôi ghé qua bưu điện."
+        }
+      },
+      {
+        "ja": "{駅|えき}まで {送|おく}りがてら、{少|すこ}し {話|はなし}を した。",
+        "meaning": {
+          "en": "We chatted a bit as I saw her off to the station.",
+          "vi": "Nhân tiện tiễn ra ga, chúng tôi nói chuyện một chút."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{買|か}い{物|もの}＿＿、{新|あたら}しい {店|みせ}を {見|み}て きた。",
+        "answer": "がてら",
+        "distractors": [
+          "まみれ",
+          "ずくめ",
+          "めく"
+        ],
+        "meaning": {
+          "en": "While shopping, I had a look at the new store.",
+          "vi": "Nhân tiện đi mua sắm, tôi ghé xem cửa hàng mới."
+        }
+      },
+      {
+        "ja": "{花見|はなみ}＿＿、{公園|こうえん}で お{弁当|べんとう}を {食|た}べた。",
+        "answer": "がてら",
+        "distractors": [
+          "ぶって",
+          "めいて",
+          "まみれ"
+        ],
+        "meaning": {
+          "en": "We ate lunch in the park while enjoying the cherry blossoms.",
+          "vi": "Nhân tiện ngắm hoa, chúng tôi ăn cơm hộp ở công viên."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-kara-ni-shite",
+    "level": "n1",
+    "pattern": "N から して",
+    "meaning": {
+      "en": "starting with; even (just) … (so the rest too)",
+      "vi": "ngay từ …; chỉ riêng … đã"
+    },
+    "connection": {
+      "en": "Noun + から して",
+      "vi": "Danh từ + から して"
+    },
+    "explanation": {
+      "short": {
+        "en": "Picks one basic example to show the whole is the same: かれは ふくそうから して だらしない.",
+        "vi": "Chọn một ví dụ cơ bản để cho thấy tổng thể cũng vậy: かれは ふくそうから して だらしない."
+      },
+      "long": {
+        "en": "It usually carries a negative evaluation: even the most basic part is bad, so the rest is surely bad too. It can also give grounds for a judgement: あの たいどから して、はんせいして いない.\n\nIt is conversational but emphatic.",
+        "vi": "Thường mang đánh giá tiêu cực: ngay phần cơ bản nhất đã tệ thì phần còn lại chắc cũng vậy. Cũng có thể nêu căn cứ cho nhận định: あの たいどから して、はんせいして いない.\n\nMang tính hội thoại nhưng nhấn mạnh."
+      }
+    },
+    "examples": [
+      {
+        "ja": "あの {店|みせ}は {店員|てんいん}の {挨拶|あいさつ}から して {感|かん}じが {悪|わる}い。",
+        "meaning": {
+          "en": "That shop is unpleasant, starting with how the staff greet you.",
+          "vi": "Cửa hàng đó ngay từ câu chào của nhân viên đã khó chịu."
+        }
+      },
+      {
+        "ja": "この {映画|えいが}は タイトルから して {面白|おもしろ}そうだ。",
+        "meaning": {
+          "en": "Even the title of this film makes it look interesting.",
+          "vi": "Bộ phim này chỉ riêng cái tên đã thấy hấp dẫn."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼|かれ}の {話|はなし}は {最初|さいしょ}＿＿ {嘘|うそ}っぽい。",
+        "answer": "からして",
+        "distractors": [
+          "までして",
+          "ほどして",
+          "だけして"
+        ],
+        "meaning": {
+          "en": "His story sounds false right from the start.",
+          "vi": "Câu chuyện của anh ta ngay từ đầu đã có vẻ dối trá."
+        }
+      },
+      {
+        "ja": "この {料理|りょうり}は {見|み}た{目|め}から ＿＿ おいしそうだ。",
+        "answer": "して",
+        "distractors": [
+          "なって",
+          "あって",
+          "いって"
+        ],
+        "meaning": {
+          "en": "This dish looks delicious just from its appearance.",
+          "vi": "Món này chỉ nhìn bề ngoài đã thấy ngon."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ni-shite",
+    "level": "n1",
+    "pattern": "N に して",
+    "meaning": {
+      "en": "even (a …); only at (the age of)",
+      "vi": "ngay cả; mãi đến (tuổi …) mới"
+    },
+    "connection": {
+      "en": "Noun + に して",
+      "vi": "Danh từ + に して"
+    },
+    "explanation": {
+      "short": {
+        "en": "Two uses: even an expert couldn't (プロに して この しっぱい), or something happened only at a late point (60さいに して はじめて けっこんした).",
+        "vi": "Hai cách dùng: đến cả chuyên gia cũng không (プロに して この しっぱい), hoặc việc chỉ xảy ra vào thời điểm muộn (60さいに して はじめて けっこんした)."
+      },
+      "long": {
+        "en": "With ages and counts it stresses lateness or rarity: 5かいめに して やっと ごうかくした. With roles: かれに して はじめて できる ことだ (only he could do it).\n\nIt is formal.",
+        "vi": "Với tuổi và số lần, nhấn mạnh sự muộn màng hoặc hiếm có: 5かいめに して やっと ごうかくした. Với vai trò: かれに して はじめて できる ことだ (chỉ anh ấy mới làm được).\n\nMang tính trang trọng."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{彼|かれ}は 40{歳|さい}に して {初|はじ}めて {海外|かいがい}に {行|い}った。",
+        "meaning": {
+          "en": "He went abroad for the first time at the age of forty.",
+          "vi": "Mãi đến 40 tuổi anh ấy mới lần đầu ra nước ngoài."
+        }
+      },
+      {
+        "ja": "この {技術|ぎじゅつ}は {長年|ながねん}の {経験|けいけん}を {持|も}つ {彼|かれ}に して {初|はじ}めて {可能|かのう}だ。",
+        "meaning": {
+          "en": "Only someone with his years of experience could achieve this technique.",
+          "vi": "Kỹ thuật này chỉ người có nhiều năm kinh nghiệm như anh ấy mới làm được."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{五回目|ごかいめ}に ＿＿、やっと {試験|しけん}に {合格|ごうかく}した。",
+        "answer": "して",
+        "distractors": [
+          "とって",
+          "おいて",
+          "ついて"
+        ],
+        "meaning": {
+          "en": "I finally passed the exam on my fifth attempt.",
+          "vi": "Phải đến lần thứ năm tôi mới đỗ kỳ thi."
+        }
+      },
+      {
+        "ja": "ベテラン＿＿ して、この {失敗|しっぱい}は {信|しん}じがたい。",
+        "answer": "に",
+        "distractors": [
+          "を",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "For a veteran to make this mistake is hard to believe.",
+          "vi": "Đến cả người kỳ cựu mà mắc lỗi này thì thật khó tin."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-goto-ki",
+    "level": "n1",
+    "pattern": "N ごとき／ごとく",
+    "meaning": {
+      "en": "like; such as (literary / dismissive)",
+      "vi": "như; hạng như (văn chương / coi thường)"
+    },
+    "connection": {
+      "en": "Noun + の + ごとく / ごとき + noun; verb plain form + (が) ごとく",
+      "vi": "Danh từ + の + ごとく / ごとき + danh từ; động từ thể thông thường + (が) ごとく"
+    },
+    "explanation": {
+      "short": {
+        "en": "A literary ように / ような: ゆめの ごとく; a dismissive “the likes of”: おまえごときに まける わけが ない.",
+        "vi": "Dạng văn chương của ように / ような: ゆめの ごとく; và nghĩa coi thường “hạng như”: おまえごときに まける わけが ない."
+      },
+      "long": {
+        "en": "ごとく is adverbial, ごとき modifies nouns. Directly after a noun (without の), ごとき expresses contempt or humility: わたしごときに は もったいない.\n\nIt is literary.",
+        "vi": "ごとく dùng như trạng từ, ごとき bổ nghĩa cho danh từ. Ngay sau danh từ (không có の), ごとき thể hiện sự khinh thường hoặc khiêm tốn: わたしごときに は もったいない.\n\nMang tính văn chương."
+      }
+    },
+    "related": [
+      "grammar-you-na-example"
+    ],
+    "examples": [
+      {
+        "ja": "{時|とき}は {矢|や}の ごとく {過|す}ぎて いく。",
+        "meaning": {
+          "en": "Time flies like an arrow.",
+          "vi": "Thời gian trôi nhanh như tên bắn."
+        }
+      },
+      {
+        "ja": "{私|わたし}ごときに、そんな {大役|たいやく}は {務|つと}まりません。",
+        "meaning": {
+          "en": "Someone like me isn't up to such an important role.",
+          "vi": "Hạng như tôi không gánh nổi vai trò quan trọng như vậy."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{彼|かれ}は {何|なに}も なかったかの ＿＿ {振|ふ}る{舞|ま}った。",
+        "answer": "ごとく",
+        "distractors": [
+          "ごとき",
+          "ごと",
+          "ごとし"
+        ],
+        "meaning": {
+          "en": "He behaved as if nothing had happened.",
+          "vi": "Anh ta cư xử như thể không có chuyện gì."
+        }
+      },
+      {
+        "ja": "{君|きみ}＿＿に {負|ま}ける わけが ない。",
+        "answer": "ごとき",
+        "distractors": [
+          "ごとく",
+          "ごとし",
+          "ごと"
+        ],
+        "meaning": {
+          "en": "There is no way I would lose to the likes of you.",
+          "vi": "Không đời nào tôi lại thua hạng như cậu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-made-shite",
+    "level": "n1",
+    "pattern": "N まで して／V て まで",
+    "meaning": {
+      "en": "go so far as to",
+      "vi": "đến mức phải; thậm chí còn"
+    },
+    "connection": {
+      "en": "Noun + まで して; verb て-form + まで",
+      "vi": "Danh từ + まで して; động từ thể て + まで"
+    },
+    "explanation": {
+      "short": {
+        "en": "Someone goes to an extreme to achieve something: しゃっきんまで して、くるまを かった.",
+        "vi": "Ai đó làm đến mức cực đoan để đạt được điều gì: しゃっきんまで して、くるまを かった."
+      },
+      "long": {
+        "en": "It often implies criticism or questions whether it's worth it: ねる じかんを けずって まで はたらく ひつようが あるのか.\n\nIt can also express admiration for dedication.",
+        "vi": "Thường hàm ý phê phán hoặc đặt câu hỏi liệu có đáng không: ねる じかんを けずって まで はたらく ひつようが あるのか.\n\nCũng có thể thể hiện sự ngưỡng mộ trước sự cống hiến."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{徹夜|てつや}まで して {準備|じゅんび}したのに、{発表|はっぴょう}は {中止|ちゅうし}に なった。",
+        "meaning": {
+          "en": "I even stayed up all night preparing, but the presentation was cancelled.",
+          "vi": "Thậm chí đã thức trắng đêm chuẩn bị mà buổi thuyết trình lại bị hủy."
+        }
+      },
+      {
+        "ja": "{友|とも}だちを {裏切|うらぎ}って まで、{成功|せいこう}したくない。",
+        "meaning": {
+          "en": "I don't want success if it means betraying my friends.",
+          "vi": "Tôi không muốn thành công đến mức phải phản bội bạn bè."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{行列|ぎょうれつ}に {三時間|さんじかん} {並|なら}んで ＿＿ {食|た}べたい とは {思|おも}わない。",
+        "answer": "まで",
+        "distractors": [
+          "ほど",
+          "きり",
+          "ずつ"
+        ],
+        "meaning": {
+          "en": "I wouldn't queue three hours just to eat it.",
+          "vi": "Tôi không muốn xếp hàng đến ba tiếng chỉ để ăn."
+        }
+      },
+      {
+        "ja": "{借金|しゃっきん}まで ＿＿、{留学|りゅうがく}する {価値|かち}は あるのか。",
+        "answer": "して",
+        "distractors": [
+          "なって",
+          "あって",
+          "いって"
+        ],
+        "meaning": {
+          "en": "Is studying abroad worth going into debt for?",
+          "vi": "Có đáng đi du học đến mức phải vay nợ không?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-ni-itatte-wa",
+    "level": "n1",
+    "pattern": "N に 至っては／に 至るまで",
+    "meaning": {
+      "en": "as for (the extreme case) / down to; even",
+      "vi": "đến như … thì / cho đến tận"
+    },
+    "connection": {
+      "en": "Noun + に いたっては; noun + に いたるまで",
+      "vi": "Danh từ + に いたっては; danh từ + に いたるまで"
+    },
+    "explanation": {
+      "short": {
+        "en": "に いたっては raises the most extreme example: おとうとに いたっては、まったく べんきょうしない. に いたるまで: everything, down to the smallest detail.",
+        "vi": "に いたっては nêu ví dụ cực đoan nhất: おとうとに いたっては、まったく べんきょうしない. に いたるまで: mọi thứ, đến tận chi tiết nhỏ nhất."
+      },
+      "long": {
+        "en": "に いたっては usually has a critical tone. に いたるまで shows wide coverage: こどもから おとしよりに いたるまで (from children to the elderly).\n\nに いたって (only when …) is another related form.",
+        "vi": "に いたっては thường mang sắc thái phê phán. に いたるまで thể hiện phạm vi rộng: こどもから おとしよりに いたるまで (từ trẻ em đến người già).\n\nに いたって (mãi đến khi …) là một dạng liên quan khác."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{家族|かぞく}は みんな {朝|あさ}が {弱|よわ}い。{父|ちち}に {至|いた}っては、{昼|ひる}まで {寝|ね}て いる。",
+        "meaning": {
+          "en": "My whole family hates mornings. As for my father, he sleeps till noon.",
+          "vi": "Cả nhà tôi đều dậy muộn. Đến như bố tôi thì ngủ đến tận trưa."
+        }
+      },
+      {
+        "ja": "この {店|みせ}は {食器|しょっき}から {箸|はし}に {至|いた}るまで、すべて {手作|てづく}りだ。",
+        "meaning": {
+          "en": "Everything in this shop, from the dishes down to the chopsticks, is handmade.",
+          "vi": "Cửa hàng này từ bát đĩa cho đến tận đôi đũa đều làm thủ công."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{社員|しゃいん}の {多|おお}くが {遅刻|ちこく}する。{部長|ぶちょう}に ＿＿、{毎日|まいにち} {一時間|いちじかん} {遅|おく}れて {来|く}る。",
+        "answer": "至っては",
+        "distractors": [
+          "とって",
+          "おいては",
+          "かけては"
+        ],
+        "meaning": {
+          "en": "Many staff come late. As for the manager, he's an hour late every day.",
+          "vi": "Nhiều nhân viên đi muộn. Đến như trưởng phòng thì ngày nào cũng muộn một tiếng."
+        }
+      },
+      {
+        "ja": "{子|こ}どもから お{年寄|としよ}り＿＿ {至|いた}るまで、{誰|だれ}でも {楽|たの}しめる。",
+        "answer": "に",
+        "distractors": [
+          "を",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "Everyone from children to the elderly can enjoy it.",
+          "vi": "Từ trẻ em cho đến người già, ai cũng có thể thưởng thức."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-wo-oite",
+    "level": "n1",
+    "pattern": "N を おいて（ほかに）〜ない",
+    "meaning": {
+      "en": "nobody / nothing other than",
+      "vi": "ngoài … ra thì không có"
+    },
+    "connection": {
+      "en": "Noun + を おいて (ほかに) + negative",
+      "vi": "Danh từ + を おいて (ほかに) + phủ định"
+    },
+    "explanation": {
+      "short": {
+        "en": "Praises someone as the only possible choice: この しごとを まかせられるのは かれを おいて ほかに いない.",
+        "vi": "Khen ai đó là lựa chọn duy nhất: この しごとを まかせられるのは かれを おいて ほかに いない."
+      },
+      "long": {
+        "en": "It strongly evaluates someone or something as unique. The ending is いない / ない.\n\nIt is formal.",
+        "vi": "Đánh giá mạnh ai đó hoặc điều gì đó là duy nhất. Kết thúc bằng いない / ない.\n\nMang tính trang trọng."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{次|つぎ}の リーダーに ふさわしいのは、{彼女|かのじょ}を おいて ほかに いない。",
+        "meaning": {
+          "en": "There's no one better suited to be the next leader than her.",
+          "vi": "Người xứng đáng làm lãnh đạo tiếp theo, ngoài cô ấy ra không có ai."
+        }
+      },
+      {
+        "ja": "{日本|にほん}で {桜|さくら}を {見|み}るなら、{今|いま}を おいて ない。",
+        "meaning": {
+          "en": "If you want to see cherry blossoms in Japan, now is the only time.",
+          "vi": "Muốn ngắm hoa anh đào ở Nhật thì chỉ có lúc này thôi."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "この {問題|もんだい}を {解決|かいけつ}できるのは、{山田|やまだ}さんを ＿＿ ほかに いない。",
+        "answer": "おいて",
+        "distractors": [
+          "もって",
+          "経て",
+          "よそに"
+        ],
+        "meaning": {
+          "en": "Nobody but Mr Yamada can solve this problem.",
+          "vi": "Người giải quyết được vấn đề này, ngoài anh Yamada ra không có ai."
+        }
+      },
+      {
+        "ja": "{挑戦|ちょうせん}する なら、{今|いま}＿＿ おいて ない。",
+        "answer": "を",
+        "distractors": [
+          "に",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "If you're going to try, now is the time.",
+          "vi": "Nếu muốn thử thách thì chỉ có lúc này."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-nashi-ni-wa",
+    "level": "n1",
+    "pattern": "N なしには／なくして（は）",
+    "meaning": {
+      "en": "without (it is impossible)",
+      "vi": "nếu không có … thì không thể"
+    },
+    "connection": {
+      "en": "Noun + なしには / なくして(は) + negative",
+      "vi": "Danh từ + なしには / なくして(は) + phủ định"
+    },
+    "explanation": {
+      "short": {
+        "en": "Something is essential for a result: みなさんの きょうりょく なくしては、せいこうしなかった.",
+        "vi": "Điều gì đó là thiết yếu cho kết quả: みなさんの きょうりょく なくしては、せいこうしなかった."
+      },
+      "long": {
+        "en": "The second part is negative or a rhetorical impossibility. なくして is more formal and often used in speeches of thanks.\n\nなしで / なしに (without) are the neutral forms.",
+        "vi": "Vế sau là phủ định hoặc sự bất khả mang tính tu từ. なくして trang trọng hơn, thường dùng trong lời cảm ơn khi phát biểu.\n\nなしで / なしに (không có) là dạng trung lập."
+      }
+    },
+    "examples": [
+      {
+        "ja": "{家族|かぞく}の {支|ささ}え なくしては、ここまで {来|こ}られなかった。",
+        "meaning": {
+          "en": "I couldn't have come this far without my family's support.",
+          "vi": "Nếu không có sự ủng hộ của gia đình thì tôi đã không thể đi đến đây."
+        }
+      },
+      {
+        "ja": "この {映画|えいが}は {涙|なみだ}なしには {見|み}られない。",
+        "meaning": {
+          "en": "You can't watch this film without crying.",
+          "vi": "Không thể xem bộ phim này mà không rơi nước mắt."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "{努力|どりょく}＿＿、{夢|ゆめ}は {実現|じつげん}しない。",
+        "answer": "なくして",
+        "distractors": [
+          "ながらに",
+          "がてら",
+          "ずくめ"
+        ],
+        "meaning": {
+          "en": "Without effort, dreams don't come true.",
+          "vi": "Không có nỗ lực thì ước mơ không thành hiện thực."
+        }
+      },
+      {
+        "ja": "{彼|かれ}の {協力|きょうりょく}なし＿＿は、この {計画|けいかく}は {進|すす}まない。",
+        "answer": "に",
+        "distractors": [
+          "を",
+          "が",
+          "で"
+        ],
+        "meaning": {
+          "en": "Without his cooperation, this plan won't progress.",
+          "vi": "Không có sự hợp tác của anh ấy thì kế hoạch này không tiến triển."
+        }
+      }
+    ]
+  },
+  {
+    "id": "grammar-zu-ni-wa-okanai",
+    "level": "n1",
+    "pattern": "〜ずに は おかない／ないでは すまない",
+    "meaning": {
+      "en": "will surely make … / can't get away without",
+      "vi": "chắc chắn sẽ khiến … / không thể không"
+    },
+    "connection": {
+      "en": "Verb ない-stem + ずには おかない (する → せずには); verb ない-form + では すまない",
+      "vi": "Gốc thể ない + ずには おかない (する → せずには); động từ thể ない + では すまない"
+    },
+    "explanation": {
+      "short": {
+        "en": "ずには おかない: something inevitably causes a reaction (かんどうさせずには おかない). ないでは すまない: you can't avoid doing it (あやまらないでは すまない).",
+        "vi": "ずには おかない: điều gì đó chắc chắn gây ra phản ứng (かんどうさせずには おかない). ないでは すまない: không thể tránh việc phải làm (あやまらないでは すまない)."
+      },
+      "long": {
+        "en": "ずには おかない often uses causative verbs about works or events moving people. It can also mean strong resolve: ほんとうの ことを いわせずには おかない.\n\nずには すまない is the formal form of ないでは すまない.",
+        "vi": "ずには おかない thường dùng động từ sai khiến, nói về tác phẩm hay sự kiện lay động lòng người. Cũng có thể là quyết tâm mạnh: ほんとうの ことを いわせずには おかない.\n\nずには すまない là dạng trang trọng của ないでは すまない."
+      }
+    },
+    "related": [
+      "grammar-zu-ni-wa-irarenai"
+    ],
+    "examples": [
+      {
+        "ja": "{彼|かれ}の {演説|えんぜつ}は {聴衆|ちょうしゅう}を {感動|かんどう}させずには おかなかった。",
+        "meaning": {
+          "en": "His speech could not fail to move the audience.",
+          "vi": "Bài diễn thuyết của anh ấy chắc chắn đã khiến khán giả xúc động."
+        }
+      },
+      {
+        "ja": "{大切|たいせつ}な {書類|しょるい}を なくしたのだから、{謝|あやま}らないでは すまない。",
+        "meaning": {
+          "en": "I lost important documents, so I can't get away without apologising.",
+          "vi": "Làm mất giấy tờ quan trọng thì không thể không xin lỗi."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "ja": "この {小説|しょうせつ}は {読|よ}む {人|ひと}を {泣|な}かせ＿＿には おかない。",
+        "answer": "ず",
+        "distractors": [
+          "ない",
+          "なく",
+          "ざる"
+        ],
+        "meaning": {
+          "en": "This novel will surely make its readers cry.",
+          "vi": "Cuốn tiểu thuyết này chắc chắn sẽ khiến người đọc rơi nước mắt."
+        }
+      },
+      {
+        "ja": "{会社|かいしゃ}に {損害|そんがい}を {与|あた}えたのだから、{責任|せきにん}を {取|と}らないでは ＿＿。",
+        "answer": "すまない",
+        "distractors": [
+          "たまらない",
+          "かまわない",
+          "しかたない"
+        ],
+        "meaning": {
+          "en": "You caused the company losses, so you can't avoid taking responsibility.",
+          "vi": "Đã gây thiệt hại cho công ty thì không thể không chịu trách nhiệm."
+        }
+      }
+    ]
+  }
+]

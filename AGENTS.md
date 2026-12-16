@@ -12,7 +12,8 @@ Three learning areas:
 
 1. **Kana** — Hiragana and Katakana (basic, dakuten/handakuten, yōon combinations).
 2. **Kanji** — grouped by Minna no Nihongo lesson.
-3. **Grammar** — grammar points grouped by Minna no Nihongo lesson.
+3. **Grammar** — grammar points grouped by JLPT level (N5–N1); N5/N4 points also carry
+   their Minna no Nihongo lesson.
 
 It is a **static, client-only** app: no server, no database, no accounts. All
 learning content lives in JSON files bundled with the app. Learner progress lives in
@@ -64,14 +65,14 @@ src/
   features/
     kana/           # Hiragana/Katakana: charts, drills, quiz
     kanji/          # Kanji by lesson: list, detail, flashcards, quiz
-    grammar/        # Grammar by lesson: list, detail, exercises
+    grammar/        # Grammar by JLPT level: levels, point detail, quiz
     settings/       # Language switch, progress reset/export
   components/       # Shared presentational components (Card, Ruby, Button, ...)
   data/
     kana/           # hiragana.json, katakana.json
     kanji/          # lesson-01.json ... lesson-50.json, index.ts (lazy loader)
     strokes/        # kana.json (KanjiVG); kanji stroke files live in public/strokes/
-    grammar/        # lesson-01.json ... lesson-50.json
+    grammar/        # n5.json ... n1.json (lazy-loaded), summary.json, index.ts
   i18n/             # en.json, vi.json, I18nProvider, useT
   lib/              # storage.ts, quiz/shuffle helpers, progress logic (pure functions)
   styles/           # tokens.css, global.css
@@ -91,7 +92,7 @@ The JSON files are the app's "database". Treat their shape as a contract.
 - **Every JSON shape has a TypeScript type** in `src/types/`. Data is imported
   statically and typed; never `any`.
 - **Stable IDs.** Every kana, kanji and grammar point has a string `id`
-  (e.g. `"hira-ka"`, `"kanji-日"`, `"grammar-l01-wa-desu"`). Progress in
+  (e.g. `"hira-ka"`, `"kanji-日"`, `"grammar-te-mo"`). Progress in
   `localStorage` is keyed by these IDs: **renaming or removing an ID orphans the
   learner's progress.** Treat an ID change like a schema migration.
 - **Translatable text is an object with both locales**: `{ "en": "...", "vi": "..." }`.

@@ -8,7 +8,7 @@ JSON files; your progress is saved in your browser. Works on mobile and desktop,
 **English** or **Vietnamese** (Tiếng Việt).
 
 > Status: early development. Kana is built; kanji has lessons 1–5 (draft content,
-> being checked); grammar is planned. See `docs/features/` for each feature's design.
+> being checked); grammar has N5–N1 (draft content, being checked). See `docs/features/` for each feature's design.
 
 ## Features
 
@@ -24,9 +24,10 @@ JSON files; your progress is saved in your browser. Works on mobile and desktop,
 - Flashcards and quizzes per lesson or across lessons
 
 ### Grammar
-- Grammar points grouped by Minna no Nihongo lesson
-- Pattern, explanation in English and Vietnamese, original example sentences
-- Short exercises to check understanding
+- Grammar points from JLPT N5 to N1; N5/N4 also grouped by Minna no Nihongo lesson
+- Pattern, short and detailed explanations in English and Vietnamese, original example
+  sentences with furigana
+- Fill-in-the-blank and pattern → meaning quizzes
 
 ### General
 - English / Vietnamese interface
@@ -79,8 +80,10 @@ docs/features/  Design documents, one per feature
 
 ## Adding or editing content
 
-All content is in `src/data/`, one file per Minna no Nihongo lesson for kanji and
-grammar (`lesson-01.json` … `lesson-50.json`).
+All content is in `src/data/`: one file per Minna no Nihongo lesson for kanji
+(`lesson-01.json` … `lesson-50.json`) and one file per JLPT level for grammar
+(`n5.json` … `n1.json`; run `node scripts/grammar-summary.mjs` after adding or removing
+a grammar point).
 
 - Every meaning or explanation needs **both** `en` and `vi`.
 - Keep each item's `id` unchanged once created — saved progress refers to it.

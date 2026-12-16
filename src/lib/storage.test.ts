@@ -29,7 +29,7 @@ describe("storage", () => {
 
   it("migrates v1 to the current version, keeping the locale", () => {
     const migrated = migrate({ version: 1, settings: { locale: "vi" } });
-    expect(migrated.version).toBe(4);
+    expect(migrated.version).toBe(5);
     expect(migrated.settings.locale).toBe("vi");
     expect(migrated.progress).toEqual({});
     expect(migrated.kana.selection).toEqual(defaultState().kana.selection);
@@ -55,14 +55,14 @@ describe("storage", () => {
       kana: { selection: { hiragana: ["basic:k"], katakana: ["basic:a"] } },
     };
     const migrated = migrate(v2);
-    expect(migrated.version).toBe(4);
+    expect(migrated.version).toBe(5);
     expect(migrated.settings.locale).toBe("vi");
     expect(migrated.progress).toEqual(v2.progress);
     expect(migrated.kana.selection).toEqual(v2.kana.selection);
     expect(migrated.kanji.selection).toEqual({ lessons: [1], source: "both" });
   });
 
-  it("migrates v3 to v4, keeping everything and adding default reading state", () => {
+  it("migrates v3 to the current version, keeping everything and adding default reading state", () => {
     const v3 = {
       version: 3,
       settings: { locale: "en" },
@@ -71,7 +71,7 @@ describe("storage", () => {
       kanji: { selection: { lessons: [2, 4], source: "book" } },
     };
     const migrated = migrate(v3);
-    expect(migrated.version).toBe(4);
+    expect(migrated.version).toBe(5);
     expect(migrated.progress).toEqual(v3.progress);
     expect(migrated.kana.selection).toEqual(v3.kana.selection);
     expect(migrated.kanji.selection).toEqual(v3.kanji.selection);
@@ -90,6 +90,34 @@ describe("storage", () => {
   it("drops invalid kanji lessons and sources", () => {
     const migrated = migrate({ version: 3, kanji: { selection: { lessons: [3, 0, 51, 2.5, 3, 1], source: "x" } } });
     expect(migrated.kanji.selection).toEqual({ lessons: [1, 3], source: "both" });
+  });
+
+  it("migrates v4 to v5, keeping everything and adding default grammar state", () => {
+    const v4 = {
+      version: 4,
+      settings: { locale: "vi" },
+      progress: { "kanji-日": { correct: 1, wrong: 0, streak: 1, lastSeen: 7 } },
+      kana: { selection: { hiragana: ["basic:s"], katakana: ["basic:a"] } },
+      kanji: { selection: { lessons: [2], source: "both" } },
+      reading: { read: { r1: 3 }, spacing: false },
+    };
+    const migrated = migrate(v4);
+    expect(migrated.version).toBe(5);
+    expect(migrated.progress).toEqual(v4.progress);
+    expect(migrated.reading).toEqual(v4.reading);
+    expect(migrated.grammar).toEqual({ selection: { levels: ["n5"], lessons: [] }, furigana: true, explanation: "short" });
+  });
+
+  it("drops malformed grammar fields individually", () => {
+    const migrated = migrate({
+      version: 5,
+      grammar: { selection: { levels: ["n3", "n9", "n3", 1], lessons: [25, 0, 99, 3] }, furigana: "yes", explanation: "long" },
+    });
+    expect(migrated.grammar).toEqual({
+      selection: { levels: ["n3"], lessons: [3, 25] },
+      furigana: true,
+      explanation: "long",
+    });
   });
 
   it("updateState persists the change and updates getState", () => {
